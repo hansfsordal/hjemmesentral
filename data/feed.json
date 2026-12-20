@@ -1,10 +1,10 @@
 {
- "oppdatert": "2026-12-20T16:05:02.584207+00:00",
+ "oppdatert": "2026-12-20T17:42:39.148087+00:00",
  "vaer": {
   "temp": 5,
   "vind": 6,
-  "symbol": "cloudy",
-  "tekst": "Skyet",
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2026-12-22",
@@ -37,40 +37,45 @@
    "kilde": "VG",
    "saker": [
     {
+     "tittel": "Kraftig nordlys over hele landet i kveld",
+     "lenke": "https://www.vg.no/rampelys/i/Pvyeab/kraftig-nordlys-over-hele-landet-i-kveld?utm_medium=rss",
+     "tid": "2026-12-20T17:12:38+00:00"
+    },
+    {
+     "tittel": "Raser mot dommerne etter bronsetapet: – Vi er i totalt sjokk alle sammen",
+     "lenke": "https://www.vg.no/sport/i/9BEG8d/raser-mot-dommerne-etter-bronsetapet-vi-er-i-totalt-sjokk-alle-sammen?utm_medium=rss",
+     "tid": "2026-12-20T17:08:47+00:00"
+    },
+    {
+     "tittel": "Timothée Chalamet advarer mot KI: – Vi vil ikke dø, for faen",
+     "lenke": "https://www.vg.no/rampelys/i/xJ4wM8/timothee-chalamet-30-advarer-om-kunstig-intelligens?utm_medium=rss",
+     "tid": "2026-12-20T16:56:36+00:00"
+    },
+    {
+     "tittel": "Marius Lindvik i storform før Hoppuka – tok sin andre strake seier i Engelberg",
+     "lenke": "https://www.vg.no/sport/i/kM3yKv/marius-lindvik-i-storform-foer-hoppuka-tok-sin-andre-strake-seier-i-engelberg?utm_medium=rss",
+     "tid": "2026-12-20T16:48:03+00:00"
+    },
+    {
+     "tittel": "Norge sprakk igjen – tapte bronsen etter kjempedrama",
+     "lenke": "https://www.vg.no/sport/i/Br3vjg/reistad-satte-rekord-norge-tapte-bronsen-etter-kjempedrama?utm_medium=rss",
+     "tid": "2026-12-20T16:16:09+00:00"
+    },
+    {
      "tittel": "Trafikkaos på hålkeføre ved Sjusjøen - 20 biler står fast",
      "lenke": "https://www.vg.no/nyheter/i/oM68kV/trafikkaos-paa-haalkefoere-ved-sjusjoeen-20-biler-staar-fast?utm_medium=rss",
      "tid": "2026-12-20T15:28:52+00:00"
-    },
-    {
-     "tittel": "Fikk ribbesjokk etter Haaland-beskjed: – Fått meldinger fra hele verden",
-     "lenke": "https://www.vg.no/sport/i/g30v35/landslagskokken-slik-lager-du-juleribben-haaland-elsket?utm_medium=rss",
-     "tid": "2026-12-20T14:31:17+00:00"
-    },
-    {
-     "tittel": "Kvandal like utenfor pallen i siste renn før hoppuka",
-     "lenke": "https://www.vg.no/sport/i/4EzX3R/kvandal-like-utenfor-pallen-i-siste-renn-foer-hoppuka?utm_medium=rss",
-     "tid": "2026-12-20T14:29:29+00:00"
-    },
-    {
-     "tittel": "Kunst-skandale: Nesten alt i Picasso-utstilling var falskt",
-     "lenke": "https://www.vg.no/nyheter/i/aGWq3d/nesten-alt-i-picasso-utstilling-var-falskt?utm_medium=rss",
-     "tid": "2026-12-20T14:03:49+00:00"
-    },
-    {
-     "tittel": "Cor Dekker vant igjen i dart-VM – én seier unna mulig Littler-kamp",
-     "lenke": "https://www.vg.no/sport/i/JnERQb/dart-vm-cor-dekker-videre-i-vm-etter-aa-ha-slaatt-ian-white?utm_medium=rss",
-     "tid": "2026-12-20T13:50:09+00:00"
-    },
-    {
-     "tittel": "Braathen-festen fortsetter: Sesongens sjette seier",
-     "lenke": "https://www.vg.no/sport/i/JnEREj/braathen-festen-fortsetter-sesongens-sjette-seier?utm_medium=rss",
-     "tid": "2026-12-20T13:43:33+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Bli med inn på Forsvarets egen «Petter Smart»-avdeling: – Krigføringen utvikler seg raskere enn noen gang",
+     "lenke": "https://www.an.no/bli-med-inn-pa-forsvarets-egen-petter-smart-avdeling-krigforingen-utvikler-seg-raskere-enn-noen-gang/s/80-4-90229",
+     "tid": "2026-12-20T17:07:40+00:00"
+    },
     {
      "tittel": "Omtalt i franske Vogue: – Setter kommunen på kartet",
      "lenke": "https://www.an.no/omtalt-i-franske-vogue-setter-kommunen-pa-kartet/s/80-4-86156",
@@ -95,17 +100,32 @@
      "tittel": "Mariann ble sjokkert da hun oppdaget hva som hadde skjedd med bilen: – Frøs til i hele kroppen",
      "lenke": "https://www.an.no/mariann-ble-sjokkert-da-hun-oppdaget-hva-som-hadde-skjedd-med-bilen-fros-til-i-hele-kroppen/s/80-4-91288",
      "tid": "2026-12-20T12:05:45+00:00"
-    },
-    {
-     "tittel": "Et lys i mørketida",
-     "lenke": "https://www.an.no/et-lys-i-morketida/o/80-4-89165",
-     "tid": "2026-12-20T11:38:32+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Mann ranet medisiner på apotek",
+     "lenke": "https://www.nrk.no/artikkel/mann-ranet-medisiner-pa-apotek-1536602",
+     "tid": "2026-12-20T17:17:58+00:00"
+    },
+    {
+     "tittel": "Iran har erklært én dags stenging av offentlig sektor som følge av gassmangel",
+     "lenke": "https://www.nrk.no/artikkel/iran-har-erklart-en-dags-stenging-av-offentlig-sektor-som-folge-av-gassmangel-1536598",
+     "tid": "2026-12-20T17:18:02+00:00"
+    },
+    {
+     "tittel": "Varsler kraftig nordlys i kveld – her er sjansen størst",
+     "lenke": "https://www.nrk.no/artikkel/varsler-kraftig-nordlys-i-kveld-her-er-sjansen-storst-1536596",
+     "tid": "2026-12-20T16:29:59+00:00"
+    },
+    {
+     "tittel": "Bekreftet: Norge legger inn protest",
+     "lenke": "https://www.nrk.no/artikkel/bekreftet-norge-legger-inn-protest-1536594",
+     "tid": "2026-12-20T16:15:48+00:00"
+    },
     {
      "tittel": "Alltid med Magnus",
      "lenke": "https://www.nrk.no/artikkel/alltid-med-magnus-1535853",
@@ -115,32 +135,22 @@
      "tittel": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
      "lenke": "https://www.nrk.no/artikkel/norsk-vm-sensasjon-i-dramatisk-avslutning-hva-er-det-som-skjer-1536592",
      "tid": "2026-12-20T13:48:26+00:00"
-    },
-    {
-     "tittel": "Lucas Pinheiro Braathen fortsetter å herje – vant storslalåmen i Alta Badia",
-     "lenke": "https://www.nrk.no/artikkel/lucas-pinheiro-braathen-fortsetter-a-herje-vant-storslalamen-i-alta-badia-1536595",
-     "tid": "2026-12-20T13:48:14+00:00"
-    },
-    {
-     "tittel": "Person død etter dykkerulykke i Indre Fosen",
-     "lenke": "https://www.nrk.no/artikkel/person-dod-etter-dykkerulykke-i-indre-fosen-1536591",
-     "tid": "2026-12-20T12:48:29+00:00"
-    },
-    {
-     "tittel": "Vogntog mista hjul på E39 – to bilar har fått større skader",
-     "lenke": "https://www.nrk.no/artikkel/vogntog-mista-hjul-pa-e39-to-bilar-har-fatt-storre-skader-1536589",
-     "tid": "2026-12-20T11:49:54+00:00"
-    },
-    {
-     "tittel": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden",
-     "lenke": "https://www.nrk.no/artikkel/den-glatte-sherpatrappa-blir-kalla-livsfarleg-turistinformasjonen-vil-ha-vakter-pa-staden-1536579",
-     "tid": "2026-12-20T11:04:09+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Forbudt i fjor, nå er det lov",
+     "lenke": "https://www.tv2.no/nyheter/forbudt-i-fjor-men-na-kan-barna-pynte-pepperkakene-igjen/19538143/",
+     "tid": "2026-12-20T15:44:21+00:00"
+    },
+    {
+     "tittel": "Ble nektet å ha med baby: – Føler oss lurt",
+     "lenke": "https://www.tv2.no/nyheter/ble-nektet-a-ha-med-baby-foler-oss-lurt/19541557/",
+     "tid": "2026-12-20T15:26:36+00:00"
+    },
     {
      "tittel": "Trump: – Vi har sendt inn en rapport om valgfusk",
      "lenke": "https://www.tv2.no/nyheter/trump-vi-har-sendt-inn-en-rapport-om-valgfusk/19553531/",
@@ -160,22 +170,27 @@
      "tittel": "Hemmelig møte på golfbanen",
      "lenke": "https://www.tv2.no/nyheter/hemmelig-mote-pa-golfbanen/19548465/",
      "tid": "2026-12-20T07:09:13+00:00"
-    },
-    {
-     "tittel": "Hektisk natt for politiet: Slåssing, trusler og kvelertak",
-     "lenke": "https://www.tv2.no/nyheter/hektisk-natt-for-politiet-slassing-trusler-og-kvelertak/19553118/",
-     "tid": "2026-12-20T06:59:51+00:00"
-    },
-    {
-     "tittel": "Emilie Kiser (27) har fått en datter",
-     "lenke": "https://www.tv2.no/nyheter/emilie-kiser-27-har-fatt-en-datter/19553065/",
-     "tid": "2026-12-20T04:11:36+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Går hardt ut mot varaordføreren: – Uverdig og pinlig",
+     "lenke": "https://www.fremover.no/gar-hardt-ut-mot-varaordforeren-uverdig-og-pinlig/s/80-17-45313",
+     "tid": "2026-12-20T17:12:23+00:00"
+    },
+    {
+     "tittel": "Svette gutter dropper julestresset",
+     "lenke": "https://www.fremover.no/svette-gutter-dropper-julestresset/s/80-17-45292",
+     "tid": "2026-12-20T16:09:50+00:00"
+    },
+    {
+     "tittel": "Her tar gutta adventsbadet",
+     "lenke": "https://www.fremover.no/her-tar-gutta-adventsbadet/v/80-17-45322",
+     "tid": "2026-12-20T16:09:46+00:00"
+    },
     {
      "tittel": "Et legevaktevangelium",
      "lenke": "https://www.fremover.no/et-legevaktevangelium/o/80-17-44779",
@@ -190,21 +205,6 @@
      "tittel": "Hedret etter over 20 år: – Umulig å telle timene",
      "lenke": "https://www.fremover.no/hedret-etter-over-20-ar-umulig-a-telle-timene/s/80-17-44839",
      "tid": "2026-12-20T11:46:48+00:00"
-    },
-    {
-     "tittel": "Kjære folkevalgte i Narvik kommune, sover dere på jobb?",
-     "lenke": "https://www.fremover.no/kjare-folkevalgte-i-narvik-kommune-sover-dere-pa-jobb/o/80-17-45052",
-     "tid": "2026-12-20T10:33:50+00:00"
-    },
-    {
-     "tittel": "Husker du da Marius og Guttorm kriget om å ha flest julelys?",
-     "lenke": "https://www.fremover.no/husker-du-da-marius-og-guttorm-kriget-om-a-ha-flest-julelys/g/80-17-44464",
-     "tid": "2026-12-20T08:57:39+00:00"
-    },
-    {
-     "tittel": "Advarer mot lek og bading i elva: – Ikke drikk vannet",
-     "lenke": "https://www.fremover.no/advarer-mot-lek-og-bading-i-elva-ikke-drikk-vannet/s/80-17-44359",
-     "tid": "2026-12-20T05:00:00+00:00"
     }
    ]
   }
