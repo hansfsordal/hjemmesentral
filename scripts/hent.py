@@ -12,6 +12,7 @@ KILDER = [
     ("Avisa Nordland", "https://www.an.no/service/rss"),
     ("NRK", "https://www.nrk.no/toppsaker.rss"),
     ("TV 2", "https://api.tv2.no/articles/nyheter"),
+    ("Fremover", "https://www.fremover.no/service/rss"),
 ]
 
 # Bodø sentrum
