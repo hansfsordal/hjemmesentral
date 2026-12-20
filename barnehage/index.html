@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f8fb">
+<meta name="robots" content="noindex">
+<title>Blodsukker</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{--bg:#f6f8fb;--kort:#fff;--ink:#15202b;--mute:#4a5866;--linje:#e6ebf1;--rod:#d9412b;--ok:#135c37;--okbg:#dff3e8;--hoy:#b5481f;--hoybg:#fde9dc;--lav:#c8102e;--lavbg:#fde2e2}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
+.kort{background:var(--kort);border-radius:20px;padding:18px}
+h1{margin:0;font-size:20px}
+.liten{font-size:14px;color:var(--mute)}
+.stor{font:700 88px/1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-2px}
+.retn{display:flex;align-items:center;gap:6px;font-size:20px;font-weight:700}
+.merke{display:inline-block;font-size:15px;font-weight:700;padding:6px 12px;border-radius:999px}
+.tall2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tall2 b{display:block;font:700 34px/1.1 'Space Grotesk',sans-serif}
+.varsel{background:var(--lavbg);color:var(--lav);font-weight:700;border-radius:14px;padding:12px 14px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 4px}
+input{width:100%;font:16px Inter,sans-serif;padding:12px;border:1px solid #c9d3de;border-radius:10px;min-height:48px}
+button{font:600 16px Inter,sans-serif;min-height:48px;padding:0 18px;border-radius:12px;border:0;background:var(--rod);color:#fff;cursor:pointer}
+button.lys{background:#fff;color:var(--ink);border:1px solid #c9d3de}
+</style>
+</head>
+<body>
+<main>
+
+<section id="visning" hidden>
+<div style="display:flex;flex-direction:column;gap:14px">
+<div class="kort">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+<h1 id="tittel">Blodsukker</h1>
+<span class="merke" id="merke" hidden></span>
+</div>
+<div id="gammel" class="varsel" style="margin-top:12px" hidden></div>
+<div style="display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-top:10px">
+<div class="stor" id="verdi">–</div>
+<div style="padding-bottom:10px">
+<div class="retn" id="retn"></div>
+<div class="liten">mmol/L</div>
+</div>
+</div>
+<div class="liten" id="info" style="margin-top:6px">Henter …</div>
+</div>
+
+<div class="kort tall2">
+<div><span class="liten">Insulin aktivt (IOB)</span><b id="iob">–</b></div>
+<div><span class="liten">Karbo aktivt (COB)</span><b id="cob">–</b></div>
+</div>
+
+<div class="kort">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h1 style="font-size:17px">Siste 3 timer</h1><span class="liten" id="maal"></span></div>
+<svg id="kurve" width="100%" height="180" role="img" aria-label="Blodsukkerkurve siste tre timer" style="margin-top:8px"></svg>
+</div>
+
+<p class="liten" style="margin:0 4px">Denne siden varsler ikke. Følg Evas plan, og kontakt foreldrene ved tvil. Siden oppdateres hvert minutt.</p>
+<p class="liten" style="margin:0 4px" id="sistOppdatert"></p>
+</div>
+</section>
+
+<section id="oppsett" class="kort" hidden>
+<h1>Oppsett</h1>
+<p class="liten">Fylles ut av foreldrene. Lag gjerne et eget lesetoken i Nightscout for barnehagen, så kan det slettes uten at noe annet påvirkes.</p>
+<form id="skjema">
+<label for="fNavn">Navn på barnet</label>
+<input id="fNavn" maxlength="20" autocomplete="off" required>
+<label for="fUrl">Nightscout-adresse</label>
+<input id="fUrl" type="url" placeholder="https://din-nightscout.no" autocomplete="off" required>
+<label for="fToken">Lesetoken (bare lesetilgang)</label>
+<input id="fToken" type="password" autocomplete="off" required>
+<div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+<button>Lag lenke</button>
+</div>
+</form>
+<div id="lenkeBoks" hidden style="margin-top:16px">
+<p style="margin:0 0 8px"><b>Lenken til barnehagen:</b> send den bare til de som skal ha den. Alle som har lenken kan se blodsukkeret.</p>
+<input id="lenke" readonly onclick="this.select()">
+<div style="display:flex;gap:10px;margin-top:10px;flex-wrap:wrap">
+<button type="button" id="kopier">Kopier lenken</button>
+<button type="button" class="lys" id="aapne">Åpne siden</button>
+</div>
+<p class="liten" id="kopiert"></p>
+</div>
+</section>
+
+</main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const les = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
+const skriv = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+const mmol = mg => mg / 18.016;
+const fmt = x => x.toFixed(1).replace('.', ',');
+const hhmm = d => `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+
+// Oppsett fra lenken (#navn=…&ns=…&token=…), lagres på telefonen og fjernes fra adresselinja
+const h = new URLSearchParams(location.hash.slice(1));
+if (h.get('ns')) {
+  skriv('bs-oppsett', { navn: h.get('navn') || '', url: h.get('ns').replace(/\/+$/, ''), token: h.get('token') || '' });
+  history.replaceState(null, '', location.pathname);
+}
+let cfg = les('bs-oppsett', null);
+const vis = navn => { $('visning').hidden = navn !== 'visning'; $('oppsett').hidden = navn !== 'oppsett'; };
+
+$('skjema').onsubmit = e => {
+  e.preventDefault();
+  const p = new URLSearchParams({ navn: $('fNavn').value.trim(), ns: $('fUrl').value.trim().replace(/\/+$/, ''), token: $('fToken').value.trim() });
+  $('lenke').value = location.origin + location.pathname + '#' + p.toString();
+  $('lenkeBoks').hidden = false;
+};
+$('kopier').onclick = async () => { try { await navigator.clipboard.writeText($('lenke').value); $('kopiert').textContent = 'Kopiert.' } catch { $('lenke').select(); $('kopiert').textContent = 'Merk og kopier lenken over.' } };
+$('aapne').onclick = () => { location.href = $('lenke').value; location.reload(); };
+
+if (!cfg) { vis('oppsett'); } else { vis('visning'); start(); }
+
+function start() {
+  $('tittel').textContent = cfg.navn ? `${cfg.navn} · blodsukker` : 'Blodsukker';
+  document.title = $('tittel').textContent;
+  const q = p => `${cfg.url}${p}${p.includes('?') ? '&' : '?'}token=${encodeURIComponent(cfg.token)}`;
+  let lav = 4, hoy = 10, siste = [];
+
+  const PIL = { DoubleUp:['M7 20 12 4 17 20M4 12l8-8 8 8','Stiger raskt'], SingleUp:['M12 20V4M5 11l7-7 7 7','Stiger'], FortyFiveUp:['M6 18 18 6M9 6h9v9','Stiger litt'], Flat:['M4 12h16M14 6l6 6-6 6','Stabil'], FortyFiveDown:['M6 6l12 12M18 9v9H9','Synker litt'], SingleDown:['M12 4v16M5 13l7 7 7-7','Synker'], DoubleDown:['M7 4 12 20 17 4M4 12l8 8 8-8','Synker raskt'] };
+
+  async function hentGrenser() {
+    try {
+      const s = await (await fetch(q('/api/v1/status.json'), { cache: 'no-store' })).json();
+      const t = s.settings && s.settings.thresholds;
+      if (t && t.bgTargetBottom && t.bgTargetTop) { lav = mmol(t.bgTargetBottom); hoy = mmol(t.bgTargetTop); }
+    } catch {}
+    $('maal').textContent = `mål ${fmt(lav)}–${fmt(hoy)}`;
+  }
+
+  async function oppdater() {
+    try {
+      const r = await fetch(q('/api/v1/entries/sgv.json?count=48'), { cache: 'no-store' });
+      if (!r.ok) throw new Error(r.status === 401 ? 'lenken mangler tilgang' : 'feil ' + r.status);
+      const e = (await r.json()).filter(x => x.sgv).sort((a, b) => a.date - b.date);
+      if (!e.length) throw new Error('ingen målinger');
+      siste = e.filter(x => x.date > Date.now() - 3 * 36e5);
+      const s = e[e.length - 1], v = mmol(s.sgv), min = Math.round((Date.now() - s.date) / 6e4);
+      const forrige = e.filter(x => x.date <= s.date - 14 * 6e4).pop();
+      const gammel = min > 15;
+      $('verdi').textContent = fmt(v);
+      $('verdi').style.color = gammel ? 'var(--mute)' : (v < lav ? 'var(--lav)' : v > hoy ? 'var(--hoy)' : 'var(--ink)');
+      const p = PIL[s.direction];
+      $('retn').innerHTML = p ? `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p[0]}"/></svg>${p[1]}` : '';
+      const d = forrige ? mmol(s.sgv - forrige.sgv) : null;
+      $('info').textContent = `${d !== null ? `${d >= 0 ? '+' : '−'}${fmt(Math.abs(d))} siste 15 min · ` : ''}målt kl. ${hhmm(new Date(s.date))} (${min < 1 ? 'nå' : min + ' min siden'})`;
+      $('gammel').hidden = !gammel;
+      $('gammel').textContent = `Ingen ny måling på ${min} minutter. Tallet kan være feil – sjekk sensoren/telefonen eller ring foreldrene.`;
+      const m = $('merke'); m.hidden = gammel;
+      if (v < lav) { m.textContent = 'Lavt'; m.style.background = 'var(--lavbg)'; m.style.color = 'var(--lav)'; }
+      else if (v > hoy) { m.textContent = 'Høyt'; m.style.background = 'var(--hoybg)'; m.style.color = 'var(--hoy)'; }
+      else { m.textContent = 'I mål'; m.style.background = 'var(--okbg)'; m.style.color = 'var(--ok)'; }
+      tegn();
+      $('sistOppdatert').textContent = `Sist hentet kl. ${hhmm(new Date())}.`;
+    } catch (err) {
+      $('info').textContent = 'Får ikke hentet data (' + err.message + '). Prøver igjen om ett minutt.';
+    }
+    try {
+      const ds = await (await fetch(q('/api/v1/devicestatus.json?count=5'), { cache: 'no-store' })).json();
+      let iob = null, cob = null;
+      for (const x of ds) {
+        if (iob === null) iob = x.loop?.iob?.iob ?? x.openaps?.iob?.iob ?? (Array.isArray(x.openaps?.iob) ? x.openaps.iob[0]?.iob : null) ?? x.pump?.iob?.bolusiob ?? null;
+        if (cob === null) cob = x.loop?.cob?.cob ?? x.openaps?.suggested?.COB ?? x.openaps?.enacted?.COB ?? null;
+      }
+      $('iob').textContent = iob !== null ? `${(+iob).toFixed(2).replace('.', ',')} E` : '–';
+      $('cob').textContent = cob !== null ? `${Math.round(cob)} g` : '–';
+    } catch {}
+  }
+
+  function tegn() {
+    const svg = $('kurve'), W = svg.clientWidth || 340, H = 180;
+    const verdier = siste.map(p => mmol(p.sgv));
+    const lo = Math.min(2, ...verdier), hi = Math.max(14, ...verdier.map(v => v + 1));
+    const t0 = Date.now() - 3 * 36e5, t1 = Date.now();
+    const y = v => H - 20 - (v - lo) / (hi - lo) * (H - 30), x = t => 30 + (t - t0) / (t1 - t0) * (W - 40);
+    let g = `<rect x="30" y="${y(hoy)}" width="${W - 40}" height="${y(lav) - y(hoy)}" fill="#dff3e8"/>`;
+    for (const v of [4, 10, 15].filter(v => v > lo && v < hi)) g += `<line x1="30" x2="${W - 10}" y1="${y(v)}" y2="${y(v)}" stroke="#e6ebf1"/><text x="24" y="${y(v) + 4}" font-size="12" fill="#4a5866" text-anchor="end">${v}</text>`;
+    for (let i = 0; i <= 3; i++) { const t = t0 + i * 36e5; g += `<text x="${x(t)}" y="${H - 2}" font-size="12" fill="#4a5866" text-anchor="middle">${i === 3 ? 'nå' : hhmm(new Date(t))}</text>`; }
+    if (siste.length) {
+      g += `<polyline fill="none" stroke="#15202b" stroke-width="3" stroke-linejoin="round" points="${siste.map(p => `${x(p.date).toFixed(1)},${y(mmol(p.sgv)).toFixed(1)}`).join(' ')}"/>`;
+      const l = siste[siste.length - 1]; g += `<circle cx="${x(l.date)}" cy="${y(mmol(l.sgv))}" r="5" fill="#d9412b"/>`;
+    }
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.innerHTML = g;
+  }
+  const ro = new ResizeObserver(tegn); ro.observe($('kurve'));
+
+  hentGrenser().then(oppdater);
+  setInterval(oppdater, 60000);
+  setInterval(hentGrenser, 36e5);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') oppdater(); });
+}
+}
+</script>
+</body>
+</html>
