@@ -1,22 +1,177 @@
 {
- "oppdatert": "2026-12-20T12:26:26.826609+00:00",
- "vaer": null,
+ "oppdatert": "2026-12-20T12:38:52.334658+00:00",
+ "vaer": {
+  "temp": 6,
+  "vind": 6,
+  "symbol": "cloudy",
+  "tekst": "Skyet",
+  "dager": [
+   {
+    "dato": "2026-12-21",
+    "temp": 4,
+    "symbol": "lightrainshowers",
+    "tekst": "Lette regnbyger"
+   },
+   {
+    "dato": "2026-12-22",
+    "temp": 2,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
+   },
+   {
+    "dato": "2026-12-23",
+    "temp": 0,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
+   },
+   {
+    "dato": "2026-12-24",
+    "temp": 1,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
+   }
+  ]
+ },
  "nyheter": [
   {
    "kilde": "VG",
-   "saker": []
+   "saker": [
+    {
+     "tittel": "Ni henrettet i Jordan",
+     "lenke": "https://www.vg.no/nyheter/i/0v4beG/ni-henrettet-i-jordan?utm_medium=rss",
+     "tid": "2026-12-20T11:35:39+00:00"
+    },
+    {
+     "tittel": "To biler truffet av hjul fra samme lastebil på E39 i Rogaland",
+     "lenke": "https://www.vg.no/nyheter/i/Br3mAQ/to-biler-truffet-av-hjul-fra-samme-lastebil-paa-e39-i-rogaland?utm_medium=rss",
+     "tid": "2026-12-20T11:34:08+00:00"
+    },
+    {
+     "tittel": "Mariah Careys eksmann åpner opp om skilsmissen",
+     "lenke": "https://www.vg.no/rampelys/i/nLwMjm/nick-cannon-om-mariah-carey-det-var-min-skyld?utm_medium=rss",
+     "tid": "2026-12-20T11:31:30+00:00"
+    },
+    {
+     "tittel": "Derfor velger Rosenborg Tom Cleverley: – Passer perfekt inn",
+     "lenke": "https://www.vg.no/sport/i/6Pkyx0/derfor-velger-rosenborg-tom-cleverley?utm_medium=rss",
+     "tid": "2026-12-20T11:05:06+00:00"
+    },
+    {
+     "tittel": "Støre om Norges nye rolle: Tar våre egne valg",
+     "lenke": "https://www.vg.no/nyheter/i/7P56R4/stoere-om-norges-nye-rolle-tar-vaare-egne-valg?utm_medium=rss",
+     "tid": "2026-12-20T11:03:16+00:00"
+    },
+    {
+     "tittel": "Hevder Justin Timberlake ville klippe bort deler av dokumentaren",
+     "lenke": "https://www.vg.no/rampelys/i/3B6o4P/justin-timberlake-ville-klippe-bort-deler-av-dokumentaren?utm_medium=rss",
+     "tid": "2026-12-20T10:11:25+00:00"
+    }
+   ]
   },
   {
    "kilde": "Avisa Nordland",
-   "saker": []
+   "saker": [
+    {
+     "tittel": "Mariann ble sjokkert da hun oppdaget hva som hadde skjedd med bilen: – Frøs til i hele kroppen",
+     "lenke": "https://www.an.no/mariann-ble-sjokkert-da-hun-oppdaget-hva-som-hadde-skjedd-med-bilen-fros-til-i-hele-kroppen/s/80-4-91288",
+     "tid": "2026-12-20T12:05:45+00:00"
+    },
+    {
+     "tittel": "Et lys i mørketida",
+     "lenke": "https://www.an.no/et-lys-i-morketida/o/80-4-89165",
+     "tid": "2026-12-20T11:38:32+00:00"
+    },
+    {
+     "tittel": "Pågangsmot i mektig natur",
+     "lenke": "https://www.an.no/pagangsmot-i-mektig-natur/r/80-4-87593",
+     "tid": "2026-12-20T11:36:23+00:00"
+    },
+    {
+     "tittel": "Slår alarm – må sende medisinske prøver via Oslo",
+     "lenke": "https://www.an.no/slar-alarm-ma-sende-medisinske-prover-via-oslo/s/80-4-89657",
+     "tid": "2026-12-20T11:07:38+00:00"
+    },
+    {
+     "tittel": "Glimt med spesielt gullskjerf-grep",
+     "lenke": "https://www.an.no/glimt-med-spesielt-gullskjerf-grep/s/80-4-89981",
+     "tid": "2026-12-20T09:06:21+00:00"
+    },
+    {
+     "tittel": "Bang-familien med egen forestilling: – Vi er trygge på at vi har laget en god revy",
+     "lenke": "https://www.an.no/bang-familien-med-egen-forestilling-vi-er-trygge-pa-at-vi-har-laget-en-god-revy/s/80-4-90119",
+     "tid": "2026-12-20T08:31:26+00:00"
+    }
+   ]
   },
   {
    "kilde": "NRK",
-   "saker": []
+   "saker": [
+    {
+     "tittel": "Vogntog mista dekk på E39 – to bilar har fått større skader",
+     "lenke": "https://www.nrk.no/artikkel/vogntog-mista-dekk-pa-e39-to-bilar-har-fatt-storre-skader-1536589",
+     "tid": "2026-12-20T11:49:54+00:00"
+    },
+    {
+     "tittel": "Den glatte Sherpatrappa blir kalla livsfarleg – turistinformasjonen vil ha vakter på staden",
+     "lenke": "https://www.nrk.no/artikkel/den-glatte-sherpatrappa-blir-kalla-livsfarleg-turistinformasjonen-vil-ha-vakter-pa-staden-1536579",
+     "tid": "2026-12-20T11:04:09+00:00"
+    },
+    {
+     "tittel": "Tom Cleverley ansatt som ny Rosenborg-trener: – Vært en intens prosess",
+     "lenke": "https://www.nrk.no/artikkel/tom-cleverley-ansatt-som-ny-rosenborg-trener-vart-en-intens-prosess-1536583",
+     "tid": "2026-12-20T11:06:43+00:00"
+    },
+    {
+     "tittel": "Kommentar: Jul i rød, hvit og blåfjell",
+     "lenke": "https://www.nrk.no/artikkel/jul-i-rod-hvit-og-blafjell-1536570",
+     "tid": "2026-12-20T09:29:31+00:00"
+    },
+    {
+     "tittel": "Lite håp om å finne overlevende etter gruveulykke i India",
+     "lenke": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
+     "tid": "2026-12-20T08:55:05+00:00"
+    },
+    {
+     "tittel": "Travel siste helg før jul: Politiet rakk ikkje over alle oppdraga",
+     "lenke": "https://www.nrk.no/artikkel/travel-siste-helg-for-jul-politiet-rakk-ikkje-over-alle-oppdraga-1536574",
+     "tid": "2026-12-20T07:44:07+00:00"
+    }
+   ]
   },
   {
    "kilde": "TV 2",
-   "saker": []
+   "saker": [
+    {
+     "tittel": "Rives ut av hyllene: – Dumt å innta med julematen",
+     "lenke": "https://www.tv2.no/nyheter/rives-ut-av-hyllene-dumt-a-innta-med-julematen/19545488/",
+     "tid": "2026-12-20T12:15:31+00:00"
+    },
+    {
+     "tittel": "Derfor pynter vi juletreet",
+     "lenke": "https://www.tv2.no/nyheter/derfor-pynter-vi-juletreet/19553257/",
+     "tid": "2026-12-20T09:45:13+00:00"
+    },
+    {
+     "tittel": "Hemmelig møte på golfbanen",
+     "lenke": "https://www.tv2.no/nyheter/hemmelig-mote-pa-golfbanen/19548465/",
+     "tid": "2026-12-20T07:09:13+00:00"
+    },
+    {
+     "tittel": "Hektisk natt for politiet: Slåssing, trusler og kvelertak",
+     "lenke": "https://www.tv2.no/nyheter/hektisk-natt-for-politiet-slassing-trusler-og-kvelertak/19553118/",
+     "tid": "2026-12-20T06:59:51+00:00"
+    },
+    {
+     "tittel": "Emilie Kiser (27) har fått en datter",
+     "lenke": "https://www.tv2.no/nyheter/emilie-kiser-27-har-fatt-en-datter/19553065/",
+     "tid": "2026-12-20T04:11:36+00:00"
+    },
+    {
+     "tittel": "Voldsomme protester mot Israels nye regjering",
+     "lenke": "https://www.tv2.no/nyheter/voldsomme-protester-mot-israels-nye-regjering/19553028/",
+     "tid": "2026-12-20T02:25:31+00:00"
+    }
+   ]
   }
  ]
 }
