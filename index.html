@@ -71,9 +71,9 @@ h1{font:700 clamp(30px,4vw,44px)/1.05 'Space Grotesk',sans-serif;margin-top:4px}
 </div>
 
 <style>
-.bs-tall{font:700 56px/1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}
+.bs-tall{font:700 52px/1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bs-retn{display:flex;align-items:center;gap:6px;font-size:17px;font-weight:700}
-.merke{margin-left:auto;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--okbg);color:var(--ok);white-space:nowrap}
+.merke{font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--okbg);color:var(--ok);white-space:nowrap}
 .vaer{background:var(--bla);color:#fff}
 .vaer .liten{color:#fff;opacity:.85}
 .lekse{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3;min-height:40px}
@@ -82,15 +82,14 @@ h1{font:700 clamp(30px,4vw,44px)/1.05 'Space Grotesk',sans-serif;margin-top:4px}
 <aside class="kol">
 <section class="kort" id="bsKort">
 <div class="topp"><h2>Eva · blodsukker</h2><button class="knapp ikon" id="aapneOppsett" aria-label="Oppsett for Nightscout" style="border:0;min-height:32px">⚙︎</button></div>
-<div style="display:flex;align-items:center;gap:14px">
+<div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
 <div class="bs-tall" id="bsTall">–</div>
-<div style="display:flex;flex-direction:column;gap:2px">
 <div class="bs-retn" id="bsRetn"></div>
-<div class="liten" id="bsInfo">Trykk ⚙︎ for å koble til Nightscout</div>
-</div>
 <span class="merke" id="bsMerke" hidden></span>
 </div>
-<svg id="bsKurve" width="100%" height="70" role="img" aria-label="Blodsukker siste tre timer"></svg>
+<div class="liten" id="bsInfo">Trykk ⚙︎ for å koble til Nightscout</div>
+<div class="liten" id="bsProg" hidden style="color:var(--ink);font-weight:600"></div>
+<svg id="bsKurve" width="100%" height="84" role="img" aria-label="Blodsukker siste tre timer"></svg>
 </section>
 
 <section class="kort vaer">
@@ -278,20 +277,43 @@ async function hentBS(){
     else if (verdi < ns.lav){ m.textContent='Lavt'; m.style.background='#fde2e2'; m.style.color='var(--lav)' }
     else if (verdi > ns.hoy){ m.textContent='Høyt'; m.style.background='#fde9dc'; m.style.color='var(--hoy)' }
     else { m.textContent='I mål'; m.style.background='var(--okbg)'; m.style.color='var(--ok)' }
-    tegnKurve(e.filter(x=>x.date > Date.now()-3*36e5));
+    let prog = [];
+    try {
+      const ds = await (await fetch(`${ns.url}/api/v1/devicestatus.json?count=3${ns.token?'&token='+encodeURIComponent(ns.token):''}`, {cache:'no-store'})).json();
+      for (const d of ds){
+        const lp = d.loop && d.loop.predicted;
+        if (lp && lp.values && lp.values.length){ const st = Date.parse(lp.startDate); prog = lp.values.map((v,i)=>({date:st+i*3e5, sgv:v})); break }
+        const pb = d.openaps && (d.openaps.suggested || d.openaps.enacted) && (d.openaps.suggested || d.openaps.enacted).predBGs;
+        if (pb){ const arr = pb.COB || pb.UAM || pb.IOB || pb.ZT; const st = Date.parse((d.openaps.suggested||d.openaps.enacted).deliverAt || d.created_at); if (arr){ prog = arr.map((v,i)=>({date:st+i*3e5, sgv:v})); break } }
+      }
+    } catch {}
+    prog = prog.filter(x=>x.date >= siste.date && x.date <= Date.now()+36e5);
+    const om30 = prog.find(x=>x.date >= Date.now()+30*6e4);
+    $('bsProg').hidden = !om30;
+    if (om30) $('bsProg').textContent = `Prognose om 30 min: ${fmt(mmol(om30.sgv))} · om 1 t: ${fmt(mmol(prog[prog.length-1].sgv))}`;
+    tegnKurve(e.filter(x=>x.date > Date.now()-3*36e5), prog);
   } catch(err) {
     $('bsInfo').textContent = 'Får ikke kontakt med Nightscout ('+err.message+')';
     $('bsMerke').hidden = true;
   }
 }
-let kurveData = [];
-function tegnKurve(e){
-  kurveData = e || kurveData; const svg = $('bsKurve'), W = svg.clientWidth || 320, H = 70;
-  const lo = 2, hi = 16, y = v => H-6 - (Math.min(hi,Math.max(lo,v))-lo)/(hi-lo)*(H-14), t0 = Date.now()-3*36e5, x = t => (t-t0)/(3*36e5)*(W-6);
-  const pts = kurveData.map(p=>`${x(p.date).toFixed(1)},${y(mmol(p.sgv)).toFixed(1)}`).join(' ');
+let kurveData = [], progData = [];
+function tegnKurve(e, pr){
+  if (e) kurveData = e; if (pr) progData = pr;
+  const svg = $('bsKurve'), W = svg.clientWidth || 320, H = 84, alle = kurveData.concat(progData).map(p=>mmol(p.sgv));
+  const lo = Math.min(2, ...alle), hi = Math.max(14, ...alle.map(v=>v+1));
+  const t0 = Date.now()-3*36e5, t1 = Date.now()+36e5, nå = Date.now();
+  const y = v => H-14 - (Math.min(hi,Math.max(lo,v))-lo)/(hi-lo)*(H-22), x = t => 4+(t-t0)/(t1-t0)*(W-12);
+  const linje = d => d.map(p=>`${x(p.date).toFixed(1)},${y(mmol(p.sgv)).toFixed(1)}`).join(' ');
   const l = kurveData[kurveData.length-1];
   svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  svg.innerHTML = `<rect x="0" y="${y(ns.hoy)}" width="${W}" height="${y(ns.lav)-y(ns.hoy)}" fill="#dff3e8"/><text x="2" y="${y(ns.hoy)-2}" font-size="10" fill="#4a5866">${fmt(ns.hoy)}</text><text x="2" y="${H-1}" font-size="10" fill="#4a5866">siste 3 timer</text>${pts?`<polyline fill="none" stroke="#15202b" stroke-width="2.5" stroke-linejoin="round" points="${pts}"/>`:''}${l?`<circle cx="${x(l.date)}" cy="${y(mmol(l.sgv))}" r="4" fill="#d9412b"/>`:''}`;
+  svg.innerHTML = `<rect x="0" y="${y(ns.hoy)}" width="${W}" height="${y(ns.lav)-y(ns.hoy)}" fill="#dff3e8"/>`
+    + `<text x="2" y="${y(ns.hoy)-3}" font-size="10" fill="#4a5866">${fmt(ns.hoy)}</text>`
+    + `<line x1="${x(nå)}" x2="${x(nå)}" y1="0" y2="${H-12}" stroke="#c9d3de"/>`
+    + `<text x="2" y="${H-1}" font-size="10" fill="#4a5866">−3 t</text><text x="${x(nå)}" y="${H-1}" font-size="10" fill="#4a5866" text-anchor="middle">nå</text><text x="${W-2}" y="${H-1}" font-size="10" fill="#4a5866" text-anchor="end">+1 t</text>`
+    + (kurveData.length ? `<polyline fill="none" stroke="#15202b" stroke-width="2.5" stroke-linejoin="round" points="${linje(kurveData)}"/>` : '')
+    + (progData.length ? `<polyline fill="none" stroke="#b5481f" stroke-width="2" stroke-dasharray="4 4" points="${linje(progData)}"/>` : '')
+    + (l ? `<circle cx="${x(l.date)}" cy="${y(mmol(l.sgv))}" r="4" fill="#d9412b"/>` : '');
 }
 const ro = new ResizeObserver(() => tegnKurve()); ro.observe($('bsKurve'));
 
