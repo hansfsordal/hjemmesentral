@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Hjemme">
+<title>Hjemmesentral</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="ikon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#f6f8fb;--kort:#fff;--ink:#15202b;--mute:#4a5866;--linje:#e6ebf1;--dag:#eef2f7;--rod:#d9412b;--bla:#1d4f91;--ok:#135c37;--okbg:#dff3e8;--hoy:#b5481f;--lav:#c8102e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;overflow:hidden}
+h1,h2{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.app{height:100vh;height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,32%);grid-template-rows:auto minmax(0,1fr);gap:16px;padding:max(20px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+header{grid-column:1/3;display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.dato{font-size:15px;font-weight:600;color:var(--mute)}
+h1{font:700 clamp(30px,4vw,44px)/1.05 'Space Grotesk',sans-serif;margin-top:4px}
+.klokke{font:500 clamp(52px,7vw,76px)/1 'Space Grotesk',sans-serif;letter-spacing:-2px;font-variant-numeric:tabular-nums}
+.kol{display:flex;flex-direction:column;gap:16px;min-height:0}
+.kort{background:var(--kort);border-radius:20px;padding:14px 18px;display:flex;flex-direction:column;gap:8px;min-height:0;overflow:hidden}
+.topp{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.topp h2{font-size:18px;font-weight:700}
+.liten{font-size:13px;color:var(--mute)}
+.knapp{min-height:40px;padding:0 14px;border-radius:12px;border:1px solid #c9d3de;background:#fff;font-weight:600;font-size:15px}
+.knapp.rod{background:var(--rod);border-color:var(--rod);color:#fff}
+.ikon{min-width:40px;padding:0}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+<div><div class="dato" id="dato">&nbsp;</div><h1 id="hilsen">Hei, familien</h1></div>
+<div class="klokke" id="klokke">--:--</div>
+</header>
+
+<style>
+.uke{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;height:clamp(150px,24vh,210px)}
+.dag{border-radius:12px;padding:8px 6px;display:flex;flex-direction:column;gap:5px;background:var(--dag);overflow:hidden}
+.dag.idag{background:var(--rod);color:#fff}
+.dag b{font-size:13px}
+.lapp{font-size:13px;line-height:1.25;padding:4px 6px;border-radius:6px;background:#fff;overflow-wrap:anywhere;border:0;text-align:left;width:100%}
+.idag .lapp{background:rgba(255,255,255,.2);color:#fff}
+.nyheter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:16px;flex:1;min-height:0}
+.sak{display:flex;gap:10px;font-size:14px;line-height:1.3;border-top:1px solid var(--linje);padding-top:7px}
+.sak span:first-child{color:var(--mute);font-variant-numeric:tabular-nums;flex:none}
+.sak span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+<div class="kol">
+<section class="kort">
+<div class="topp">
+<div style="display:flex;align-items:center;gap:6px">
+<button class="knapp ikon" id="forrige" aria-label="Forrige uke">‹</button>
+<h2 id="ukeTittel">Uke</h2>
+<button class="knapp ikon" id="neste" aria-label="Neste uke">›</button>
+</div>
+<div style="display:flex;gap:8px">
+<button class="knapp" id="aapneHandle">Handleliste</button>
+<button class="knapp rod" id="aapneNy">+ Legg til</button>
+</div>
+</div>
+<div class="uke" id="uke"></div>
+</section>
+<div class="nyheter" id="nyheter"></div>
+</div>
+
+<style>
+.bs-tall{font:700 56px/1 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}
+.bs-retn{display:flex;align-items:center;gap:6px;font-size:17px;font-weight:700}
+.merke{margin-left:auto;font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:var(--okbg);color:var(--ok);white-space:nowrap}
+.vaer{background:var(--bla);color:#fff}
+.vaer .liten{color:#fff;opacity:.85}
+.lekse{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3;min-height:40px}
+.lekse input{width:22px;height:22px;margin:0;accent-color:var(--rod);flex:none}
+</style>
+<aside class="kol">
+<section class="kort" id="bsKort">
+<div class="topp"><h2>Eva · blodsukker</h2><button class="knapp ikon" id="aapneOppsett" aria-label="Oppsett for Nightscout" style="border:0;min-height:32px">⚙︎</button></div>
+<div style="display:flex;align-items:center;gap:14px">
+<div class="bs-tall" id="bsTall">–</div>
+<div style="display:flex;flex-direction:column;gap:2px">
+<div class="bs-retn" id="bsRetn"></div>
+<div class="liten" id="bsInfo">Trykk ⚙︎ for å koble til Nightscout</div>
+</div>
+<span class="merke" id="bsMerke" hidden></span>
+</div>
+<svg id="bsKurve" width="100%" height="70" role="img" aria-label="Blodsukker siste tre timer"></svg>
+</section>
+
+<section class="kort vaer">
+<div style="display:flex;align-items:center;gap:12px">
+<div id="vaerIkon"></div>
+<div style="font:700 40px/1 'Space Grotesk',sans-serif" id="vaerTemp">–°</div>
+<div style="font-size:14px;line-height:1.3">Bodø nå<br><span id="vaerTekst">Henter …</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border-top:1px solid rgba(255,255,255,.3);padding-top:8px" id="vaerDager"></div>
+</section>
+
+<section class="kort" style="flex:1">
+<div class="topp"><h2>Lekser denne uka</h2><span class="liten" id="lekseUke"></span></div>
+<div id="lekser" style="overflow:auto"></div>
+</section>
+</aside>
+</div>
+
+<style>
+dialog{border:0;border-radius:20px;padding:22px;width:min(520px,92vw);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+dialog::backdrop{background:rgba(21,32,43,.45)}
+dialog h2{font-size:22px;margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:600;margin:10px 0 4px}
+input[type=text],input[type=url],input[type=password],input[type=number],select{width:100%;font:16px Inter,sans-serif;padding:10px 12px;border:1px solid #c9d3de;border-radius:10px;min-height:44px;-webkit-user-select:text;user-select:text}
+.rad{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.vare{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--linje);font-size:16px}
+.vare span{flex:1}
+</style>
+<dialog id="dlgNy">
+<form id="formNy">
+<h2>Legg til på huskelappen</h2>
+<label for="nyTekst">Hva skal huskes?</label>
+<input type="text" id="nyTekst" maxlength="60" required autocomplete="off">
+<label for="nyDag">Dag</label>
+<select id="nyDag"></select>
+<div class="rad"><button type="button" class="knapp" data-lukk>Avbryt</button><button class="knapp rod">Legg til</button></div>
+</form>
+</dialog>
+
+<dialog id="dlgLapp">
+<h2 id="lappTekst"></h2>
+<div class="rad"><button type="button" class="knapp" data-lukk>Behold</button><button type="button" class="knapp rod" id="slettLapp">Fjern</button></div>
+</dialog>
+
+<dialog id="dlgHandle">
+<h2>Handleliste</h2>
+<form id="formHandle" style="display:flex;gap:8px"><input type="text" id="handleTekst" maxlength="50" placeholder="Melk, brød …" autocomplete="off" aria-label="Ny vare"><button class="knapp rod">Legg til</button></form>
+<div id="handleListe" style="margin-top:10px;max-height:50vh;overflow:auto"></div>
+<div class="rad"><button type="button" class="knapp" id="tomHandle">Tøm avkryssede</button><button type="button" class="knapp" data-lukk>Lukk</button></div>
+</dialog>
+
+<dialog id="dlgOppsett">
+<form id="formOppsett">
+<h2>Nightscout</h2>
+<p class="liten" style="margin:0">Lagres bare på denne iPaden. Bruk et token med kun lesetilgang.</p>
+<label for="nsUrl">Adresse</label>
+<input type="url" id="nsUrl" placeholder="https://din-nightscout.no" autocomplete="off">
+<label for="nsToken">Lesetoken</label>
+<input type="password" id="nsToken" autocomplete="off">
+<div style="display:flex;gap:10px">
+<div style="flex:1"><label for="nsLav">Mål fra (mmol/L)</label><input type="number" id="nsLav" step="0.1" value="4"></div>
+<div style="flex:1"><label for="nsHoy">Mål til (mmol/L)</label><input type="number" id="nsHoy" step="0.1" value="10"></div>
+</div>
+<div class="rad"><button type="button" class="knapp" data-lukk>Avbryt</button><button class="knapp rod">Lagre</button></div>
+</form>
+</dialog>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const les = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
+const skriv = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+const DAGER = ['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'];
+const KORT = ['Søn','Man','Tir','Ons','Tor','Fre','Lør'];
+const MND = ['januar','februar','mars','april','mai','juni','juli','august','september','oktober','november','desember'];
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const hhmm = d => `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+function ukenr(d){ const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())); const n=t.getUTCDay()||7; t.setUTCDate(t.getUTCDate()+4-n); const y=new Date(Date.UTC(t.getUTCFullYear(),0,1)); return Math.ceil(((t-y)/864e5+1)/7) }
+function mandag(d){ const m=new Date(d.getFullYear(),d.getMonth(),d.getDate()); m.setDate(m.getDate()-((m.getDay()+6)%7)); return m }
+
+// Lukk-knapper i dialoger
+document.querySelectorAll('[data-lukk]').forEach(b => b.addEventListener('click', () => b.closest('dialog').close()));
+
+// Klokke
+function tikk(){
+  const n = new Date(), h = n.getHours();
+  $('klokke').textContent = hhmm(n);
+  $('dato').textContent = `${DAGER[n.getDay()][0].toUpperCase()+DAGER[n.getDay()].slice(1)} ${n.getDate()}. ${MND[n.getMonth()]} · uke ${ukenr(n)}`;
+  $('hilsen').textContent = h < 5 ? 'God natt, familien' : h < 10 ? 'God morgen, familien' : h < 18 ? 'God dag, familien' : 'God kveld, familien';
+}
+
+// Huskelapp
+let lapper = les('huskelapp', {}), ukeStart = mandag(new Date()), valgt = null;
+function tegnUke(){
+  const idag = iso(new Date());
+  $('ukeTittel').textContent = `Huskelapp · uke ${ukenr(ukeStart)}`;
+  let html = '', valg = '';
+  for (let i = 0; i < 7; i++){
+    const d = new Date(ukeStart); d.setDate(d.getDate()+i); const k = iso(d);
+    html += `<div class="dag${k===idag?' idag':''}"><b>${KORT[d.getDay()]} ${d.getDate()}</b>${(lapper[k]||[]).map((t,j)=>`<button class="lapp" data-k="${k}" data-i="${j}">${esc(t)}</button>`).join('')}</div>`;
+    valg += `<option value="${k}"${k===idag?' selected':''}>${DAGER[d.getDay()]} ${d.getDate()}. ${MND[d.getMonth()]}</option>`;
+  }
+  $('uke').innerHTML = html; $('nyDag').innerHTML = valg;
+}
+$('forrige').onclick = () => { ukeStart.setDate(ukeStart.getDate()-7); tegnUke() };
+$('neste').onclick = () => { ukeStart.setDate(ukeStart.getDate()+7); tegnUke() };
+$('aapneNy').onclick = () => { $('nyTekst').value=''; $('dlgNy').showModal(); $('nyTekst').focus() };
+$('formNy').onsubmit = e => { e.preventDefault(); const t=$('nyTekst').value.trim(), k=$('nyDag').value; if(!t) return; (lapper[k] ||= []).push(t); skriv('huskelapp', lapper); $('dlgNy').close(); tegnUke() };
+$('uke').onclick = e => { const b=e.target.closest('.lapp'); if(!b) return; valgt={k:b.dataset.k,i:+b.dataset.i}; $('lappTekst').textContent=b.textContent; $('dlgLapp').showModal() };
+$('slettLapp').onclick = () => { if(valgt){ lapper[valgt.k].splice(valgt.i,1); if(!lapper[valgt.k].length) delete lapper[valgt.k]; skriv('huskelapp', lapper) } $('dlgLapp').close(); tegnUke() };
+function ryddGamle(){ const grense=new Date(); grense.setDate(grense.getDate()-60); const g=iso(grense); for(const k in lapper) if(k<g) delete lapper[k]; skriv('huskelapp', lapper) }
+
+// Handleliste
+let handle = les('handleliste', []);
+function tegnHandle(){
+  $('handleListe').innerHTML = handle.length ? handle.map((v,i)=>`<label class="vare"><input type="checkbox" data-i="${i}"${v.ok?' checked':''} style="width:24px;height:24px;accent-color:var(--rod)"><span${v.ok?' style="text-decoration:line-through;color:var(--mute)"':''}>${esc(v.t)}</span></label>`).join('') : '<p class="liten">Lista er tom.</p>';
+  $('aapneHandle').textContent = `Handleliste (${handle.filter(v=>!v.ok).length})`;
+}
+$('aapneHandle').onclick = () => { $('dlgHandle').showModal() };
+$('formHandle').onsubmit = e => { e.preventDefault(); const t=$('handleTekst').value.trim(); if(!t) return; handle.push({t,ok:false}); $('handleTekst').value=''; skriv('handleliste',handle); tegnHandle() };
+$('handleListe').onchange = e => { const i=+e.target.dataset.i; handle[i].ok=e.target.checked; skriv('handleliste',handle); tegnHandle() };
+$('tomHandle').onclick = () => { handle = handle.filter(v=>!v.ok); skriv('handleliste',handle); tegnHandle() };
+
+// Nyheter og vær (fra data/feed.json, oppdateres hver time av GitHub)
+const FARGE = {'VG':'#c8102e','Avisa Nordland':'#1d4f91','NRK':'#15202b','TV 2':'#b5481f'};
+const SKY = '<path d="M7 17a4 4 0 1 1 1-7.9A5 5 0 0 1 17.6 10 3.5 3.5 0 1 1 17 17Z"/>';
+function vaerIkon(s){
+  const sol = '<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>';
+  let p = /snow|sleet/.test(s) ? SKY+'<path d="M9 20h.01M13 21h.01M17 20h.01"/>' : /rain/.test(s) ? SKY+'<path d="M9 20l-1 2M13 20l-1 2M17 20l-1 2"/>' : /clearsky|fair/.test(s) ? sol : SKY;
+  return `<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true">${p}</svg>`;
+}
+async function hentFeed(){
+  try {
+    const r = await fetch('data/feed.json?t='+Date.now(), {cache:'no-store'}); const d = await r.json();
+    const kilder = ['VG','Avisa Nordland','NRK','TV 2'].map(n => d.nyheter.find(x=>x.kilde===n) || {kilde:n,saker:[]});
+    $('nyheter').innerHTML = kilder.map(k => `<section class="kort"><div class="topp"><h2 style="font-size:16px;font-weight:800;color:${FARGE[k.kilde]}">${esc(k.kilde)}</h2><span class="liten">siste</span></div>${
+      k.saker.length ? k.saker.slice(0,2).map(s=>`<div class="sak"><span>${s.tid?hhmm(new Date(s.tid)):''}</span><span>${esc(s.tittel)}</span></div>`).join('') : '<p class="liten">Venter på første henting …</p>'}</section>`).join('');
+    const v = d.vaer;
+    if (v){
+      $('vaerIkon').innerHTML = vaerIkon(v.symbol); $('vaerTemp').textContent = v.temp+'°';
+      $('vaerTekst').textContent = `${v.tekst}, ${v.vind} m/s`;
+      $('vaerDager').innerHTML = v.dager.map(x=>`<div style="text-align:center;font-size:13px"><span style="opacity:.85">${KORT[new Date(x.dato+'T12:00').getDay()]}</span> <b style="font-size:16px">${x.temp}°</b></div>`).join('');
+    }
+  } catch(e) { console.warn('feed', e) }
+}
+
+// Lekser (data/lekser.json, oppdateres når du sender bilde av ukeplanen)
+async function hentLekser(){
+  try {
+    const d = await (await fetch('data/lekser.json?t='+Date.now(), {cache:'no-store'})).json();
+    const kryss = les('lekser-'+d.uke, {});
+    $('lekseUke').textContent = 'uke '+d.uke;
+    $('lekser').innerHTML = d.lekser.map((l,i)=>`<label class="lekse"><input type="checkbox" data-i="${i}"${kryss[i]?' checked':''}><span><b>${esc(l.fag)}</b> · ${esc(l.oppgave)}</span></label>`).join('');
+    $('lekser').onchange = e => { kryss[e.target.dataset.i] = e.target.checked; skriv('lekser-'+d.uke, kryss) };
+  } catch(e) { console.warn('lekser', e) }
+}
+
+// Blodsukker fra Nightscout
+const PIL = {DoubleUp:['M6 18 12 6 18 18','Stiger raskt'],SingleUp:['M12 19V5M6 11l6-6 6 6','Stiger'],FortyFiveUp:['M6 18 18 6M9 6h9v9','Stiger litt'],Flat:['M5 12h14M13 6l6 6-6 6','Stabil'],FortyFiveDown:['M6 6l12 12M18 9v9H9','Synker litt'],SingleDown:['M12 5v14M6 13l6 6 6-6','Synker'],DoubleDown:['M6 6l6 12 6-12','Synker raskt']};
+let ns = les('nightscout', {url:'',token:'',lav:4,hoy:10});
+const mmol = mg => mg/18.016;
+const fmt = x => x.toFixed(1).replace('.',',');
+$('aapneOppsett').onclick = () => { $('nsUrl').value=ns.url; $('nsToken').value=ns.token; $('nsLav').value=ns.lav; $('nsHoy').value=ns.hoy; $('dlgOppsett').showModal() };
+$('formOppsett').onsubmit = e => { e.preventDefault(); ns = {url:$('nsUrl').value.trim().replace(/\/+$/,''), token:$('nsToken').value.trim(), lav:+$('nsLav').value||4, hoy:+$('nsHoy').value||10}; skriv('nightscout', ns); $('dlgOppsett').close(); hentBS() };
+async function hentBS(){
+  if (!ns.url) return;
+  try {
+    const u = `${ns.url}/api/v1/entries/sgv.json?count=40${ns.token?'&token='+encodeURIComponent(ns.token):''}`;
+    const r = await fetch(u, {cache:'no-store'}); if (!r.ok) throw new Error('HTTP '+r.status);
+    const e = (await r.json()).filter(x=>x.sgv).sort((a,b)=>a.date-b.date);
+    if (!e.length) throw new Error('ingen data');
+    const siste = e[e.length-1], verdi = mmol(siste.sgv), min = Math.round((Date.now()-siste.date)/60000);
+    const forrige = e.filter(x=>x.date <= siste.date-14*60000).pop();
+    const gammel = min > 15;
+    $('bsTall').textContent = fmt(verdi);
+    $('bsTall').style.color = gammel ? 'var(--mute)' : 'var(--ink)';
+    const p = PIL[siste.direction], farge = verdi < ns.lav ? 'var(--lav)' : verdi > ns.hoy ? 'var(--hoy)' : 'var(--ink)';
+    $('bsRetn').style.color = farge;
+    $('bsRetn').innerHTML = p ? `<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p[0]}"/></svg>${p[1]}` : '';
+    const delta = forrige ? mmol(siste.sgv-forrige.sgv) : null;
+    $('bsInfo').textContent = `mmol/L${delta!==null?` · ${delta>=0?'+':'−'}${fmt(Math.abs(delta))} siste 15 min`:''} · ${min<1?'nå':min+' min siden'}`;
+    const m = $('bsMerke'); m.hidden = false;
+    if (gammel){ m.textContent='Gamle data'; m.style.background='#eef2f7'; m.style.color='var(--mute)' }
+    else if (verdi < ns.lav){ m.textContent='Lavt'; m.style.background='#fde2e2'; m.style.color='var(--lav)' }
+    else if (verdi > ns.hoy){ m.textContent='Høyt'; m.style.background='#fde9dc'; m.style.color='var(--hoy)' }
+    else { m.textContent='I mål'; m.style.background='var(--okbg)'; m.style.color='var(--ok)' }
+    tegnKurve(e.filter(x=>x.date > Date.now()-3*36e5));
+  } catch(err) {
+    $('bsInfo').textContent = 'Får ikke kontakt med Nightscout ('+err.message+')';
+    $('bsMerke').hidden = true;
+  }
+}
+let kurveData = [];
+function tegnKurve(e){
+  kurveData = e || kurveData; const svg = $('bsKurve'), W = svg.clientWidth || 320, H = 70;
+  const lo = 2, hi = 16, y = v => H-6 - (Math.min(hi,Math.max(lo,v))-lo)/(hi-lo)*(H-14), t0 = Date.now()-3*36e5, x = t => (t-t0)/(3*36e5)*(W-6);
+  const pts = kurveData.map(p=>`${x(p.date).toFixed(1)},${y(mmol(p.sgv)).toFixed(1)}`).join(' ');
+  const l = kurveData[kurveData.length-1];
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  svg.innerHTML = `<rect x="0" y="${y(ns.hoy)}" width="${W}" height="${y(ns.lav)-y(ns.hoy)}" fill="#dff3e8"/><text x="2" y="${y(ns.hoy)-2}" font-size="10" fill="#4a5866">${fmt(ns.hoy)}</text><text x="2" y="${H-1}" font-size="10" fill="#4a5866">siste 3 timer</text>${pts?`<polyline fill="none" stroke="#15202b" stroke-width="2.5" stroke-linejoin="round" points="${pts}"/>`:''}${l?`<circle cx="${x(l.date)}" cy="${y(mmol(l.sgv))}" r="4" fill="#d9412b"/>`:''}`;
+}
+const ro = new ResizeObserver(() => tegnKurve()); ro.observe($('bsKurve'));
+
+// Hold skjermen våken
+let laas = null;
+async function vaaken(){ try { if ('wakeLock' in navigator && !laas){ laas = await navigator.wakeLock.request('screen'); laas.addEventListener('release',()=>laas=null) } } catch {} }
+document.addEventListener('pointerdown', vaaken);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState==='visible'){ vaaken(); hentBS(); hentFeed() } });
+
+// Start
+tikk(); ryddGamle(); tegnUke(); tegnHandle(); hentFeed(); hentLekser(); hentBS();
+let sisteDag = iso(new Date());
+setInterval(() => { tikk(); const d = iso(new Date()); if (d !== sisteDag){ sisteDag = d; ukeStart = mandag(new Date()); tegnUke() } }, 10000);
+setInterval(hentBS, 2*60000);
+setInterval(() => { hentFeed(); hentLekser() }, 10*60000);
+setInterval(() => { if (new Date().getHours() === 4) location.reload() }, 36e5);
+}
+</script>
+</body>
+</html>
