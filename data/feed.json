@@ -1,10 +1,10 @@
 {
- "oppdatert": "2026-12-20T17:42:39.148087+00:00",
+ "oppdatert": "2026-12-20T21:29:22.181088+00:00",
  "vaer": {
-  "temp": 5,
+  "temp": 4,
   "vind": 6,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "symbol": "cloudy",
+  "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-22",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Kraftig nordlys over hele landet i kveld",
-     "lenke": "https://www.vg.no/rampelys/i/Pvyeab/kraftig-nordlys-over-hele-landet-i-kveld?utm_medium=rss",
-     "tid": "2026-12-20T17:12:38+00:00"
+     "tittel": "Aden Foyer (30) forlovet: – Lykkerus!",
+     "lenke": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
+     "tid": "2026-12-20T20:29:27+00:00"
     },
     {
-     "tittel": "Raser mot dommerne etter bronsetapet: – Vi er i totalt sjokk alle sammen",
-     "lenke": "https://www.vg.no/sport/i/9BEG8d/raser-mot-dommerne-etter-bronsetapet-vi-er-i-totalt-sjokk-alle-sammen?utm_medium=rss",
-     "tid": "2026-12-20T17:08:47+00:00"
+     "tittel": "Én drept etter Hizbollah-demonstrasjon i Beirut",
+     "lenke": "https://www.vg.no/nyheter/i/7P54wo/en-drept-etter-hizbollah-demonstrasjon-i-beirut?utm_medium=rss",
+     "tid": "2026-12-20T20:24:29+00:00"
     },
     {
-     "tittel": "Timothée Chalamet advarer mot KI: – Vi vil ikke dø, for faen",
-     "lenke": "https://www.vg.no/rampelys/i/xJ4wM8/timothee-chalamet-30-advarer-om-kunstig-intelligens?utm_medium=rss",
-     "tid": "2026-12-20T16:56:36+00:00"
+     "tittel": "Skuespillerdatter Lola Sheen: Trodde ikke hun ville bli 19 år",
+     "lenke": "https://www.vg.no/rampelys/i/mM1yzE/lola-sheen-trodde-ikke-hun-ville-bli-19?utm_medium=rss",
+     "tid": "2026-12-20T20:11:25+00:00"
     },
     {
-     "tittel": "Marius Lindvik i storform før Hoppuka – tok sin andre strake seier i Engelberg",
-     "lenke": "https://www.vg.no/sport/i/kM3yKv/marius-lindvik-i-storform-foer-hoppuka-tok-sin-andre-strake-seier-i-engelberg?utm_medium=rss",
-     "tid": "2026-12-20T16:48:03+00:00"
+     "tittel": "Premier League-klubben Ipswich i formkrise – sparker manageren",
+     "lenke": "https://www.vg.no/sport/i/0v4XlA/premier-league-klubben-ipswich-i-formkrise-sparker-manageren?utm_medium=rss",
+     "tid": "2026-12-20T20:02:25+00:00"
     },
     {
-     "tittel": "Norge sprakk igjen – tapte bronsen etter kjempedrama",
-     "lenke": "https://www.vg.no/sport/i/Br3vjg/reistad-satte-rekord-norge-tapte-bronsen-etter-kjempedrama?utm_medium=rss",
-     "tid": "2026-12-20T16:16:09+00:00"
+     "tittel": "Mann funnet skadet i hage – politiet mistenker knivstikking",
+     "lenke": "https://www.vg.no/nyheter/i/M51p20/sandefjord-funn-av-person-som-fremstaar-knivstukket?utm_medium=rss",
+     "tid": "2026-12-20T19:43:23+00:00"
     },
     {
-     "tittel": "Trafikkaos på hålkeføre ved Sjusjøen - 20 biler står fast",
-     "lenke": "https://www.vg.no/nyheter/i/oM68kV/trafikkaos-paa-haalkefoere-ved-sjusjoeen-20-biler-staar-fast?utm_medium=rss",
-     "tid": "2026-12-20T15:28:52+00:00"
+     "tittel": "Norsk EM-fiasko: Gjekstad varsler oppvask",
+     "lenke": "https://www.vg.no/sport/i/EbwLKG/norsk-em-fiasko-ole-gustav-gjekstad-varsler-oppvask?utm_medium=rss",
+     "tid": "2026-12-20T19:24:22+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
+     "tittel": "Sto i fare for å bli lagt ned – nå har de fått tildelt sårt trengte midler: – En arena for fellesskap",
+     "lenke": "https://www.an.no/sto-i-fare-for-a-bli-lagt-ned-na-har-de-fatt-tildelt-sart-trengte-midler-en-arena-for-fellesskap/s/80-4-90940",
+     "tid": "2026-12-20T21:00:05+00:00"
+    },
+    {
+     "tittel": "Vil legge om turstier – nå kommer det kritiske innspill fra flere hold",
+     "lenke": "https://www.an.no/vil-legge-om-turstier-na-kommer-det-kritiske-innspill-fra-flere-hold/s/80-4-88763",
+     "tid": "2026-12-20T20:00:52+00:00"
+    },
+    {
+     "tittel": "Skadet både båt og kai – så mye må de ut med",
+     "lenke": "https://www.an.no/skadet-bade-bat-og-kai-sa-mye-ma-de-ut-med/s/80-4-89564",
+     "tid": "2026-12-20T19:00:05+00:00"
+    },
+    {
+     "tittel": "Blir bedt om å ta større ansvar: – Skal være attraktivt å bo her også",
+     "lenke": "https://www.an.no/blir-bedt-om-a-ta-storre-ansvar-skal-vare-attraktivt-a-bo-her-ogsa/s/80-4-90385",
+     "tid": "2026-12-20T18:28:47+00:00"
+    },
+    {
+     "tittel": "Glimt-tallene etter Helstrup-exit - gir et interessant bilde",
+     "lenke": "https://www.an.no/glimt-tallene-etter-helstrup-exit-gir-et-interessant-bilde/s/80-4-88106",
+     "tid": "2026-12-20T17:47:03+00:00"
+    },
+    {
      "tittel": "Bli med inn på Forsvarets egen «Petter Smart»-avdeling: – Krigføringen utvikler seg raskere enn noen gang",
      "lenke": "https://www.an.no/bli-med-inn-pa-forsvarets-egen-petter-smart-avdeling-krigforingen-utvikler-seg-raskere-enn-noen-gang/s/80-4-90229",
      "tid": "2026-12-20T17:07:40+00:00"
-    },
-    {
-     "tittel": "Omtalt i franske Vogue: – Setter kommunen på kartet",
-     "lenke": "https://www.an.no/omtalt-i-franske-vogue-setter-kommunen-pa-kartet/s/80-4-86156",
-     "tid": "2026-12-20T15:51:54+00:00"
-    },
-    {
-     "tittel": "Leilighetskomplekset har fått vannskader – beboere kan få nedslående beskjed før jul",
-     "lenke": "https://www.an.no/leilighetskomplekset-har-fatt-vannskader-beboere-kan-fa-nedslaende-beskjed-for-jul/s/80-4-91345",
-     "tid": "2026-12-20T15:31:09+00:00"
-    },
-    {
-     "tittel": "Ingvild brukte et halvt år på å lage dette verket – nå vises det på Times Square",
-     "lenke": "https://www.an.no/ingvild-brukte-et-halvt-ar-pa-a-lage-dette-verket-na-vises-det-pa-times-square/s/80-4-87002",
-     "tid": "2026-12-20T15:02:17+00:00"
-    },
-    {
-     "tittel": "Stengte dørene i sentrum – snart åpner et nytt konsept",
-     "lenke": "https://www.an.no/stengte-dorene-i-sentrum-snart-apner-et-nytt-konsept/s/80-4-90220",
-     "tid": "2026-12-20T13:50:17+00:00"
-    },
-    {
-     "tittel": "Mariann ble sjokkert da hun oppdaget hva som hadde skjedd med bilen: – Frøs til i hele kroppen",
-     "lenke": "https://www.an.no/mariann-ble-sjokkert-da-hun-oppdaget-hva-som-hadde-skjedd-med-bilen-fros-til-i-hele-kroppen/s/80-4-91288",
-     "tid": "2026-12-20T12:05:45+00:00"
     }
    ]
   },
@@ -107,40 +107,55 @@
    "kilde": "NRK",
    "saker": [
     {
+     "tittel": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
+     "lenke": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
+     "tid": "2026-12-20T20:24:12+00:00"
+    },
+    {
+     "tittel": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
+     "lenke": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
+     "tid": "2026-12-20T20:14:51+00:00"
+    },
+    {
+     "tittel": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
+     "lenke": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
+     "tid": "2026-12-20T19:46:18+00:00"
+    },
+    {
+     "tittel": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
+     "lenke": "https://www.nrk.no/buskerud/xl/ulovlig-nettkasino-i-norge_-julie-spilte-bort-arv-og-lante-penger-pa-casinofriday-1.18067939",
+     "tid": "2026-12-20T19:11:17+00:00"
+    },
+    {
+     "tittel": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
+     "lenke": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
+     "tid": "2026-12-20T18:24:16+00:00"
+    },
+    {
      "tittel": "Mann ranet medisiner på apotek",
      "lenke": "https://www.nrk.no/artikkel/mann-ranet-medisiner-pa-apotek-1536602",
      "tid": "2026-12-20T17:17:58+00:00"
-    },
-    {
-     "tittel": "Iran har erklært én dags stenging av offentlig sektor som følge av gassmangel",
-     "lenke": "https://www.nrk.no/artikkel/iran-har-erklart-en-dags-stenging-av-offentlig-sektor-som-folge-av-gassmangel-1536598",
-     "tid": "2026-12-20T17:18:02+00:00"
-    },
-    {
-     "tittel": "Varsler kraftig nordlys i kveld – her er sjansen størst",
-     "lenke": "https://www.nrk.no/artikkel/varsler-kraftig-nordlys-i-kveld-her-er-sjansen-storst-1536596",
-     "tid": "2026-12-20T16:29:59+00:00"
-    },
-    {
-     "tittel": "Bekreftet: Norge legger inn protest",
-     "lenke": "https://www.nrk.no/artikkel/bekreftet-norge-legger-inn-protest-1536594",
-     "tid": "2026-12-20T16:15:48+00:00"
-    },
-    {
-     "tittel": "Alltid med Magnus",
-     "lenke": "https://www.nrk.no/artikkel/alltid-med-magnus-1535853",
-     "tid": "2026-12-20T14:23:24+00:00"
-    },
-    {
-     "tittel": "Norsk VM-sensasjon i dramatisk avslutning: – Hva er det som skjer?",
-     "lenke": "https://www.nrk.no/artikkel/norsk-vm-sensasjon-i-dramatisk-avslutning-hva-er-det-som-skjer-1536592",
-     "tid": "2026-12-20T13:48:26+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "FHI om meslingekrisen i USA: – Bekymringsfull",
+     "lenke": "https://www.tv2.no/nyheter/fhi-om-meslingekrisen-i-usa-bekymringsfull/19553461/",
+     "tid": "2026-12-20T20:52:31+00:00"
+    },
+    {
+     "tittel": "Spekulasjonene hagler: – Noe av det største vi har sett",
+     "lenke": "https://www.tv2.no/nyheter/spekulasjonene-hagler-noe-av-det-storste-vi-har-sett/19554092/",
+     "tid": "2026-12-20T19:25:22+00:00"
+    },
+    {
+     "tittel": "Rasar etter TV 2-avsløring: – Mista trua på politiet",
+     "lenke": "https://www.tv2.no/nyheter/rasar-etter-tv-2-avsloring-mista-trua-pa-politiet/19476431/",
+     "tid": "2026-12-20T18:59:50+00:00"
+    },
     {
      "tittel": "Forbudt i fjor, nå er det lov",
      "lenke": "https://www.tv2.no/nyheter/forbudt-i-fjor-men-na-kan-barna-pynte-pepperkakene-igjen/19538143/",
@@ -155,27 +170,17 @@
      "tittel": "Trump: – Vi har sendt inn en rapport om valgfusk",
      "lenke": "https://www.tv2.no/nyheter/trump-vi-har-sendt-inn-en-rapport-om-valgfusk/19553531/",
      "tid": "2026-12-20T12:24:59+00:00"
-    },
-    {
-     "tittel": "Rives ut av hyllene: – Dumt å innta med julematen",
-     "lenke": "https://www.tv2.no/nyheter/rives-ut-av-hyllene-dumt-a-innta-med-julematen/19545488/",
-     "tid": "2026-12-20T12:15:31+00:00"
-    },
-    {
-     "tittel": "Derfor pynter vi juletreet",
-     "lenke": "https://www.tv2.no/nyheter/derfor-pynter-vi-juletreet/19553257/",
-     "tid": "2026-12-20T09:45:13+00:00"
-    },
-    {
-     "tittel": "Hemmelig møte på golfbanen",
-     "lenke": "https://www.tv2.no/nyheter/hemmelig-mote-pa-golfbanen/19548465/",
-     "tid": "2026-12-20T07:09:13+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Mathilde kom egentlig for å gå på skole: – Ble mye bedre enn jeg trodde",
+     "lenke": "https://www.fremover.no/mathilde-kom-egentlig-for-a-ga-pa-skole-ble-mye-bedre-enn-jeg-trodde/f/80-17-45400",
+     "tid": "2026-12-20T21:09:23+00:00"
+    },
     {
      "tittel": "Går hardt ut mot varaordføreren: – Uverdig og pinlig",
      "lenke": "https://www.fremover.no/gar-hardt-ut-mot-varaordforeren-uverdig-og-pinlig/s/80-17-45313",
@@ -200,11 +205,6 @@
      "tittel": "Flytter konferansen fra Narvik: – Det har ikke vært lett",
      "lenke": "https://www.fremover.no/flytter-konferansen-fra-narvik-det-har-ikke-vart-lett/s/80-17-44665",
      "tid": "2026-12-20T13:08:12+00:00"
-    },
-    {
-     "tittel": "Hedret etter over 20 år: – Umulig å telle timene",
-     "lenke": "https://www.fremover.no/hedret-etter-over-20-ar-umulig-a-telle-timene/s/80-17-44839",
-     "tid": "2026-12-20T11:46:48+00:00"
     }
    ]
   }
