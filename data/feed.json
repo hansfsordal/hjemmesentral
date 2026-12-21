@@ -1,8 +1,8 @@
 {
- "oppdatert": "2026-12-20T21:29:22.181088+00:00",
+ "oppdatert": "2026-12-21T01:11:46.570380+00:00",
  "vaer": {
-  "temp": 4,
-  "vind": 6,
+  "temp": 5,
+  "vind": 4,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
@@ -14,19 +14,19 @@
    },
    {
     "dato": "2026-12-23",
-    "temp": 0,
+    "temp": 1,
     "symbol": "cloudy",
     "tekst": "Skyet"
    },
    {
     "dato": "2026-12-24",
     "temp": 1,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    },
    {
     "dato": "2026-12-25",
-    "temp": 3,
+    "temp": 4,
     "symbol": "lightrain",
     "tekst": "Lett regn"
    }
@@ -37,40 +37,55 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Aden Foyer (30) forlovet: – Lykkerus!",
-     "lenke": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
-     "tid": "2026-12-20T20:29:27+00:00"
+     "tittel": "William forsvant som treåring – nå er konklusjonen klar",
+     "lenke": "https://www.vg.no/nyheter/i/qOR7vo/forsvant-som-treaaring-kan-faa-nye-svar-etter-tolv-aar?utm_medium=rss",
+     "tid": "2026-12-21T00:38:10+00:00"
     },
     {
-     "tittel": "Én drept etter Hizbollah-demonstrasjon i Beirut",
-     "lenke": "https://www.vg.no/nyheter/i/7P54wo/en-drept-etter-hizbollah-demonstrasjon-i-beirut?utm_medium=rss",
-     "tid": "2026-12-20T20:24:29+00:00"
+     "tittel": "Drivstofflekkasje og dårlig vær stanset Starship-oppskyting",
+     "lenke": "https://www.vg.no/nyheter/i/Br3vQv/drivstofflekkasje-og-daarlig-vaer-stanset-starship-oppskyting?utm_medium=rss",
+     "tid": "2026-12-21T00:30:49+00:00"
     },
     {
-     "tittel": "Skuespillerdatter Lola Sheen: Trodde ikke hun ville bli 19 år",
-     "lenke": "https://www.vg.no/rampelys/i/mM1yzE/lola-sheen-trodde-ikke-hun-ville-bli-19?utm_medium=rss",
-     "tid": "2026-12-20T20:11:25+00:00"
+     "tittel": "Kongelig jul bak kulissene: Slik har vi ikke sett dem før",
+     "lenke": "https://www.vg.no/rampelys/i/z0rQP1/julekortet-2026-her-er-julebildene-fra-europas-kongefamilier?utm_medium=rss",
+     "tid": "2026-12-20T23:52:37+00:00"
     },
     {
-     "tittel": "Premier League-klubben Ipswich i formkrise – sparker manageren",
-     "lenke": "https://www.vg.no/sport/i/0v4XlA/premier-league-klubben-ipswich-i-formkrise-sparker-manageren?utm_medium=rss",
-     "tid": "2026-12-20T20:02:25+00:00"
+     "tittel": "Bombegruppe på vei - mistenkelig gjenstand i tunnel i Bergen",
+     "lenke": "https://www.vg.no/nyheter/i/pMp4a6/bombegruppe-paa-vei-mistenkelig-gjenstand-i-tunnel-i-bergen?utm_medium=rss",
+     "tid": "2026-12-20T23:16:33+00:00"
     },
     {
-     "tittel": "Mann funnet skadet i hage – politiet mistenker knivstikking",
-     "lenke": "https://www.vg.no/nyheter/i/M51p20/sandefjord-funn-av-person-som-fremstaar-knivstukket?utm_medium=rss",
-     "tid": "2026-12-20T19:43:23+00:00"
+     "tittel": "KI-ekspert etter advarsel: Må temmes med «hjernekirurgi»",
+     "lenke": "https://www.vg.no/nyheter/i/53nyLW/google-forsker-slutter-advarer-mot-ki-tsjernobyl?utm_medium=rss",
+     "tid": "2026-12-20T22:24:04+00:00"
     },
     {
-     "tittel": "Norsk EM-fiasko: Gjekstad varsler oppvask",
-     "lenke": "https://www.vg.no/sport/i/EbwLKG/norsk-em-fiasko-ole-gustav-gjekstad-varsler-oppvask?utm_medium=rss",
-     "tid": "2026-12-20T19:24:22+00:00"
+     "tittel": "Real Madrid vant stort – men har en «umulig» oppgave",
+     "lenke": "https://www.vg.no/sport/i/r8WGj8/real-madrid-vant-stort-men-har-en-umulig-oppgave?utm_medium=rss",
+     "tid": "2026-12-20T21:53:58+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Stanset med ekstrem promille i Bodø: - Livsfarlig",
+     "lenke": "https://www.an.no/stanset-med-ekstrem-promille-i-bodo-livsfarlig/s/80-4-87242",
+     "tid": "2026-12-20T23:01:00+00:00"
+    },
+    {
+     "tittel": "Betaler elevene for å droppe rus: – Kommer godt med",
+     "lenke": "https://www.an.no/betaler-elevene-for-a-droppe-rus-kommer-godt-med/s/80-4-89711",
+     "tid": "2026-12-20T23:01:00+00:00"
+    },
+    {
+     "tittel": "Mann i 80-årene sendte nakenbilder",
+     "lenke": "https://www.an.no/mann-i-80-arene-sendte-nakenbilder/s/80-4-88451",
+     "tid": "2026-12-20T21:59:52+00:00"
+    },
     {
      "tittel": "Sto i fare for å bli lagt ned – nå har de fått tildelt sårt trengte midler: – En arena for fellesskap",
      "lenke": "https://www.an.no/sto-i-fare-for-a-bli-lagt-ned-na-har-de-fatt-tildelt-sart-trengte-midler-en-arena-for-fellesskap/s/80-4-90940",
@@ -85,27 +100,17 @@
      "tittel": "Skadet både båt og kai – så mye må de ut med",
      "lenke": "https://www.an.no/skadet-bade-bat-og-kai-sa-mye-ma-de-ut-med/s/80-4-89564",
      "tid": "2026-12-20T19:00:05+00:00"
-    },
-    {
-     "tittel": "Blir bedt om å ta større ansvar: – Skal være attraktivt å bo her også",
-     "lenke": "https://www.an.no/blir-bedt-om-a-ta-storre-ansvar-skal-vare-attraktivt-a-bo-her-ogsa/s/80-4-90385",
-     "tid": "2026-12-20T18:28:47+00:00"
-    },
-    {
-     "tittel": "Glimt-tallene etter Helstrup-exit - gir et interessant bilde",
-     "lenke": "https://www.an.no/glimt-tallene-etter-helstrup-exit-gir-et-interessant-bilde/s/80-4-88106",
-     "tid": "2026-12-20T17:47:03+00:00"
-    },
-    {
-     "tittel": "Bli med inn på Forsvarets egen «Petter Smart»-avdeling: – Krigføringen utvikler seg raskere enn noen gang",
-     "lenke": "https://www.an.no/bli-med-inn-pa-forsvarets-egen-petter-smart-avdeling-krigforingen-utvikler-seg-raskere-enn-noen-gang/s/80-4-90229",
-     "tid": "2026-12-20T17:07:40+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "49 millionar kan snart stå utan mat",
+     "lenke": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
+     "tid": "2026-12-20T22:01:40+00:00"
+    },
     {
      "tittel": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
      "lenke": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
@@ -130,11 +135,6 @@
      "tittel": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
      "lenke": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
      "tid": "2026-12-20T18:24:16+00:00"
-    },
-    {
-     "tittel": "Mann ranet medisiner på apotek",
-     "lenke": "https://www.nrk.no/artikkel/mann-ranet-medisiner-pa-apotek-1536602",
-     "tid": "2026-12-20T17:17:58+00:00"
     }
    ]
   },
@@ -177,6 +177,11 @@
    "kilde": "Fremover",
    "saker": [
     {
+     "tittel": "Kjøpte dette for fem millioner i april – nå deler av bygget solgt for 8,7 millioner",
+     "lenke": "https://www.fremover.no/kjopte-dette-for-fem-millioner-i-april-na-deler-av-bygget-solgt-for-8-7-millioner/s/80-17-44761",
+     "tid": "2026-12-20T23:01:00+00:00"
+    },
+    {
      "tittel": "Mathilde kom egentlig for å gå på skole: – Ble mye bedre enn jeg trodde",
      "lenke": "https://www.fremover.no/mathilde-kom-egentlig-for-a-ga-pa-skole-ble-mye-bedre-enn-jeg-trodde/f/80-17-45400",
      "tid": "2026-12-20T21:09:23+00:00"
@@ -200,11 +205,6 @@
      "tittel": "Et legevaktevangelium",
      "lenke": "https://www.fremover.no/et-legevaktevangelium/o/80-17-44779",
      "tid": "2026-12-20T15:53:21+00:00"
-    },
-    {
-     "tittel": "Flytter konferansen fra Narvik: – Det har ikke vært lett",
-     "lenke": "https://www.fremover.no/flytter-konferansen-fra-narvik-det-har-ikke-vart-lett/s/80-17-44665",
-     "tid": "2026-12-20T13:08:12+00:00"
     }
    ]
   }
