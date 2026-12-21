@@ -7,6 +7,8 @@
 <meta name="robots" content="noindex">
 <title>Blodsukker</title>
 <link rel="manifest" href="manifest.json">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="ikon-192.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
 <style>
 :root{--natt:#0f1d2e;--panel:#17293f;--linje:#25405f;--hvit:#fff;--mute:#a9b8c9;--felt:#0f6b4f;--rod:#d9412b}
@@ -136,6 +138,7 @@ if (h.get('ns')) {
   history.replaceState(null, '', location.pathname);
 }
 const cfg = les('bs-oppsett', null);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 
 $('skjema').onsubmit = e => {
   e.preventDefault();
