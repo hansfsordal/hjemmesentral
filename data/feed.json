@@ -1,28 +1,28 @@
 {
- "oppdatert": "2026-12-21T01:11:46.570380+00:00",
+ "oppdatert": "2026-12-21T08:46:10.526453+00:00",
  "vaer": {
-  "temp": 5,
-  "vind": 4,
+  "temp": 3,
+  "vind": 5,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-22",
-    "temp": 2,
+    "temp": 1,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2026-12-23",
-    "temp": 1,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 3,
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2026-12-24",
-    "temp": 1,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 2,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
    },
    {
     "dato": "2026-12-25",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "William forsvant som treåring – nå er konklusjonen klar",
-     "lenke": "https://www.vg.no/nyheter/i/qOR7vo/forsvant-som-treaaring-kan-faa-nye-svar-etter-tolv-aar?utm_medium=rss",
-     "tid": "2026-12-21T00:38:10+00:00"
+     "tittel": "Mann døde av malaria i Lillehammer",
+     "lenke": "https://www.vg.no/nyheter/i/8PBv72/mann-doede-av-malaria-i-lillehammer?utm_medium=rss",
+     "tid": "2026-12-21T08:07:18+00:00"
     },
     {
-     "tittel": "Drivstofflekkasje og dårlig vær stanset Starship-oppskyting",
-     "lenke": "https://www.vg.no/nyheter/i/Br3vQv/drivstofflekkasje-og-daarlig-vaer-stanset-starship-oppskyting?utm_medium=rss",
-     "tid": "2026-12-21T00:30:49+00:00"
+     "tittel": "Opplysninger til VG: Landbruks­minister Nils Kristen Sandtrøen på vei ut av regjeringen",
+     "lenke": "https://www.vg.no/nyheter/i/ezPX6M/statsministeren-varsler-endringer-i-regjeringen?utm_medium=rss",
+     "tid": "2026-12-21T08:02:44+00:00"
     },
     {
-     "tittel": "Kongelig jul bak kulissene: Slik har vi ikke sett dem før",
-     "lenke": "https://www.vg.no/rampelys/i/z0rQP1/julekortet-2026-her-er-julebildene-fra-europas-kongefamilier?utm_medium=rss",
-     "tid": "2026-12-20T23:52:37+00:00"
+     "tittel": "Alvorlig ulykke på Jæren – fløyet til sykehus",
+     "lenke": "https://www.vg.no/nyheter/i/lMzbO7/alvorlig-ulykke-paa-jaeren-floeyet-til-sykehus?utm_medium=rss",
+     "tid": "2026-12-21T07:37:36+00:00"
     },
     {
-     "tittel": "Bombegruppe på vei - mistenkelig gjenstand i tunnel i Bergen",
-     "lenke": "https://www.vg.no/nyheter/i/pMp4a6/bombegruppe-paa-vei-mistenkelig-gjenstand-i-tunnel-i-bergen?utm_medium=rss",
-     "tid": "2026-12-20T23:16:33+00:00"
+     "tittel": "KI-agenter laget «datter» og inviterte til bryllup",
+     "lenke": "https://www.vg.no/nyheter/i/0v4kLB/openai-ki-agenter-laget-bryllup-og-kunst?utm_medium=rss",
+     "tid": "2026-12-21T07:32:18+00:00"
     },
     {
-     "tittel": "KI-ekspert etter advarsel: Må temmes med «hjernekirurgi»",
-     "lenke": "https://www.vg.no/nyheter/i/53nyLW/google-forsker-slutter-advarer-mot-ki-tsjernobyl?utm_medium=rss",
-     "tid": "2026-12-20T22:24:04+00:00"
+     "tittel": "NFF delte ut 1,25 millioner i pyrobøter – disse fikk svi mest",
+     "lenke": "https://www.vg.no/sport/i/vkObkm/eliteserien-slik-fordelte-pyroboetene-seg-i-2026?utm_medium=rss",
+     "tid": "2026-12-21T07:03:34+00:00"
     },
     {
-     "tittel": "Real Madrid vant stort – men har en «umulig» oppgave",
-     "lenke": "https://www.vg.no/sport/i/r8WGj8/real-madrid-vant-stort-men-har-en-umulig-oppgave?utm_medium=rss",
-     "tid": "2026-12-20T21:53:58+00:00"
+     "tittel": "Senja kan innføre turist­skatt",
+     "lenke": "https://www.vg.no/nyheter/i/M51qn0/senja-kommune-kan-kreve-turistskatt?utm_medium=rss",
+     "tid": "2026-12-21T06:39:46+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Stanset med ekstrem promille i Bodø: - Livsfarlig",
-     "lenke": "https://www.an.no/stanset-med-ekstrem-promille-i-bodo-livsfarlig/s/80-4-87242",
-     "tid": "2026-12-20T23:01:00+00:00"
+     "tittel": "Slik skjules virkeligheten i eldreomsorgen og barnevernet",
+     "lenke": "https://www.an.no/slik-skjules-virkeligheten-i-eldreomsorgen-og-barnevernet/o/80-4-91240",
+     "tid": "2026-12-21T08:39:39+00:00"
     },
     {
-     "tittel": "Betaler elevene for å droppe rus: – Kommer godt med",
-     "lenke": "https://www.an.no/betaler-elevene-for-a-droppe-rus-kommer-godt-med/s/80-4-89711",
-     "tid": "2026-12-20T23:01:00+00:00"
+     "tittel": "Stryk til nasjonalparkstyret – hvor lenge skal vi akseptere manglende kompetanse i verneområdeforvaltningen?",
+     "lenke": "https://www.an.no/stryk-til-nasjonalparkstyret-hvor-lenge-skal-vi-akseptere-manglende-kompetanse-i-verneomradeforvaltningen/o/80-4-91144",
+     "tid": "2026-12-21T08:36:02+00:00"
     },
     {
-     "tittel": "Mann i 80-årene sendte nakenbilder",
-     "lenke": "https://www.an.no/mann-i-80-arene-sendte-nakenbilder/s/80-4-88451",
-     "tid": "2026-12-20T21:59:52+00:00"
+     "tittel": "Ring noen før jul, kanskje betyr det mer enn du tror",
+     "lenke": "https://www.an.no/ring-noen-for-jul-kanskje-betyr-det-mer-enn-du-tror/o/80-4-90904",
+     "tid": "2026-12-21T08:33:15+00:00"
     },
     {
-     "tittel": "Sto i fare for å bli lagt ned – nå har de fått tildelt sårt trengte midler: – En arena for fellesskap",
-     "lenke": "https://www.an.no/sto-i-fare-for-a-bli-lagt-ned-na-har-de-fatt-tildelt-sart-trengte-midler-en-arena-for-fellesskap/s/80-4-90940",
-     "tid": "2026-12-20T21:00:05+00:00"
+     "tittel": "Det må bli lettere å utvikle og forvalte eiendom i Norge",
+     "lenke": "https://www.an.no/det-ma-bli-lettere-a-utvikle-og-forvalte-eiendom-i-norge/o/80-4-90844",
+     "tid": "2026-12-21T08:29:30+00:00"
     },
     {
-     "tittel": "Vil legge om turstier – nå kommer det kritiske innspill fra flere hold",
-     "lenke": "https://www.an.no/vil-legge-om-turstier-na-kommer-det-kritiske-innspill-fra-flere-hold/s/80-4-88763",
-     "tid": "2026-12-20T20:00:52+00:00"
+     "tittel": "La jula bli varm uten at det tar fyr!",
+     "lenke": "https://www.an.no/la-jula-bli-varm-uten-at-det-tar-fyr/o/80-4-91435",
+     "tid": "2026-12-21T08:24:44+00:00"
     },
     {
-     "tittel": "Skadet både båt og kai – så mye må de ut med",
-     "lenke": "https://www.an.no/skadet-bade-bat-og-kai-sa-mye-ma-de-ut-med/s/80-4-89564",
-     "tid": "2026-12-20T19:00:05+00:00"
+     "tittel": "Varsler endringer i regjeringen",
+     "lenke": "https://www.an.no/varsler-endringer-i-regjeringen/s/80-4-91417",
+     "tid": "2026-12-21T08:09:27+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "49 millionar kan snart stå utan mat",
-     "lenke": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
-     "tid": "2026-12-20T22:01:40+00:00"
+     "tittel": "Statsministeren varsler endringer i regjeringen",
+     "lenke": "https://www.nrk.no/artikkel/statsministeren-varsler-endringer-i-regjeringen-1536621",
+     "tid": "2026-12-21T08:03:26+00:00"
     },
     {
-     "tittel": "Mulig knivstikking: Mann funnet skadd i hage i Sandefjord",
-     "lenke": "https://www.nrk.no/artikkel/mulig-knivstikking-mann-funnet-skadd-i-hage-i-sandefjord-1536610",
-     "tid": "2026-12-20T20:24:12+00:00"
+     "tittel": "Éin person var fastklemt etter kollisjon på Jærvegen",
+     "lenke": "https://www.nrk.no/artikkel/ein-person-var-fastklemt-etter-kollisjon-pa-jarvegen-1536618",
+     "tid": "2026-12-21T06:55:27+00:00"
     },
     {
-     "tittel": "Kampen om ledervervet: – Tar på meg oppgavene partiet ønsker",
-     "lenke": "https://www.nrk.no/artikkel/kampen-om-ledervervet-tar-pa-meg-oppgavene-partiet-onsker-1536548",
-     "tid": "2026-12-20T20:14:51+00:00"
+     "tittel": "E134 Haukelivegen opna for trafikk igjen etter trafikkulukke",
+     "lenke": "https://www.nrk.no/artikkel/e134-haukelivegen-opna-for-trafikk-igjen-etter-trafikkulukke-1536612",
+     "tid": "2026-12-21T05:05:38+00:00"
     },
     {
-     "tittel": "Henter inn superstjerner som trenere: – Det er litt desperasjon",
-     "lenke": "https://www.nrk.no/artikkel/henter-inn-superstjerner-som-trenere-det-er-litt-desperasjon-1536102",
-     "tid": "2026-12-20T19:46:18+00:00"
+     "tittel": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+     "lenke": "https://www.nrk.no/artikkel/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet-1536615",
+     "tid": "2026-12-21T05:47:14+00:00"
     },
     {
-     "tittel": "Julie spilte bort alt på nettkasino: – Som en desperat ekskjæreste",
-     "lenke": "https://www.nrk.no/buskerud/xl/ulovlig-nettkasino-i-norge_-julie-spilte-bort-arv-og-lante-penger-pa-casinofriday-1.18067939",
-     "tid": "2026-12-20T19:11:17+00:00"
+     "tittel": "Kong Haakon: – Naturlig at Marius kunne være med",
+     "lenke": "https://www.nrk.no/artikkel/kong-haakon-naturlig-at-marius-kunne-vare-med-1535992",
+     "tid": "2026-12-21T05:29:39+00:00"
     },
     {
-     "tittel": "Haaland reagerte på straffesituasjon i gigantoppgjøret: – I alle dager",
-     "lenke": "https://www.nrk.no/artikkel/haaland-reagerte-pa-straffesituasjon-i-gigantoppgjoret-i-alle-dager-1536604",
-     "tid": "2026-12-20T18:24:16+00:00"
+     "tittel": "Advarer før ny skredsesong",
+     "lenke": "https://www.nrk.no/artikkel/advarer-for-ny-skredsesong-1535106",
+     "tid": "2026-12-21T04:14:51+00:00"
     }
    ]
   },
@@ -142,40 +142,50 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "FHI om meslingekrisen i USA: – Bekymringsfull",
-     "lenke": "https://www.tv2.no/nyheter/fhi-om-meslingekrisen-i-usa-bekymringsfull/19553461/",
-     "tid": "2026-12-20T20:52:31+00:00"
+     "tittel": "Grønlands ledere forberedte seg på å bli bortført av USA",
+     "lenke": "https://www.tv2.no/nyheter/gronlands-ledere-forberedte-seg-pa-a-bli-bortfort-av-usa/19555305/",
+     "tid": "2026-12-21T07:30:23+00:00"
     },
     {
-     "tittel": "Spekulasjonene hagler: – Noe av det største vi har sett",
-     "lenke": "https://www.tv2.no/nyheter/spekulasjonene-hagler-noe-av-det-storste-vi-har-sett/19554092/",
-     "tid": "2026-12-20T19:25:22+00:00"
+     "tittel": "I dag er årets mørkeste dag",
+     "lenke": "https://www.tv2.no/nyheter/i-dag-er-arets-morkeste-dag/19555212/",
+     "tid": "2026-12-21T06:34:39+00:00"
     },
     {
-     "tittel": "Rasar etter TV 2-avsløring: – Mista trua på politiet",
-     "lenke": "https://www.tv2.no/nyheter/rasar-etter-tv-2-avsloring-mista-trua-pa-politiet/19476431/",
-     "tid": "2026-12-20T18:59:50+00:00"
+     "tittel": "– Vi er røde prikker på fiendens kart",
+     "lenke": "https://www.tv2.no/nyheter/vi-er-rode-prikker-pa-fiendens-kart/19521558/",
+     "tid": "2026-12-21T06:26:23+00:00"
     },
     {
-     "tittel": "Forbudt i fjor, nå er det lov",
-     "lenke": "https://www.tv2.no/nyheter/forbudt-i-fjor-men-na-kan-barna-pynte-pepperkakene-igjen/19538143/",
-     "tid": "2026-12-20T15:44:21+00:00"
+     "tittel": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+     "lenke": "https://www.tv2.no/nyheter/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/19555116/",
+     "tid": "2026-12-21T05:46:36+00:00"
     },
     {
-     "tittel": "Ble nektet å ha med baby: – Føler oss lurt",
-     "lenke": "https://www.tv2.no/nyheter/ble-nektet-a-ha-med-baby-foler-oss-lurt/19541557/",
-     "tid": "2026-12-20T15:26:36+00:00"
+     "tittel": "Etterspør nye prøver: – Forventer tydelig plan",
+     "lenke": "https://www.tv2.no/nyheter/etterspor-nye-prover-forventer-tydelig-plan/19521391/",
+     "tid": "2026-12-21T05:05:38+00:00"
     },
     {
-     "tittel": "Trump: – Vi har sendt inn en rapport om valgfusk",
-     "lenke": "https://www.tv2.no/nyheter/trump-vi-har-sendt-inn-en-rapport-om-valgfusk/19553531/",
-     "tid": "2026-12-20T12:24:59+00:00"
+     "tittel": "Lance Henriksen (86) er død",
+     "lenke": "https://www.tv2.no/nyheter/lance-henriksen-86-er-dod/19555060/",
+     "tid": "2026-12-21T04:08:57+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Trafikkulykke på Ankenes",
+     "lenke": "https://www.fremover.no/trafikkulykke-pa-ankenes/s/80-17-45469",
+     "tid": "2026-12-21T06:31:10+00:00"
+    },
+    {
+     "tittel": "Har vokst til milliardkonsern – nå dropper de engelsk stammespråk",
+     "lenke": "https://www.fremover.no/har-vokst-til-milliardkonsern-na-dropper-de-engelsk-stammesprak/s/80-17-42546",
+     "tid": "2026-12-21T04:00:00+00:00"
+    },
     {
      "tittel": "Kjøpte dette for fem millioner i april – nå deler av bygget solgt for 8,7 millioner",
      "lenke": "https://www.fremover.no/kjopte-dette-for-fem-millioner-i-april-na-deler-av-bygget-solgt-for-8-7-millioner/s/80-17-44761",
@@ -195,16 +205,6 @@
      "tittel": "Svette gutter dropper julestresset",
      "lenke": "https://www.fremover.no/svette-gutter-dropper-julestresset/s/80-17-45292",
      "tid": "2026-12-20T16:09:50+00:00"
-    },
-    {
-     "tittel": "Her tar gutta adventsbadet",
-     "lenke": "https://www.fremover.no/her-tar-gutta-adventsbadet/v/80-17-45322",
-     "tid": "2026-12-20T16:09:46+00:00"
-    },
-    {
-     "tittel": "Et legevaktevangelium",
-     "lenke": "https://www.fremover.no/et-legevaktevangelium/o/80-17-44779",
-     "tid": "2026-12-20T15:53:21+00:00"
     }
    ]
   }
