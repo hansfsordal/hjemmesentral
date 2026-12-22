@@ -1,8 +1,8 @@
 {
- "oppdatert": "2026-12-22T16:39:55.191425+00:00",
+ "oppdatert": "2026-12-22T21:53:41.958802+00:00",
  "vaer": {
-  "temp": 1,
-  "vind": 6,
+  "temp": 2,
+  "vind": 7,
   "symbol": "partlycloudy",
   "tekst": "Delvis skyet",
   "dager": [
@@ -15,8 +15,8 @@
    {
     "dato": "2026-12-25",
     "temp": 4,
-    "symbol": "lightrain",
-    "tekst": "Lett regn"
+    "symbol": "rain",
+    "tekst": "Regn"
    },
    {
     "dato": "2026-12-26",
@@ -26,7 +26,7 @@
    },
    {
     "dato": "2026-12-27",
-    "temp": 3,
+    "temp": 2,
     "symbol": "cloudy",
     "tekst": "Skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Julegavene dukket aldri opp: Fikk samme beskjed ni ganger",
-     "lenke": "https://www.vg.no/nyheter/i/KLpXK4/julegavene-dukket-aldri-opp-fikk-samme-melding-fra-helthjem-ni-ganger?utm_medium=rss",
-     "tid": "2026-12-22T15:57:44+00:00"
+     "tittel": "Israels ferske statsminister møter Trump for første gang",
+     "lenke": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
+     "tid": "2026-12-22T21:46:19+00:00"
     },
     {
-     "tittel": "Diego Maradonas lege dømt til ti år i fengsel",
-     "lenke": "https://www.vg.no/sport/i/mM1EJl/leopoldo-luque-doemt-for-diego-maradonas-doed?utm_medium=rss",
-     "tid": "2026-12-22T15:31:32+00:00"
+     "tittel": "Denne kongen nekter å svare om julegaver",
+     "lenke": "https://www.vg.no/rampelys/i/z0r7eO/hva-gir-kongene-av-norge-sverige-og-danmark-i-julegave?utm_medium=rss",
+     "tid": "2026-12-22T20:12:17+00:00"
     },
     {
-     "tittel": "Barnehagestreiken: NHO Geneo kaller fagforeningene inn til samtaler i romjulen",
-     "lenke": "https://www.vg.no/nyheter/i/kM3Pn6/barnehagestreiken-nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen?utm_medium=rss",
-     "tid": "2026-12-22T15:03:54+00:00"
+     "tittel": "Mann siktet for voldtekt mot eget barn",
+     "lenke": "https://www.vg.no/nyheter/i/R1y21W/mann-siktet-for-voldtekt-mot-eget-barn?utm_medium=rss",
+     "tid": "2026-12-22T19:07:35+00:00"
     },
     {
-     "tittel": "Omfattende Xbox-trøbbel: Årsaken er ukjent",
-     "lenke": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live?utm_medium=rss",
-     "tid": "2026-12-22T14:50:32+00:00"
+     "tittel": "Brennhete Reed overgår Haaland: – Glimt bør klinke 100 millioner på bordet",
+     "lenke": "https://www.vg.no/sport/i/8PB5dw/eliteserien-marcus-haagensen-reed-overgaar-haaland?utm_medium=rss",
+     "tid": "2026-12-22T18:56:25+00:00"
     },
     {
-     "tittel": "Risikerer fem år i russisk fengsel: – Nervene mine er på bristepunktet",
-     "lenke": "https://www.vg.no/nyheter/i/53nkyE/trodde-han-skulle-faa-bot-risikerer-fem-aar-i-russisk-fengsel?utm_medium=rss",
-     "tid": "2026-12-22T14:09:50+00:00"
+     "tittel": "Ekstra fridager i 2027? Glem det!",
+     "lenke": "https://www.vg.no/nyheter/i/GPQXRQ/faa-fridager-i-2027?utm_medium=rss",
+     "tid": "2026-12-22T18:40:17+00:00"
     },
     {
-     "tittel": "Tom Cleverley får eliteseriedebuten mot KFUM – slik blir Eliteserien i 2027",
-     "lenke": "https://www.vg.no/sport/i/Vx1rMV/tom-cleverley-faar-eliteseriedebuten-mot-kfum-slik-blir-eliteserien-i-2027?utm_medium=rss",
-     "tid": "2026-12-22T14:03:01+00:00"
+     "tittel": "NRK: Kong Haakon var redd for å miste dronning Mette-Marit",
+     "lenke": "https://www.vg.no/rampelys/i/Pvy24R/kongen-forteller-om-mette-marits-sykdom?utm_medium=rss",
+     "tid": "2026-12-22T18:29:08+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Førsteklassinger ble stående ute i kulden i 40 minutter",
-     "lenke": "https://www.an.no/forsteklassinger-ble-staende-ute-i-kulden-i-40-minutter/s/80-4-92296",
-     "tid": "2026-12-22T16:02:42+00:00"
+     "tittel": "Ønsker å føre opp et nytt felles bygg: – Utarbeides en plan for de nåværende barnehagebyggene",
+     "lenke": "https://www.an.no/onsker-a-fore-opp-et-nytt-felles-bygg-utarbeides-en-plan-for-de-navarende-barnehagebyggene/s/80-4-92860",
+     "tid": "2026-12-22T21:30:06+00:00"
     },
     {
-     "tittel": "Plutselig lyser himmelen opp: – Ganske sjeldent!",
-     "lenke": "https://www.an.no/plutselig-lyser-himmelen-opp-ganske-sjeldent/s/80-4-92428",
-     "tid": "2026-12-22T15:16:27+00:00"
+     "tittel": "Nytt busstopp i Bodø skaper kø: – Helt naturlig at biler må stoppe",
+     "lenke": "https://www.an.no/nytt-busstopp-i-bodo-skaper-ko-helt-naturlig-at-biler-ma-stoppe/s/80-4-92317",
+     "tid": "2026-12-22T21:00:18+00:00"
     },
     {
-     "tittel": "Flere fikk misfarget vann i krana – dette er årsaken",
-     "lenke": "https://www.an.no/flere-fikk-misfarget-vann-i-krana-dette-er-arsaken/s/80-4-92683",
-     "tid": "2026-12-22T14:31:23+00:00"
+     "tittel": "Gladnyhet for Grønbæk - forlovet seg med Jysk-arving",
+     "lenke": "https://www.an.no/gladnyhet-for-gronbak-forlovet-seg-med-jysk-arving/s/80-4-92938",
+     "tid": "2026-12-22T19:46:19+00:00"
     },
     {
-     "tittel": "Glimt åpner borte i Oslo. Her er terminlista for Eliteserien 2027",
-     "lenke": "https://www.an.no/glimt-apner-borte-i-oslo-her-er-terminlista-for-eliteserien-2027/s/80-4-92764",
-     "tid": "2026-12-22T14:00:17+00:00"
+     "tittel": "Mangler viktig medisin: – Landsdekkende problem",
+     "lenke": "https://www.an.no/mangler-viktig-medisin-landsdekkende-problem/s/80-4-92911",
+     "tid": "2026-12-22T19:28:26+00:00"
     },
     {
-     "tittel": "Gir én million til ny bane",
-     "lenke": "https://www.an.no/gir-n-million-til-ny-bane/s/80-4-92725",
-     "tid": "2026-12-22T12:38:02+00:00"
+     "tittel": "Kjørte rundt med knust frontrute: – Uaktsomt",
+     "lenke": "https://www.an.no/kjorte-rundt-med-knust-frontrute-uaktsomt/s/80-4-92920",
+     "tid": "2026-12-22T19:21:14+00:00"
     },
     {
-     "tittel": "Er det noe som går igjen i Salten?",
-     "lenke": "https://www.an.no/er-det-noe-som-gar-igjen-i-salten/v/80-4-92608",
-     "tid": "2026-12-22T11:43:18+00:00"
+     "tittel": "Maktkampen tilspisser seg fra Nord-Norge: Vil ha Bentzen inn i ledertrioen",
+     "lenke": "https://www.an.no/maktkampen-tilspisser-seg-fra-nord-norge-vil-ha-bentzen-inn-i-ledertrioen/s/80-4-92305",
+     "tid": "2026-12-22T18:48:22+00:00"
     }
    ]
   },
@@ -107,40 +107,60 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Bjørn Arild Gram: – Jeg er en person som liker å få til ting",
-     "lenke": "https://www.nrk.no/artikkel/bjorn-arild-gram-jeg-er-en-person-som-liker-a-fa-til-ting-1536780",
-     "tid": "2026-12-22T16:15:20+00:00"
+     "tittel": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
+     "lenke": "https://www.nrk.no/artikkel/trondheim-kvelte-ekskjarasten-til-ho-svima-av-tre-gongar-1536644",
+     "tid": "2026-12-22T21:39:47+00:00"
     },
     {
-     "tittel": "Maradonas lege dømt til fengsel",
-     "lenke": "https://www.nrk.no/artikkel/maradonas-lege-domt-til-fengsel-1536798",
-     "tid": "2026-12-22T15:40:33+00:00"
+     "tittel": "Endrar rutinar etter pakketjuveri i Froland",
+     "lenke": "https://www.nrk.no/artikkel/endrar-rutinar-etter-pakketjuveri-i-froland-1536742",
+     "tid": "2026-12-22T20:50:35+00:00"
     },
     {
-     "tittel": "Maradonas lege dømt til fengsel",
-     "lenke": "https://www.nrk.no/nyheter/maradonas-lege-domt-til-fengsel-1.18098077",
-     "tid": "2026-12-22T15:30:11+00:00"
+     "tittel": "USA med store militærøvelser nær Cuba",
+     "lenke": "https://www.nrk.no/artikkel/usa-med-store-militarovelser-nar-cuba-1536806",
+     "tid": "2026-12-22T20:34:25+00:00"
     },
     {
-     "tittel": "Foreldre håper på løsning – nå inviterer NHO til nytt møte",
-     "lenke": "https://www.nrk.no/artikkel/foreldre-haper-pa-losning-na-inviterer-nho-til-nytt-mote-1536783",
-     "tid": "2026-12-22T15:00:00+00:00"
+     "tittel": "Hvor trygt sitter Eisenkot?",
+     "lenke": "https://www.nrk.no/artikkel/hvor-trygt-sitter-eisenkot-1536645",
+     "tid": "2026-12-22T20:32:48+00:00"
     },
     {
-     "tittel": "Foreldre siktet for grov mishandling av et barn",
-     "lenke": "https://www.nrk.no/artikkel/foreldre-siktet-for-grov-mishandling-av-et-barn-1536787",
-     "tid": "2026-12-22T14:44:58+00:00"
+     "tittel": "Blodpris på multer – klimaendringer gir færre bær",
+     "lenke": "https://www.nrk.no/artikkel/blodpris-pa-multer-klimaendringer-gir-farre-bar-1536687",
+     "tid": "2026-12-22T19:42:09+00:00"
     },
     {
-     "tittel": "Satte livet på vent for å bli gravid: – Alt raknet",
-     "lenke": "https://www.nrk.no/trondelag/xl/mari-fevaag-heger-fra-trondheim-skammet-seg-da-hun-og-mannen-ikke-klarte-a-bli-gravide-selv-1.17984801",
-     "tid": "2026-12-22T14:30:34+00:00"
+     "tittel": "Emuen «Sid» mistet bestevennen – ønsker ny emuvenn til jul",
+     "lenke": "https://www.nrk.no/artikkel/emuen-sid-mistet-bestevennen-onsker-ny-emuvenn-til-jul-1536733",
+     "tid": "2026-12-22T19:32:22+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "– Det går en liten faen i meg",
+     "lenke": "https://www.tv2.no/nyheter/det-gar-en-liten-faen-i-meg/19556891/",
+     "tid": "2026-12-22T19:33:55+00:00"
+    },
+    {
+     "tittel": "Skaper overskrifter i utlandet",
+     "lenke": "https://www.tv2.no/nyheter/skaper-overskrifter-i-utlandet/19560250/",
+     "tid": "2026-12-22T17:04:38+00:00"
+    },
+    {
+     "tittel": "28 smittet av antibiotikaresistente bakterier",
+     "lenke": "https://www.tv2.no/nyheter/28-smittet-av-antibiotikaresistente-bakterier/19560423/",
+     "tid": "2026-12-22T16:59:35+00:00"
+    },
+    {
+     "tittel": "PST-sjef om russisk sabotasje: – Tar større risiko",
+     "lenke": "https://www.tv2.no/nyheter/pst-sjef-om-russisk-sabotasje-tar-storre-risiko/19559659/",
+     "tid": "2026-12-22T16:56:43+00:00"
+    },
     {
      "tittel": "Ut mot gavetrend: – Det er jo bare kvalmt",
      "lenke": "https://www.tv2.no/nyheter/ut-mot-gavetrend-det-er-jo-bare-kvalmt/19549393/",
@@ -150,32 +170,32 @@
      "tittel": "Skar levende barn ut av drept mors mage",
      "lenke": "https://www.tv2.no/nyheter/skar-levende-barn-ut-av-drept-mors-mage/19558481/",
      "tid": "2026-12-22T15:15:09+00:00"
-    },
-    {
-     "tittel": "NHO Geneo kaller fagforeningene inn til samtaler i romjulen",
-     "lenke": "https://www.tv2.no/nyheter/nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen/19559995/",
-     "tid": "2026-12-22T15:04:54+00:00"
-    },
-    {
-     "tittel": "NRK endrer: Dette erstatter «Familien Nerdrum»",
-     "lenke": "https://www.tv2.no/nyheter/nrk-endrer-dette-erstatter-familien-nerdrum/19558672/",
-     "tid": "2026-12-22T13:43:12+00:00"
-    },
-    {
-     "tittel": "Listhaug planla regjeringsmøte med Høyre og KrF",
-     "lenke": "https://www.tv2.no/nyheter/listhaug-planla-regjeringsmote-med-hoyre-og-krf/19492284/",
-     "tid": "2026-12-22T13:37:34+00:00"
-    },
-    {
-     "tittel": "KI-agenter lagde «datter» og planla bryllup",
-     "lenke": "https://www.tv2.no/nyheter/ki-agenter-lagde-datter-og-planla-bryllup/19557390/",
-     "tid": "2026-12-22T12:26:04+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Venterommene langs Ofotbanen har fått et løft: – Turistene går inn for å ta bilder",
+     "lenke": "https://www.fremover.no/venterommene-langs-ofotbanen-har-fatt-et-loft-turistene-gar-inn-for-a-ta-bilder/s/80-17-46528",
+     "tid": "2026-12-22T20:11:17+00:00"
+    },
+    {
+     "tittel": "Historiske tall for Evenes",
+     "lenke": "https://www.fremover.no/historiske-tall-for-evenes/s/80-17-46525",
+     "tid": "2026-12-22T19:48:42+00:00"
+    },
+    {
+     "tittel": "Han var bare 15 da han flyttet ut av barndomshjemmet: – Vi var egentlig ikke i tvil",
+     "lenke": "https://www.fremover.no/han-var-bare-15-da-han-flyttet-ut-av-barndomshjemmet-vi-var-egentlig-ikke-i-tvil/s/80-17-45610",
+     "tid": "2026-12-22T18:00:57+00:00"
+    },
+    {
+     "tittel": "Turist mister førerretten etter trafikkuhell",
+     "lenke": "https://www.fremover.no/turist-mister-forerretten-etter-trafikkuhell/s/80-17-46507",
+     "tid": "2026-12-22T17:16:57+00:00"
+    },
     {
      "tittel": "Nordland Frp rydder plass en mulig ordfører Østergren",
      "lenke": "https://www.fremover.no/nordland-frp-rydder-plass-en-mulig-ordforer-ostergren/s/80-17-46441",
@@ -185,26 +205,6 @@
      "tittel": "Kappesnuing og personkarakteristikker tjener ikke Narvik",
      "lenke": "https://www.fremover.no/kappesnuing-og-personkarakteristikker-tjener-ikke-narvik/o/80-17-46411",
      "tid": "2026-12-22T13:34:16+00:00"
-    },
-    {
-     "tittel": "Å (h)jul med din vrede: I dag smeller det mest",
-     "lenke": "https://www.fremover.no/a-h-jul-med-din-vrede-i-dag-smeller-det-mest/s/80-17-46267",
-     "tid": "2026-12-22T13:02:20+00:00"
-    },
-    {
-     "tittel": "Narvik-kvinne vant 1 million:  – Skal dra og kjøpe fuktighetskrem og Red Bull",
-     "lenke": "https://www.fremover.no/narvik-kvinne-vant-1-million-skal-dra-og-kjope-fuktighetskrem-og-red-bull/s/80-17-46303",
-     "tid": "2026-12-22T12:25:57+00:00"
-    },
-    {
-     "tittel": "Konkurranse: Hvor er julepynten?",
-     "lenke": "https://www.fremover.no/konkurranse-hvor-er-julepynten/s/80-17-45412",
-     "tid": "2026-12-22T11:21:26+00:00"
-    },
-    {
-     "tittel": "Helgepris: 66.000 kroner – henter rikinger på Evenes",
-     "lenke": "https://www.fremover.no/helgepris-66-000-kroner-henter-rikinger-pa-evenes/s/80-17-46198",
-     "tid": "2026-12-22T10:13:25+00:00"
     }
    ]
   }
