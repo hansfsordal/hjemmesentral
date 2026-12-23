@@ -1,16 +1,16 @@
 {
- "oppdatert": "2026-12-23T17:12:24.627397+00:00",
+ "oppdatert": "2026-12-23T22:50:43.758497+00:00",
  "vaer": {
-  "temp": 4,
-  "vind": 4,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "temp": 1,
+  "vind": 7,
+  "symbol": "clearsky",
+  "tekst": "Klarvær",
   "dager": [
    {
     "dato": "2026-12-25",
     "temp": 3,
-    "symbol": "lightrain",
-    "tekst": "Lett regn"
+    "symbol": "lightrainshowers",
+    "tekst": "Lette regnbyger"
    },
    {
     "dato": "2026-12-26",
@@ -20,15 +20,15 @@
    },
    {
     "dato": "2026-12-27",
-    "temp": 2,
+    "temp": 3,
     "symbol": "rain",
     "tekst": "Regn"
    },
    {
     "dato": "2026-12-28",
-    "temp": 1,
-    "symbol": "lightsleet",
-    "tekst": "Lett sludd"
+    "temp": 3,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    }
   ]
  },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Ankelsmell setter Strand Larsen ut av spill mot Arsenal – Mateta også uaktuell",
-     "lenke": "https://www.vg.no/sport/i/M51kq5/ankelsmell-setter-strand-larsen-utenfor-mot-arsenal-mateta-ogsaa-uaktuell?utm_medium=rss",
-     "tid": "2026-12-23T17:05:59+00:00"
+     "tittel": "Reagerer på kvinnevraking: – Herrene backer herrene",
+     "lenke": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene?utm_medium=rss",
+     "tid": "2026-12-23T22:00:23+00:00"
     },
     {
-     "tittel": "Haaland overrasket med julegaver: – Det var helt sjokk",
-     "lenke": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver?utm_medium=rss",
-     "tid": "2026-12-23T16:48:38+00:00"
+     "tittel": "Mindreårig gutt siktet for drapsbestilling i Oslo",
+     "lenke": "https://www.vg.no/nyheter/i/lMz0do/mindreaarig-gutt-siktet-for-drapsbestilling-i-oslo?utm_medium=rss",
+     "tid": "2026-12-23T21:58:41+00:00"
     },
     {
-     "tittel": "Supermåne på julaften: – Du skal være heldig om du ser den",
-     "lenke": "https://www.vg.no/nyheter/i/7P5wjv/supermaane-paa-julaften-du-skal-vaere-heldig-om-du-ser-den?utm_medium=rss",
-     "tid": "2026-12-23T16:00:56+00:00"
+     "tittel": "Én million Coop-kunder rammet av dataangrep",
+     "lenke": "https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep?utm_medium=rss",
+     "tid": "2026-12-23T21:50:47+00:00"
     },
     {
-     "tittel": "CAS avviste klage fra russiske skiskyttere – fortsatt utestengt",
-     "lenke": "https://www.vg.no/sport/i/9BEQ85/cas-avviste-klage-fra-russiske-skiskyttere-fortsatt-utestengt?utm_medium=rss",
-     "tid": "2026-12-23T15:48:15+00:00"
+     "tittel": "Barn på akebrett påkjørt av bil i Ål",
+     "lenke": "https://www.vg.no/nyheter/i/pMpvyE/barn-paa-akebrett-paakjoert-av-bil-i-aal?utm_medium=rss",
+     "tid": "2026-12-23T21:09:40+00:00"
     },
     {
-     "tittel": "Restauranteiere dømt til fengsel etter lønnstyveri",
-     "lenke": "https://www.vg.no/nyheter/i/z0rylK/restauranteiere-doemt-til-fengsel-etter-loennstyveri?utm_medium=rss",
-     "tid": "2026-12-23T15:33:54+00:00"
+     "tittel": "Braathen tok annenplass – ingen norske på pallen",
+     "lenke": "https://www.vg.no/sport/i/R1ywwa/verdenscup-i-alpint-lucas-pinheiro-braathen-paa-andreplass?utm_medium=rss",
+     "tid": "2026-12-23T20:49:14+00:00"
     },
     {
-     "tittel": "Flygende objekt kom inn i finsk luftrom – ble skutt ned",
-     "lenke": "https://www.vg.no/nyheter/i/KLp7WG/flygende-objekt-kom-inn-i-finsk-luftrom-ble-skutt-ned?utm_medium=rss",
-     "tid": "2026-12-23T15:24:20+00:00"
+     "tittel": "Se kjendisenes juleglimt",
+     "lenke": "https://www.vg.no/rampelys/i/M51EBE/se-kjendisenes-julebilder-2026?utm_medium=rss",
+     "tid": "2026-12-23T20:45:40+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Julaften må du se opp: - Uvanlig",
-     "lenke": "https://www.an.no/julaften-ma-du-se-opp-uvanlig/s/80-4-93008",
-     "tid": "2026-12-23T16:14:09+00:00"
+     "tittel": "Bryter regelverket – gikk mot anbefalingen for å rette opp",
+     "lenke": "https://www.an.no/bryter-regelverket-gikk-mot-anbefalingen-for-a-rette-opp/s/80-4-93281",
+     "tid": "2026-12-23T22:02:49+00:00"
     },
     {
-     "tittel": "Ti år med løpetradisjon i Bodø: – For meg er det den eneste viktige juletradisjonen",
-     "lenke": "https://www.an.no/ti-ar-med-lopetradisjon-i-bodo-for-meg-er-det-den-eneste-viktige-juletradisjonen/s/80-4-86771",
-     "tid": "2026-12-23T15:33:18+00:00"
+     "tittel": "Slår alarm om ambulansekutt i nabokommunen – frykter for beredskapen langs E6",
+     "lenke": "https://www.an.no/slar-alarm-om-ambulansekutt-i-nabokommunen-frykter-for-beredskapen-langs-e6/s/80-4-92770",
+     "tid": "2026-12-23T21:02:20+00:00"
     },
     {
-     "tittel": "Derfor braket det over Bodø",
-     "lenke": "https://www.an.no/derfor-braket-det-over-bodo/s/80-4-93197",
-     "tid": "2026-12-23T12:23:23+00:00"
+     "tittel": "Her kommer lavtrykket: – Vil bli regn",
+     "lenke": "https://www.an.no/her-kommer-lavtrykket-vil-bli-regn/s/80-4-93332",
+     "tid": "2026-12-23T19:26:26+00:00"
     },
     {
-     "tittel": "Har tatt over – nå skal Morten lede utviklingen av Bodøs nye bydel",
-     "lenke": "https://www.an.no/har-tatt-over-na-skal-morten-lede-utviklingen-av-bodos-nye-bydel/s/80-4-93140",
-     "tid": "2026-12-23T11:49:00+00:00"
+     "tittel": "Det er noe som går igjen i Salten",
+     "lenke": "https://www.an.no/det-er-noe-som-gar-igjen-i-salten/f/80-4-70460",
+     "tid": "2026-12-23T19:00:00+00:00"
     },
     {
-     "tittel": "GO' MORN",
-     "lenke": "https://www.an.no/go-morn/o/80-4-93137",
-     "tid": "2026-12-23T11:14:06+00:00"
+     "tittel": "Julens store TV-guide 2026: Klassikere, premierer og romjulssport",
+     "lenke": "https://www.an.no/julens-store-tv-guide-2026-klassikere-premierer-og-romjulssport/f/80-4-93410",
+     "tid": "2026-12-23T18:27:16+00:00"
     },
     {
-     "tittel": "Fylte festivalområdet til randen – nå returnerer de til Rensåsen",
-     "lenke": "https://www.an.no/fylte-festivalomradet-til-randen-na-returnerer-de-til-rensasen/s/80-4-92957",
-     "tid": "2026-12-23T11:00:01+00:00"
+     "tittel": "Svarer etter lederendringer ved Nord universitet: – Jeg har hatt beslutningsansvaret",
+     "lenke": "https://www.an.no/svarer-etter-lederendringer-ved-nord-universitet-jeg-har-hatt-beslutningsansvaret/s/80-4-92536",
+     "tid": "2026-12-23T18:02:20+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Lekre juleoppskrifter fra «Kvelden før kvelden»",
-     "lenke": "https://www.nrk.no/kultur/lekre-juleoppskrifter-fra-_kvelden-for-kvelden_-1.18096788",
-     "tid": "2026-12-23T16:54:42+00:00"
+     "tittel": "Ti år med blålys og juleglede på sykehuset",
+     "lenke": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
+     "tid": "2026-12-23T21:47:58+00:00"
     },
     {
-     "tittel": "CAS avviste klage fra russiske skiskyttere – fortsatt utestengt",
-     "lenke": "https://www.nrk.no/artikkel/cas-avviste-klage-fra-russiske-skiskyttere-fortsatt-utestengt-1536862",
-     "tid": "2026-12-23T16:09:41+00:00"
+     "tittel": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+     "lenke": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
+     "tid": "2026-12-23T21:11:51+00:00"
     },
     {
-     "tittel": "Mindreårig gutt siktet for å ha bestilt drap i Oslo",
-     "lenke": "https://www.nrk.no/artikkel/mindrearig-gutt-siktet-for-a-ha-bestilt-drap-i-oslo-1536534",
-     "tid": "2026-12-23T15:51:38+00:00"
+     "tittel": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
+     "lenke": "https://www.nrk.no/artikkel/usa-sat-henne-pa-sanksjonslista-na-verkar-verken-kredittkort-eller-google-1536748",
+     "tid": "2026-12-23T20:14:00+00:00"
     },
     {
-     "tittel": "Anita (54) får bomsjokk og sluttar i draumejobben: – Ran på lyse dagen",
-     "lenke": "https://www.nrk.no/artikkel/anita-54-far-bomsjokk-og-sluttar-i-draumejobben-ran-pa-lyse-dagen-1536256",
-     "tid": "2026-12-23T16:24:26+00:00"
+     "tittel": "Mehl om ledervervet: – Jeg har lyst til å tenke mer, det er et stort spørsmål",
+     "lenke": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830",
+     "tid": "2026-12-23T20:43:50+00:00"
     },
     {
-     "tittel": "NHO slår alarm om buss for tog: – Kan holde ganske hardt",
-     "lenke": "https://www.nrk.no/artikkel/nho-slar-alarm-om-buss-for-tog-kan-holde-ganske-hardt-1536823",
-     "tid": "2026-12-23T16:26:23+00:00"
+     "tittel": "Mehl sier hun har behov for betenkningstid",
+     "lenke": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
+     "tid": "2026-12-23T20:32:20+00:00"
     },
     {
-     "tittel": "Youtube-stjerna fikk Carlsen til å gjøre noe han aldri har gjort før",
-     "lenke": "https://www.nrk.no/artikkel/youtube-stjerna-fikk-carlsen-til-a-gjore-noe-han-aldri-har-gjort-for-1536667",
-     "tid": "2026-12-23T15:31:15+00:00"
+     "tittel": "Haaland overrasket med julegaver: – Sjokk",
+     "lenke": "https://www.nrk.no/rogaland/haaland-overrasket-favorittrestauranter-med-julegaver-1.18098217",
+     "tid": "2026-12-23T19:59:12+00:00"
     }
    ]
   },
@@ -142,40 +142,55 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "– Selger til hele verden",
-     "lenke": "https://www.tv2.no/nyheter/selger-til-hele-verden/19561403/",
-     "tid": "2026-12-23T15:32:45+00:00"
+     "tittel": "Datainnbrudd hos Coop",
+     "lenke": "https://www.tv2.no/nyheter/datainnbrudd-hos-coop/19563076/",
+     "tid": "2026-12-23T22:08:36+00:00"
     },
     {
-     "tittel": "Astronomisk julegave – største på ni år",
-     "lenke": "https://www.tv2.no/nyheter/astronomisk-julegave-storste-pa-ni-ar/19561983/",
-     "tid": "2026-12-23T15:25:03+00:00"
+     "tittel": "Advarer mot bakteriebomber i jula: – Flere gjør denne feilen",
+     "lenke": "https://www.tv2.no/nyheter/advarer-mot-bakteriebomber-i-jula-flere-gjor-denne-feilen/19527506/",
+     "tid": "2026-12-23T21:33:39+00:00"
     },
     {
-     "tittel": "Ryanair hardt ut mot Avinor – dropper Oslo lufthavn",
-     "lenke": "https://www.tv2.no/nyheter/ryanair-hardt-ut-mot-avinor-dropper-oslo-lufthavn/19562517/",
-     "tid": "2026-12-23T15:24:27+00:00"
+     "tittel": "Emilie Mehl er hjemme: – Motivert for å gjøre en jobb",
+     "lenke": "https://www.tv2.no/nyheter/emilie-mehl-er-hjemme-motivert-for-a-gjore-en-jobb/19551985/",
+     "tid": "2026-12-23T20:05:15+00:00"
     },
     {
-     "tittel": "Fagforbundet har lite håp om løsning før møte med NHO",
-     "lenke": "https://www.tv2.no/nyheter/fagforbundet-har-lite-hap-om-losning-for-mote-med-nho/19562415/",
-     "tid": "2026-12-23T14:40:12+00:00"
+     "tittel": "Måtte avbryte takeoff: Høyt smell og bortfall av en motor",
+     "lenke": "https://www.tv2.no/nyheter/matte-avbryte-takeoff-hoyt-smell-og-bortfall-av-en-motor/19562854/",
+     "tid": "2026-12-23T20:04:01+00:00"
     },
     {
-     "tittel": "Forfatter dømt til fengsel for voldtekt",
-     "lenke": "https://www.tv2.no/nyheter/forfatter-domt-til-fengsel-for-voldtekt/19547800/",
-     "tid": "2026-12-23T12:11:46+00:00"
+     "tittel": "Zelenskyj ba Trump om hjelp før lille julaften",
+     "lenke": "https://www.tv2.no/nyheter/zelenskyj-ba-trump-om-hjelp-for-lille-julaften/19562795/",
+     "tid": "2026-12-23T19:55:31+00:00"
     },
     {
-     "tittel": "– Vi må vri og vende på hver krone",
-     "lenke": "https://www.tv2.no/nyheter/vi-ma-vri-og-vende-pa-hver-krone/19556154/",
-     "tid": "2026-12-23T11:40:32+00:00"
+     "tittel": "Ballettdanserne står klare – så smeller det",
+     "lenke": "https://www.tv2.no/nyheter/ballettdanserne-star-klare-sa-smeller-det/19510357/",
+     "tid": "2026-12-23T18:27:50+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Uten bioingeniører, ingen blodberedskap",
+     "lenke": "https://www.fremover.no/uten-bioingeniorer-ingen-blodberedskap/o/80-17-46937",
+     "tid": "2026-12-23T20:24:20+00:00"
+    },
+    {
+     "tittel": "Måtte bråbremse på rullebanen",
+     "lenke": "https://www.fremover.no/full-beredskap-satt-pa-tromso-fly/s/80-34-69707",
+     "tid": "2026-12-23T19:52:17+00:00"
+    },
+    {
+     "tittel": "Sager ned juleværet: – Det er nok mange som blir skuffet",
+     "lenke": "https://www.fremover.no/sager-ned-julevaret-det-er-nok-mange-som-blir-skuffet/s/80-17-46853",
+     "tid": "2026-12-23T19:38:16+00:00"
+    },
     {
      "tittel": "KI-fabrikk: Kommunen snur – krever omregulering",
      "lenke": "https://www.fremover.no/ki-fabrikk-kommunen-snur-krever-omregulering/s/80-17-46643",
@@ -190,21 +205,6 @@
      "tittel": "Rekordhandel: – Den beste noen gang",
      "lenke": "https://www.fremover.no/rekordhandel-den-beste-noengang/s/80-17-46721",
      "tid": "2026-12-23T13:39:56+00:00"
-    },
-    {
-     "tittel": "Konkurranse: Hvor er julepynten?",
-     "lenke": "https://www.fremover.no/konkurranse-hvor-er-julepynten/s/80-17-45415",
-     "tid": "2026-12-23T10:02:48+00:00"
-    },
-    {
-     "tittel": "Endelig i gang: – Mange sier det har vært et savn",
-     "lenke": "https://www.fremover.no/endelig-i-gang-mange-sier-det-har-vart-et-savn/s/80-17-46402",
-     "tid": "2026-12-23T09:24:16+00:00"
-    },
-    {
-     "tittel": "Krever ny parkeringsløsning før sommeren",
-     "lenke": "https://www.fremover.no/krever-ny-parkeringslosning-for-sommeren/s/80-17-46090",
-     "tid": "2026-12-23T04:00:00+00:00"
     }
    ]
   }
