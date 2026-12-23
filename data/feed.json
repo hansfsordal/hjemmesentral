@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-23T02:12:56.101398+00:00",
+ "oppdatert": "2026-12-23T09:50:40.820150+00:00",
  "vaer": {
   "temp": 2,
-  "vind": 9,
-  "symbol": "cloudy",
-  "tekst": "Skyet",
+  "vind": 8,
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2026-12-24",
     "temp": 1,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    },
    {
     "dato": "2026-12-25",
-    "temp": 4,
-    "symbol": "rain",
-    "tekst": "Regn"
+    "temp": 2,
+    "symbol": "rainshowers",
+    "tekst": "Regnbyger"
    },
    {
     "dato": "2026-12-26",
@@ -27,8 +27,8 @@
    {
     "dato": "2026-12-27",
     "temp": 2,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "symbol": "rain",
+    "tekst": "Regn"
    }
   ]
  },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Clint Eastwood er død",
-     "lenke": "https://www.vg.no/rampelys/i/R1y2eO/clint-eastwood-er-doed?utm_medium=rss",
-     "tid": "2026-12-23T01:54:06+00:00"
+     "tittel": "TV 2 tapte ankesak – må utlevere skjulte opptak",
+     "lenke": "https://www.vg.no/rampelys/i/aGWBpE/tv-2-maa-utlevere-skjulte-opptak-i-barnebolig-saken?utm_medium=rss",
+     "tid": "2026-12-23T09:32:12+00:00"
     },
     {
-     "tittel": "Urvashi (24) funnet død: – Livene våre har stoppet",
-     "lenke": "https://www.vg.no/nyheter/i/Oy320V/urvashi-24-funnet-doed-livene-vaare-har-stoppet?utm_medium=rss",
-     "tid": "2026-12-23T00:17:30+00:00"
+     "tittel": "Krasjer med helikopter",
+     "lenke": "https://tv.vg.no/nyheter/krasjer-med-treet?id=421637&utm_medium=rss",
+     "tid": "2026-12-23T09:28:43+00:00"
     },
     {
-     "tittel": "Dobbeldrapet på Karmøy: Siktelsen mot én av to henlagt",
-     "lenke": "https://www.vg.no/nyheter/i/R1y22A/dobbeldrapet-paa-karmoey-siktelsen-mot-en-av-to-henlagt?utm_medium=rss",
-     "tid": "2026-12-22T23:26:43+00:00"
+     "tittel": "Ruud klar for Saudi-turnering: – Gjort egne vurderinger av sikkerhetssituasjonen",
+     "lenke": "https://www.vg.no/sport/i/6Pkgy3/ruud-klar-for-saudi-turnering-gjort-egne-vurderinger-av-sikkerhetssituasjonen?utm_medium=rss",
+     "tid": "2026-12-23T09:11:26+00:00"
     },
     {
-     "tittel": "Russland angriper Ukrainas «hjerte av stål»: – Tusenvis av jobber vil forsvinne",
-     "lenke": "https://www.vg.no/nyheter/i/wd8p6n/russland-angriper-ukrainas-hjerte-av-staal?utm_medium=rss",
-     "tid": "2026-12-22T22:18:45+00:00"
+     "tittel": "Politiet har siktet to nye menn etter drapet på Metkel Betew",
+     "lenke": "https://www.vg.no/nyheter/i/6Pkg3O/to-nye-siktelser-i-betew-drapet?utm_medium=rss",
+     "tid": "2026-12-23T07:54:42+00:00"
     },
     {
-     "tittel": "Brennhet Isaksen senket Inter i supercupfinalen",
-     "lenke": "https://www.vg.no/sport/i/Vx12kp/danske-senket-inter-i-supercupfinalen?utm_medium=rss",
-     "tid": "2026-12-22T22:13:24+00:00"
+     "tittel": "Dartfeberen herjer – melder om vill vekst",
+     "lenke": "https://www.vg.no/sport/i/Xo6Bbr/dartfeberen-herjer-melder-om-vill-vekst?utm_medium=rss",
+     "tid": "2026-12-23T07:47:30+00:00"
     },
     {
-     "tittel": "Trump: Ingen umiddelbar plan om nye angrep mot Iran",
-     "lenke": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
-     "tid": "2026-12-22T21:46:19+00:00"
+     "tittel": "Anthropics KI-agenter løy og jukset",
+     "lenke": "https://www.vg.no/nyheter/i/AR3g2z/ki-vaktene-lot-simulerte-angrep-slippe-gjennom?utm_medium=rss",
+     "tid": "2026-12-23T07:43:19+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Intern varslingsrapport: Ansatte frykter gjengjeldelse – ledere mangler opplæring",
-     "lenke": "https://www.an.no/intern-varslingsrapport-ansatte-frykter-gjengjeldelse-ledere-mangler-opplaring/s/80-4-92281",
-     "tid": "2026-12-22T23:06:00+00:00"
+     "tittel": "Avlyser julegudstjeneste",
+     "lenke": "https://www.an.no/avlyser-julegudstjeneste/s/80-4-93083",
+     "tid": "2026-12-23T09:40:13+00:00"
     },
     {
-     "tittel": "Leide ut hytter ulovlig: – Fare for personskade",
-     "lenke": "https://www.an.no/leide-ut-hytter-ulovlig-fare-for-personskade/s/80-4-92626",
-     "tid": "2026-12-22T23:05:00+00:00"
+     "tittel": "Troner fortsatt på toppen – så mye er Glimt-spillerne verdt",
+     "lenke": "https://www.an.no/troner-fortsatt-pa-toppen-sa-mye-er-glimt-spillerne-verdt/s/80-4-92987",
+     "tid": "2026-12-23T08:48:15+00:00"
     },
     {
-     "tittel": "Ønsker å føre opp et nytt felles bygg: – Utarbeides en plan for de nåværende barnehagebyggene",
-     "lenke": "https://www.an.no/onsker-a-fore-opp-et-nytt-felles-bygg-utarbeides-en-plan-for-de-navarende-barnehagebyggene/s/80-4-92860",
-     "tid": "2026-12-22T21:30:06+00:00"
+     "tittel": "Bruken av kull bare øker og øker",
+     "lenke": "https://www.an.no/bruken-av-kull-bare-oker-og-oker/o/80-4-92053",
+     "tid": "2026-12-23T07:46:27+00:00"
     },
     {
-     "tittel": "Nytt busstopp i Bodø skaper kø: – Helt naturlig at biler må stoppe",
-     "lenke": "https://www.an.no/nytt-busstopp-i-bodo-skaper-ko-helt-naturlig-at-biler-ma-stoppe/s/80-4-92317",
-     "tid": "2026-12-22T21:00:18+00:00"
+     "tittel": "Har samene i Norge en kollektivistisk sjel?",
+     "lenke": "https://www.an.no/har-samene-i-norge-en-kollektivistisk-sjel/o/80-4-92098",
+     "tid": "2026-12-23T07:46:13+00:00"
     },
     {
-     "tittel": "Gladnyhet for Grønbæk - forlovet seg med Jysk-arving",
-     "lenke": "https://www.an.no/gladnyhet-for-gronbak-forlovet-seg-med-jysk-arving/s/80-4-92938",
-     "tid": "2026-12-22T19:46:19+00:00"
+     "tittel": "Hva feiler det bestefar?",
+     "lenke": "https://www.an.no/hva-feiler-det-bestefar/o/80-4-92551",
+     "tid": "2026-12-23T07:45:57+00:00"
     },
     {
-     "tittel": "Mangler viktig medisin: – Landsdekkende problem",
-     "lenke": "https://www.an.no/mangler-viktig-medisin-landsdekkende-problem/s/80-4-92911",
-     "tid": "2026-12-22T19:28:26+00:00"
+     "tittel": "Hvem har rett til å styre det hellige landet?",
+     "lenke": "https://www.an.no/hvem-har-rett-til-a-styre-det-hellige-landet/o/80-4-92647",
+     "tid": "2026-12-23T07:45:39+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "The New York Times: Clint Eastwood (96) er død",
-     "lenke": "https://www.nrk.no/artikkel/the-new-york-times-clint-eastwood-96-er-dod-1536819",
+     "tittel": "Dansk bonde om miljøkrav: – Føles som et overgrep",
+     "lenke": "https://www.nrk.no/artikkel/dansk-bonde-om-miljokrav-foles-som-et-overgrep-1536070",
+     "tid": "2026-12-23T09:32:42+00:00"
+    },
+    {
+     "tittel": "Nye siktelser i Betew-drapet",
+     "lenke": "https://www.nrk.no/artikkel/nye-siktelser-i-betew-drapet-1536824",
+     "tid": "2026-12-23T07:55:31+00:00"
+    },
+    {
+     "tittel": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+     "lenke": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+     "tid": "2026-12-23T04:29:21+00:00"
+    },
+    {
+     "tittel": "Fornøyde turister i regntunge Oslo",
+     "lenke": "https://www.nrk.no/artikkel/fornoyde-turister-i-regntunge-oslo-1536698",
+     "tid": "2026-12-23T04:26:59+00:00"
+    },
+    {
+     "tittel": "Clint Eastwood (96) er død: – Jobbet til siste slutt",
+     "lenke": "https://www.nrk.no/artikkel/clint-eastwood-96-er-dod-jobbet-til-siste-slutt-1536819",
      "tid": "2026-12-23T01:45:03+00:00"
     },
     {
-     "tittel": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
-     "lenke": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
+     "tittel": "Trump møtte Israels nye statsminister: Varsler støtte til ny Gaza-offensiv",
+     "lenke": "https://www.nrk.no/artikkel/trump-motte-israels-nye-statsminister-varsler-stotte-til-ny-gaza-offensiv-1536818",
      "tid": "2026-12-23T00:00:55+00:00"
-    },
-    {
-     "tittel": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
-     "lenke": "https://www.nrk.no/artikkel/trondheim-kvelte-ekskjarasten-til-ho-svima-av-tre-gongar-1536644",
-     "tid": "2026-12-22T21:39:47+00:00"
-    },
-    {
-     "tittel": "Endrar rutinar etter pakketjuveri i Froland",
-     "lenke": "https://www.nrk.no/artikkel/endrar-rutinar-etter-pakketjuveri-i-froland-1536742",
-     "tid": "2026-12-22T20:50:35+00:00"
-    },
-    {
-     "tittel": "USA med store militærøvelser nær Cuba",
-     "lenke": "https://www.nrk.no/artikkel/usa-med-store-militarovelser-nar-cuba-1536806",
-     "tid": "2026-12-22T20:34:25+00:00"
-    },
-    {
-     "tittel": "Hvor trygt sitter Eisenkot?",
-     "lenke": "https://www.nrk.no/artikkel/hvor-trygt-sitter-eisenkot-1536645",
-     "tid": "2026-12-22T20:32:48+00:00"
     }
    ]
   },
@@ -142,40 +142,50 @@
    "kilde": "TV 2",
    "saker": [
     {
+     "tittel": "Hundretusener uten strøm i Kyiv etter russiske angrep",
+     "lenke": "https://www.tv2.no/nyheter/hundretusener-uten-strom-i-kyiv-etter-russiske-angrep/19561465/",
+     "tid": "2026-12-23T08:44:11+00:00"
+    },
+    {
+     "tittel": "Norsk gjengleder pågrepet – skal ha bestilt Betew-drapet",
+     "lenke": "https://www.tv2.no/nyheter/norsk-gjengleder-pagrepet-skal-ha-bestilt-betew-drapet/19558369/",
+     "tid": "2026-12-23T08:04:26+00:00"
+    },
+    {
+     "tittel": "Norsk gjengleder pågrepet: Skal ha bestilt drapet på Metkel Betew",
+     "lenke": "https://www.tv2.no/nyheter/norsk-gjengleder-pagrepet-skal-ha-bestilt-drapet-pa-metkel-betew/19561290/",
+     "tid": "2026-12-23T07:57:20+00:00"
+    },
+    {
+     "tittel": "Tallene er klare: Ribbe og pinnekjøtt til det norske folk til jul",
+     "lenke": "https://www.tv2.no/nyheter/tallene-er-klare-ribbe-og-pinnekjott-til-det-norske-folk-til-jul/19561203/",
+     "tid": "2026-12-23T07:09:08+00:00"
+    },
+    {
+     "tittel": "Advarer: – Kan få alvorlige følger",
+     "lenke": "https://www.tv2.no/nyheter/advarer-kan-fa-alvorlige-folger/19556870/",
+     "tid": "2026-12-23T06:29:03+00:00"
+    },
+    {
      "tittel": "Clint Eastwood er død",
-     "lenke": "https://www.tv2.no/nyheter/clint-eastwood-er-dod/19560982/",
-     "tid": "2026-12-23T02:01:01+00:00"
-    },
-    {
-     "tittel": "Nytt KI-verktøy gir hackerne superkrefter",
-     "lenke": "https://www.tv2.no/nyheter/nytt-ki-verktoy-gir-hackerne-superkrefter/19537954/",
-     "tid": "2026-12-22T23:41:29+00:00"
-    },
-    {
-     "tittel": "Eisenkot besøkte Trump: – Ingen umiddelbare Iran-planer",
-     "lenke": "https://www.tv2.no/nyheter/eisenkot-besokte-trump-ingen-umiddelbare-iran-planer/19560825/",
-     "tid": "2026-12-22T22:03:08+00:00"
-    },
-    {
-     "tittel": "Fyker ut av disken",
-     "lenke": "https://www.tv2.no/nyheter/fyker-ut-av-disken/19555578/",
-     "tid": "2026-12-22T21:08:51+00:00"
-    },
-    {
-     "tittel": "– Det går en liten faen i meg",
-     "lenke": "https://www.tv2.no/nyheter/det-gar-en-liten-faen-i-meg/19556891/",
-     "tid": "2026-12-22T19:33:55+00:00"
-    },
-    {
-     "tittel": "Skaper overskrifter i utlandet",
-     "lenke": "https://www.tv2.no/nyheter/skaper-overskrifter-i-utlandet/19560250/",
-     "tid": "2026-12-22T17:04:38+00:00"
+     "lenke": "https://www.tv2.no/nyheter/clint-eastwood-er-dod/16464312/",
+     "tid": "2026-12-23T02:15:23+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Endelig i gang: – Mange sier det har vært et savn",
+     "lenke": "https://www.fremover.no/endelig-i-gang-mange-sier-det-har-vart-et-savn/s/80-17-46402",
+     "tid": "2026-12-23T09:24:16+00:00"
+    },
+    {
+     "tittel": "Krever ny parkeringsløsning før sommeren",
+     "lenke": "https://www.fremover.no/krever-ny-parkeringslosning-for-sommeren/s/80-17-46090",
+     "tid": "2026-12-23T04:00:00+00:00"
+    },
     {
      "tittel": "Vil ha flere boliger, men er taus om Indre havn",
      "lenke": "https://www.fremover.no/vil-ha-flere-boliger-men-er-taus-om-indre-havn/s/80-17-46309",
@@ -195,16 +205,6 @@
      "tittel": "Han var bare 15 da han flyttet ut av barndomshjemmet: – Vi var egentlig ikke i tvil",
      "lenke": "https://www.fremover.no/han-var-bare-15-da-han-flyttet-ut-av-barndomshjemmet-vi-var-egentlig-ikke-i-tvil/s/80-17-45610",
      "tid": "2026-12-22T18:00:57+00:00"
-    },
-    {
-     "tittel": "Turist mister førerretten etter trafikkuhell",
-     "lenke": "https://www.fremover.no/turist-mister-forerretten-etter-trafikkuhell/s/80-17-46507",
-     "tid": "2026-12-22T17:16:57+00:00"
-    },
-    {
-     "tittel": "Nordland Frp rydder plass en mulig ordfører Østergren",
-     "lenke": "https://www.fremover.no/nordland-frp-rydder-plass-en-mulig-ordforer-ostergren/s/80-17-46441",
-     "tid": "2026-12-22T15:52:02+00:00"
     }
    ]
   }
