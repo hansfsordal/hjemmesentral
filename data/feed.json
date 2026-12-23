@@ -1,10 +1,10 @@
 {
- "oppdatert": "2026-12-22T21:53:41.958802+00:00",
+ "oppdatert": "2026-12-23T02:12:56.101398+00:00",
  "vaer": {
   "temp": 2,
-  "vind": 7,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "vind": 9,
+  "symbol": "cloudy",
+  "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-24",
@@ -37,40 +37,50 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Israels ferske statsminister møter Trump for første gang",
+     "tittel": "Clint Eastwood er død",
+     "lenke": "https://www.vg.no/rampelys/i/R1y2eO/clint-eastwood-er-doed?utm_medium=rss",
+     "tid": "2026-12-23T01:54:06+00:00"
+    },
+    {
+     "tittel": "Urvashi (24) funnet død: – Livene våre har stoppet",
+     "lenke": "https://www.vg.no/nyheter/i/Oy320V/urvashi-24-funnet-doed-livene-vaare-har-stoppet?utm_medium=rss",
+     "tid": "2026-12-23T00:17:30+00:00"
+    },
+    {
+     "tittel": "Dobbeldrapet på Karmøy: Siktelsen mot én av to henlagt",
+     "lenke": "https://www.vg.no/nyheter/i/R1y22A/dobbeldrapet-paa-karmoey-siktelsen-mot-en-av-to-henlagt?utm_medium=rss",
+     "tid": "2026-12-22T23:26:43+00:00"
+    },
+    {
+     "tittel": "Russland angriper Ukrainas «hjerte av stål»: – Tusenvis av jobber vil forsvinne",
+     "lenke": "https://www.vg.no/nyheter/i/wd8p6n/russland-angriper-ukrainas-hjerte-av-staal?utm_medium=rss",
+     "tid": "2026-12-22T22:18:45+00:00"
+    },
+    {
+     "tittel": "Brennhet Isaksen senket Inter i supercupfinalen",
+     "lenke": "https://www.vg.no/sport/i/Vx12kp/danske-senket-inter-i-supercupfinalen?utm_medium=rss",
+     "tid": "2026-12-22T22:13:24+00:00"
+    },
+    {
+     "tittel": "Trump: Ingen umiddelbar plan om nye angrep mot Iran",
      "lenke": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
      "tid": "2026-12-22T21:46:19+00:00"
-    },
-    {
-     "tittel": "Denne kongen nekter å svare om julegaver",
-     "lenke": "https://www.vg.no/rampelys/i/z0r7eO/hva-gir-kongene-av-norge-sverige-og-danmark-i-julegave?utm_medium=rss",
-     "tid": "2026-12-22T20:12:17+00:00"
-    },
-    {
-     "tittel": "Mann siktet for voldtekt mot eget barn",
-     "lenke": "https://www.vg.no/nyheter/i/R1y21W/mann-siktet-for-voldtekt-mot-eget-barn?utm_medium=rss",
-     "tid": "2026-12-22T19:07:35+00:00"
-    },
-    {
-     "tittel": "Brennhete Reed overgår Haaland: – Glimt bør klinke 100 millioner på bordet",
-     "lenke": "https://www.vg.no/sport/i/8PB5dw/eliteserien-marcus-haagensen-reed-overgaar-haaland?utm_medium=rss",
-     "tid": "2026-12-22T18:56:25+00:00"
-    },
-    {
-     "tittel": "Ekstra fridager i 2027? Glem det!",
-     "lenke": "https://www.vg.no/nyheter/i/GPQXRQ/faa-fridager-i-2027?utm_medium=rss",
-     "tid": "2026-12-22T18:40:17+00:00"
-    },
-    {
-     "tittel": "NRK: Kong Haakon var redd for å miste dronning Mette-Marit",
-     "lenke": "https://www.vg.no/rampelys/i/Pvy24R/kongen-forteller-om-mette-marits-sykdom?utm_medium=rss",
-     "tid": "2026-12-22T18:29:08+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Intern varslingsrapport: Ansatte frykter gjengjeldelse – ledere mangler opplæring",
+     "lenke": "https://www.an.no/intern-varslingsrapport-ansatte-frykter-gjengjeldelse-ledere-mangler-opplaring/s/80-4-92281",
+     "tid": "2026-12-22T23:06:00+00:00"
+    },
+    {
+     "tittel": "Leide ut hytter ulovlig: – Fare for personskade",
+     "lenke": "https://www.an.no/leide-ut-hytter-ulovlig-fare-for-personskade/s/80-4-92626",
+     "tid": "2026-12-22T23:05:00+00:00"
+    },
     {
      "tittel": "Ønsker å føre opp et nytt felles bygg: – Utarbeides en plan for de nåværende barnehagebyggene",
      "lenke": "https://www.an.no/onsker-a-fore-opp-et-nytt-felles-bygg-utarbeides-en-plan-for-de-navarende-barnehagebyggene/s/80-4-92860",
@@ -90,22 +100,22 @@
      "tittel": "Mangler viktig medisin: – Landsdekkende problem",
      "lenke": "https://www.an.no/mangler-viktig-medisin-landsdekkende-problem/s/80-4-92911",
      "tid": "2026-12-22T19:28:26+00:00"
-    },
-    {
-     "tittel": "Kjørte rundt med knust frontrute: – Uaktsomt",
-     "lenke": "https://www.an.no/kjorte-rundt-med-knust-frontrute-uaktsomt/s/80-4-92920",
-     "tid": "2026-12-22T19:21:14+00:00"
-    },
-    {
-     "tittel": "Maktkampen tilspisser seg fra Nord-Norge: Vil ha Bentzen inn i ledertrioen",
-     "lenke": "https://www.an.no/maktkampen-tilspisser-seg-fra-nord-norge-vil-ha-bentzen-inn-i-ledertrioen/s/80-4-92305",
-     "tid": "2026-12-22T18:48:22+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "The New York Times: Clint Eastwood (96) er død",
+     "lenke": "https://www.nrk.no/artikkel/the-new-york-times-clint-eastwood-96-er-dod-1536819",
+     "tid": "2026-12-23T01:45:03+00:00"
+    },
+    {
+     "tittel": "Trump tok imot Israels nye statsminister: – Opp til han hva som skjer med Hamas",
+     "lenke": "https://www.nrk.no/artikkel/trump-tok-imot-israels-nye-statsminister-opp-til-han-hva-som-skjer-med-hamas-1536818",
+     "tid": "2026-12-23T00:00:55+00:00"
+    },
     {
      "tittel": "Trondheim: Kvelte ekskjærasten til ho svima av tre gongar",
      "lenke": "https://www.nrk.no/artikkel/trondheim-kvelte-ekskjarasten-til-ho-svima-av-tre-gongar-1536644",
@@ -125,22 +135,32 @@
      "tittel": "Hvor trygt sitter Eisenkot?",
      "lenke": "https://www.nrk.no/artikkel/hvor-trygt-sitter-eisenkot-1536645",
      "tid": "2026-12-22T20:32:48+00:00"
-    },
-    {
-     "tittel": "Blodpris på multer – klimaendringer gir færre bær",
-     "lenke": "https://www.nrk.no/artikkel/blodpris-pa-multer-klimaendringer-gir-farre-bar-1536687",
-     "tid": "2026-12-22T19:42:09+00:00"
-    },
-    {
-     "tittel": "Emuen «Sid» mistet bestevennen – ønsker ny emuvenn til jul",
-     "lenke": "https://www.nrk.no/artikkel/emuen-sid-mistet-bestevennen-onsker-ny-emuvenn-til-jul-1536733",
-     "tid": "2026-12-22T19:32:22+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Clint Eastwood er død",
+     "lenke": "https://www.tv2.no/nyheter/clint-eastwood-er-dod/19560982/",
+     "tid": "2026-12-23T02:01:01+00:00"
+    },
+    {
+     "tittel": "Nytt KI-verktøy gir hackerne superkrefter",
+     "lenke": "https://www.tv2.no/nyheter/nytt-ki-verktoy-gir-hackerne-superkrefter/19537954/",
+     "tid": "2026-12-22T23:41:29+00:00"
+    },
+    {
+     "tittel": "Eisenkot besøkte Trump: – Ingen umiddelbare Iran-planer",
+     "lenke": "https://www.tv2.no/nyheter/eisenkot-besokte-trump-ingen-umiddelbare-iran-planer/19560825/",
+     "tid": "2026-12-22T22:03:08+00:00"
+    },
+    {
+     "tittel": "Fyker ut av disken",
+     "lenke": "https://www.tv2.no/nyheter/fyker-ut-av-disken/19555578/",
+     "tid": "2026-12-22T21:08:51+00:00"
+    },
     {
      "tittel": "– Det går en liten faen i meg",
      "lenke": "https://www.tv2.no/nyheter/det-gar-en-liten-faen-i-meg/19556891/",
@@ -150,32 +170,17 @@
      "tittel": "Skaper overskrifter i utlandet",
      "lenke": "https://www.tv2.no/nyheter/skaper-overskrifter-i-utlandet/19560250/",
      "tid": "2026-12-22T17:04:38+00:00"
-    },
-    {
-     "tittel": "28 smittet av antibiotikaresistente bakterier",
-     "lenke": "https://www.tv2.no/nyheter/28-smittet-av-antibiotikaresistente-bakterier/19560423/",
-     "tid": "2026-12-22T16:59:35+00:00"
-    },
-    {
-     "tittel": "PST-sjef om russisk sabotasje: – Tar større risiko",
-     "lenke": "https://www.tv2.no/nyheter/pst-sjef-om-russisk-sabotasje-tar-storre-risiko/19559659/",
-     "tid": "2026-12-22T16:56:43+00:00"
-    },
-    {
-     "tittel": "Ut mot gavetrend: – Det er jo bare kvalmt",
-     "lenke": "https://www.tv2.no/nyheter/ut-mot-gavetrend-det-er-jo-bare-kvalmt/19549393/",
-     "tid": "2026-12-22T15:28:38+00:00"
-    },
-    {
-     "tittel": "Skar levende barn ut av drept mors mage",
-     "lenke": "https://www.tv2.no/nyheter/skar-levende-barn-ut-av-drept-mors-mage/19558481/",
-     "tid": "2026-12-22T15:15:09+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Vil ha flere boliger, men er taus om Indre havn",
+     "lenke": "https://www.fremover.no/vil-ha-flere-boliger-men-er-taus-om-indre-havn/s/80-17-46309",
+     "tid": "2026-12-22T23:01:00+00:00"
+    },
     {
      "tittel": "Venterommene langs Ofotbanen har fått et løft: – Turistene går inn for å ta bilder",
      "lenke": "https://www.fremover.no/venterommene-langs-ofotbanen-har-fatt-et-loft-turistene-gar-inn-for-a-ta-bilder/s/80-17-46528",
@@ -200,11 +205,6 @@
      "tittel": "Nordland Frp rydder plass en mulig ordfører Østergren",
      "lenke": "https://www.fremover.no/nordland-frp-rydder-plass-en-mulig-ordforer-ostergren/s/80-17-46441",
      "tid": "2026-12-22T15:52:02+00:00"
-    },
-    {
-     "tittel": "Kappesnuing og personkarakteristikker tjener ikke Narvik",
-     "lenke": "https://www.fremover.no/kappesnuing-og-personkarakteristikker-tjener-ikke-narvik/o/80-17-46411",
-     "tid": "2026-12-22T13:34:16+00:00"
     }
    ]
   }
