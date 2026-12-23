@@ -16,7 +16,9 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;-webkit-user-select:none;user-select:none;overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Inter,system-ui,sans-serif;overflow:hidden}
+.kol,header,.kort{-webkit-user-select:none;user-select:none}
+input,textarea,select{-webkit-user-select:text!important;user-select:text!important}
 h1,h2{margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
 .app{height:100vh;height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,32%);grid-template-rows:auto minmax(0,1fr);gap:16px;padding:max(20px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
@@ -157,12 +159,12 @@ input[type=text],input[type=url],input[type=password],input[type=number],select{
 <label for="oNavn">Navn på barnet</label>
 <input type="text" id="oNavn" maxlength="20" autocomplete="off">
 <label for="nsUrl">Nightscout-adresse</label>
-<input type="url" id="nsUrl" placeholder="https://din-nightscout.no" autocomplete="off">
+<input type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" id="nsUrl" placeholder="din-nightscout.no" autocomplete="off">
 <label for="nsToken">Lesetoken (bare lesetilgang)</label>
-<input type="password" id="nsToken" autocomplete="off">
+<input type="text" id="nsToken" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off">
 <div style="display:flex;gap:10px">
-<div style="flex:1"><label for="nsLav">Mål fra (mmol/L)</label><input type="number" id="nsLav" step="0.1" value="4"></div>
-<div style="flex:1"><label for="nsHoy">Mål til (mmol/L)</label><input type="number" id="nsHoy" step="0.1" value="10"></div>
+<div style="flex:1"><label for="nsLav">Mål fra (mmol/L)</label><input type="text" inputmode="decimal" id="nsLav" value="4"></div>
+<div style="flex:1"><label for="nsHoy">Mål til (mmol/L)</label><input type="text" inputmode="decimal" id="nsHoy" value="10"></div>
 </div>
 </div>
 <div class="rad"><button type="button" class="knapp" data-lukk>Avbryt</button><button class="knapp rod">Lagre</button></div>
@@ -310,6 +312,10 @@ const mmol = mg => mg/18.016;
 const fmt = x => x.toFixed(1).replace('.',',');
 const STEDER = {'Bodø':[67.2804,14.4049],'Fauske':[67.2590,15.3940],'Narvik':[68.4385,17.4273],'Harstad':[68.7983,16.5415],'Tromsø':[69.6492,18.9553],'Svolvær':[68.2341,14.5683],'Leknes':[68.1475,13.6116],'Sortland':[68.6969,15.4130],'Mo i Rana':[66.3128,14.1428],'Mosjøen':[65.8370,13.1905],'Sandnessjøen':[66.0217,12.6316],'Brønnøysund':[65.4746,12.2120],'Alta':[69.9689,23.2716],'Hammerfest':[70.6634,23.6821],'Trondheim':[63.4305,10.3951],'Bergen':[60.3913,5.3221],'Stavanger':[58.9700,5.7331],'Oslo':[59.9139,10.7522],'Kristiansand':[58.1599,8.0182],'Ålesund':[62.4722,6.1495]};
 const AVISER = ['VG','Avisa Nordland','NRK','TV 2','Fremover'];
+const rensUrl = u => { u = u.trim().replace(/\/+$/,''); if (u && !/^https?:\/\//i.test(u)) u = 'https://' + u; return u };
+const tall = (v, d) => { const n = parseFloat(String(v).replace(',','.')); return isFinite(n) ? n : d };
+function lagretMelding(){ let m = document.getElementById('lagret'); if (!m){ m = document.createElement('div'); m.id='lagret'; m.style.cssText='position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#15202b;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;z-index:20'; document.body.appendChild(m) } m.textContent='Lagret på denne iPaden'; m.hidden=false; setTimeout(()=>m.hidden=true, 2500) }
+try { navigator.storage && navigator.storage.persist && navigator.storage.persist() } catch {}
 let oppsett = les('oppsett', null);
 if (!oppsett) oppsett = ns.url ? {navn:'Eva', visBS:true, sted:'Bodø', aviser:AVISER.slice(0,4), lekser:'fil'} : {navn:'', visBS:false, sted:'Bodø', aviser:AVISER.slice(0,4), lekser:'egne'};
 function brukOppsett(){
@@ -321,7 +327,7 @@ function aapneOppsett(){
   $('oSted').innerHTML = Object.keys(STEDER).map(n=>`<option${n===oppsett.sted?' selected':''}>${n}</option>`).join('');
   $('oAviser').innerHTML = AVISER.map(a=>`<label style="display:flex;align-items:center;gap:8px;margin:0;font-weight:500;min-height:40px"><input type="checkbox" value="${a}"${oppsett.aviser.includes(a)?' checked':''} style="width:22px;height:22px;accent-color:var(--rod)">${a}</label>`).join('');
   $('oLekser').value = oppsett.lekser; $('oVisBS').checked = oppsett.visBS; $('oBS').hidden = !oppsett.visBS; $('oNavn').value = oppsett.navn;
-  $('nsUrl').value=ns.url; $('nsToken').value=ns.token; $('nsLav').value=ns.lav; $('nsHoy').value=ns.hoy;
+  $('nsUrl').value=ns.url; $('nsToken').value=ns.token; $('nsLav').value=String(ns.lav).replace('.',','); $('nsHoy').value=String(ns.hoy).replace('.',',');
   $('dlgOppsett').showModal();
 }
 $('aapneOppsett').onclick = aapneOppsett; $('aapneOppsett2').onclick = aapneOppsett;
@@ -331,8 +337,8 @@ $('formOppsett').onsubmit = e => {
   e.preventDefault();
   oppsett = {navn:$('oNavn').value.trim(), visBS:$('oVisBS').checked, sted:$('oSted').value, aviser:[...$('oAviser').querySelectorAll('input:checked')].map(i=>i.value), lekser:$('oLekser').value};
   if (!oppsett.aviser.length) oppsett.aviser = AVISER.slice(0,4);
-  ns = {url:$('nsUrl').value.trim().replace(/\/+$/,''), token:$('nsToken').value.trim(), lav:+$('nsLav').value||4, hoy:+$('nsHoy').value||10};
-  skriv('oppsett', oppsett); skriv('nightscout', ns); $('dlgOppsett').close();
+  ns = {url:rensUrl($('nsUrl').value), token:$('nsToken').value.trim(), lav:tall($('nsLav').value,4), hoy:tall($('nsHoy').value,10)};
+  skriv('oppsett', oppsett); skriv('nightscout', ns); $('dlgOppsett').close(); lagretMelding();
   brukOppsett(); hentFeed(); hentVaer(); hentLekser(); hentBS();
 };
 async function hentBS(){

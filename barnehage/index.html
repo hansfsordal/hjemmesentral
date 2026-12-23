@@ -110,9 +110,9 @@ main{max-width:560px;margin:0 auto;padding:16px 16px max(28px,env(safe-area-inse
 <p class="mute">Fylles ut av foreldrene. Lag et eget lesetoken i Nightscout for barnehagen, så kan det slettes uten at noe annet påvirkes.</p>
 <form id="skjema">
 <label for="fNavn">Navn på barnet</label><input id="fNavn" maxlength="20" autocomplete="off" required>
-<label for="fUrl">Nightscout-adresse</label><input id="fUrl" type="url" placeholder="https://din-nightscout.no" autocomplete="off" required>
-<label for="fToken">Lesetoken (bare lesetilgang)</label><input id="fToken" type="password" autocomplete="off" required>
-<label for="fGrense">Varsle under (mmol/L)</label><input id="fGrense" type="number" step="0.1" value="4.4">
+<label for="fUrl">Nightscout-adresse</label><input id="fUrl" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="din-nightscout.no" autocomplete="off" required>
+<label for="fToken">Lesetoken (bare lesetilgang)</label><input id="fToken" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="off" required>
+<label for="fGrense">Varsle under (mmol/L)</label><input id="fGrense" type="text" inputmode="decimal" value="4,4">
 <button class="rodknapp" style="margin-top:18px">Lag lenke</button>
 </form>
 <div id="lenkeBoks" hidden style="margin-top:20px">
@@ -138,11 +138,12 @@ if (h.get('ns')) {
   history.replaceState(null, '', location.pathname);
 }
 const cfg = les('bs-oppsett', null);
+try { navigator.storage && navigator.storage.persist && navigator.storage.persist() } catch {}
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 
 $('skjema').onsubmit = e => {
   e.preventDefault();
-  const p = new URLSearchParams({ navn: $('fNavn').value.trim(), ns: $('fUrl').value.trim().replace(/\/+$/, ''), token: $('fToken').value.trim(), grense: $('fGrense').value || '4.4' });
+  const p = new URLSearchParams({ navn: $('fNavn').value.trim(), ns: (u => /^https?:\/\//i.test(u) ? u : 'https://' + u)($('fUrl').value.trim().replace(/\/+$/, '')), token: $('fToken').value.trim(), grense: String(parseFloat($('fGrense').value.replace(',', '.')) || 4.4) });
   $('lenke').value = location.origin + location.pathname + '#' + p.toString();
   $('lenkeBoks').hidden = false;
 };
