@@ -1,10 +1,10 @@
 {
- "oppdatert": "2026-12-23T22:50:43.758497+00:00",
+ "oppdatert": "2026-12-24T03:11:28.781370+00:00",
  "vaer": {
-  "temp": 1,
-  "vind": 7,
-  "symbol": "clearsky",
-  "tekst": "Klarvær",
+  "temp": 0,
+  "vind": 9,
+  "symbol": "fair",
+  "tekst": "Lettskyet",
   "dager": [
    {
     "dato": "2026-12-25",
@@ -37,6 +37,21 @@
    "kilde": "VG",
    "saker": [
     {
+     "tittel": "Anklager Gwen Stefani for å ha stjålet en julelåt",
+     "lenke": "https://www.vg.no/rampelys/i/Qrx23W/gwen-stefani-anklages-for-aa-ha-rippet-av-the-waitresses?utm_medium=rss",
+     "tid": "2026-12-24T03:02:58+00:00"
+    },
+    {
+     "tittel": "Trump forventer at våpenhvilen holder",
+     "lenke": "https://www.vg.no/nyheter/i/xJ4E1l/trump-forventer-at-begge-parter-overholder-vaapenhvilen-mellom-ukraina-og-russland?utm_medium=rss",
+     "tid": "2026-12-24T01:10:30+00:00"
+    },
+    {
+     "tittel": "Ekspert om mistanken om russiske droner: – Et høyt spill",
+     "lenke": "https://www.vg.no/nyheter/i/7P5g63/ekspert-om-mistanken-om-russiske-droner-et-hoeyt-spill?utm_medium=rss",
+     "tid": "2026-12-24T00:30:47+00:00"
+    },
+    {
      "tittel": "Reagerer på kvinnevraking: – Herrene backer herrene",
      "lenke": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene?utm_medium=rss",
      "tid": "2026-12-23T22:00:23+00:00"
@@ -50,27 +65,22 @@
      "tittel": "Én million Coop-kunder rammet av dataangrep",
      "lenke": "https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep?utm_medium=rss",
      "tid": "2026-12-23T21:50:47+00:00"
-    },
-    {
-     "tittel": "Barn på akebrett påkjørt av bil i Ål",
-     "lenke": "https://www.vg.no/nyheter/i/pMpvyE/barn-paa-akebrett-paakjoert-av-bil-i-aal?utm_medium=rss",
-     "tid": "2026-12-23T21:09:40+00:00"
-    },
-    {
-     "tittel": "Braathen tok annenplass – ingen norske på pallen",
-     "lenke": "https://www.vg.no/sport/i/R1ywwa/verdenscup-i-alpint-lucas-pinheiro-braathen-paa-andreplass?utm_medium=rss",
-     "tid": "2026-12-23T20:49:14+00:00"
-    },
-    {
-     "tittel": "Se kjendisenes juleglimt",
-     "lenke": "https://www.vg.no/rampelys/i/M51EBE/se-kjendisenes-julebilder-2026?utm_medium=rss",
-     "tid": "2026-12-23T20:45:40+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "– Jenta mi, kunne du ikke bare ha ringt meg, selv om det var midt på natta?",
+     "lenke": "https://www.an.no/hanne-myrvang-mistet-datteren-24-til-selvmord-jeg-har-selvfolgelig-skyldfolelse/f/80-4-86684",
+     "tid": "2026-12-23T23:05:00+00:00"
+    },
+    {
+     "tittel": "Studio Glimt kårer: Dette er årets mål",
+     "lenke": "https://www.an.no/studio-glimt-karer-dette-er-arets-mal/s/80-4-89111",
+     "tid": "2026-12-23T23:01:00+00:00"
+    },
     {
      "tittel": "Bryter regelverket – gikk mot anbefalingen for å rette opp",
      "lenke": "https://www.an.no/bryter-regelverket-gikk-mot-anbefalingen-for-a-rette-opp/s/80-4-93281",
@@ -90,22 +100,17 @@
      "tittel": "Det er noe som går igjen i Salten",
      "lenke": "https://www.an.no/det-er-noe-som-gar-igjen-i-salten/f/80-4-70460",
      "tid": "2026-12-23T19:00:00+00:00"
-    },
-    {
-     "tittel": "Julens store TV-guide 2026: Klassikere, premierer og romjulssport",
-     "lenke": "https://www.an.no/julens-store-tv-guide-2026-klassikere-premierer-og-romjulssport/f/80-4-93410",
-     "tid": "2026-12-23T18:27:16+00:00"
-    },
-    {
-     "tittel": "Svarer etter lederendringer ved Nord universitet: – Jeg har hatt beslutningsansvaret",
-     "lenke": "https://www.an.no/svarer-etter-lederendringer-ved-nord-universitet-jeg-har-hatt-beslutningsansvaret/s/80-4-92536",
-     "tid": "2026-12-23T18:02:20+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Megaflis ramma av datainnbrot",
+     "lenke": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879",
+     "tid": "2026-12-24T00:32:37+00:00"
+    },
     {
      "tittel": "Ti år med blålys og juleglede på sykehuset",
      "lenke": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
@@ -130,17 +135,17 @@
      "tittel": "Mehl sier hun har behov for betenkningstid",
      "lenke": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
      "tid": "2026-12-23T20:32:20+00:00"
-    },
-    {
-     "tittel": "Haaland overrasket med julegaver: – Sjokk",
-     "lenke": "https://www.nrk.no/rogaland/haaland-overrasket-favorittrestauranter-med-julegaver-1.18098217",
-     "tid": "2026-12-23T19:59:12+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "– En følelse av ekstrem ensomhet",
+     "lenke": "https://www.tv2.no/nyheter/en-folelse-av-ekstrem-ensomhet/19559487/",
+     "tid": "2026-12-23T23:01:10+00:00"
+    },
     {
      "tittel": "Datainnbrudd hos Coop",
      "lenke": "https://www.tv2.no/nyheter/datainnbrudd-hos-coop/19563076/",
@@ -165,17 +170,22 @@
      "tittel": "Zelenskyj ba Trump om hjelp før lille julaften",
      "lenke": "https://www.tv2.no/nyheter/zelenskyj-ba-trump-om-hjelp-for-lille-julaften/19562795/",
      "tid": "2026-12-23T19:55:31+00:00"
-    },
-    {
-     "tittel": "Ballettdanserne står klare – så smeller det",
-     "lenke": "https://www.tv2.no/nyheter/ballettdanserne-star-klare-sa-smeller-det/19510357/",
-     "tid": "2026-12-23T18:27:50+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Casper ble grisetaklet og båret av banen: Lagene avsluttet kampen",
+     "lenke": "https://www.fremover.no/casper-ble-grisetaklet-og-baret-av-banen-lagene-avsluttet-kampen/s/80-17-47039",
+     "tid": "2026-12-24T00:41:33+00:00"
+    },
+    {
+     "tittel": "Disse er åpne hele jula – sjekk hele oversikten",
+     "lenke": "https://www.fremover.no/disse-er-apne-hele-jula-sjekk-hele-oversikten/s/80-17-46093",
+     "tid": "2026-12-23T23:01:00+00:00"
+    },
     {
      "tittel": "Uten bioingeniører, ingen blodberedskap",
      "lenke": "https://www.fremover.no/uten-bioingeniorer-ingen-blodberedskap/o/80-17-46937",
@@ -195,16 +205,6 @@
      "tittel": "KI-fabrikk: Kommunen snur – krever omregulering",
      "lenke": "https://www.fremover.no/ki-fabrikk-kommunen-snur-krever-omregulering/s/80-17-46643",
      "tid": "2026-12-23T16:02:53+00:00"
-    },
-    {
-     "tittel": "Politiet stengte restauranten – nå er den konkurs",
-     "lenke": "https://www.fremover.no/politiet-stengte-restauranten-na-er-den-konkurs/s/80-17-46778",
-     "tid": "2026-12-23T13:54:13+00:00"
-    },
-    {
-     "tittel": "Rekordhandel: – Den beste noen gang",
-     "lenke": "https://www.fremover.no/rekordhandel-den-beste-noengang/s/80-17-46721",
-     "tid": "2026-12-23T13:39:56+00:00"
     }
    ]
   }
