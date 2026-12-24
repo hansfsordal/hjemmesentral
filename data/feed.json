@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-24T03:11:28.781370+00:00",
+ "oppdatert": "2026-12-24T11:23:51.816790+00:00",
  "vaer": {
-  "temp": 0,
-  "vind": 9,
-  "symbol": "fair",
-  "tekst": "Lettskyet",
+  "temp": 2,
+  "vind": 6,
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2026-12-25",
-    "temp": 3,
+    "temp": 4,
     "symbol": "lightrainshowers",
     "tekst": "Lette regnbyger"
    },
    {
     "dato": "2026-12-26",
-    "temp": 4,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 5,
+    "symbol": "lightrain",
+    "tekst": "Lett regn"
    },
    {
     "dato": "2026-12-27",
@@ -26,9 +26,9 @@
    },
    {
     "dato": "2026-12-28",
-    "temp": 3,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 4,
+    "symbol": "rain",
+    "tekst": "Regn"
    }
   ]
  },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Anklager Gwen Stefani for å ha stjålet en julelåt",
-     "lenke": "https://www.vg.no/rampelys/i/Qrx23W/gwen-stefani-anklages-for-aa-ha-rippet-av-the-waitresses?utm_medium=rss",
-     "tid": "2026-12-24T03:02:58+00:00"
+     "tittel": "«Skimmer»-flørten engasjerer: – Vi var veldig spente",
+     "lenke": "https://www.vg.no/rampelys/i/nLw02B/skimmer-floerten-engasjerer-forteller-filip-lubbock-myrseth-18-og-yousef-ali-ismail-18-vi-var-veldig-spente?utm_medium=rss",
+     "tid": "2026-12-24T10:08:22+00:00"
     },
     {
-     "tittel": "Trump forventer at våpenhvilen holder",
-     "lenke": "https://www.vg.no/nyheter/i/xJ4E1l/trump-forventer-at-begge-parter-overholder-vaapenhvilen-mellom-ukraina-og-russland?utm_medium=rss",
-     "tid": "2026-12-24T01:10:30+00:00"
+     "tittel": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm",
+     "lenke": "https://www.vg.no/sport/i/kM3Obv/erik-soler-er-doed?utm_medium=rss",
+     "tid": "2026-12-24T09:44:18+00:00"
     },
     {
-     "tittel": "Ekspert om mistanken om russiske droner: – Et høyt spill",
-     "lenke": "https://www.vg.no/nyheter/i/7P5g63/ekspert-om-mistanken-om-russiske-droner-et-hoeyt-spill?utm_medium=rss",
-     "tid": "2026-12-24T00:30:47+00:00"
+     "tittel": "Tiger Woods utløste klausul for fortsatt tilgang til PGA-touren",
+     "lenke": "https://www.vg.no/sport/i/3B6Oov/tiger-woods-utloeste-klausul-for-fortsatt-tilgang-til-pga-touren?utm_medium=rss",
+     "tid": "2026-12-24T09:00:31+00:00"
     },
     {
-     "tittel": "Reagerer på kvinnevraking: – Herrene backer herrene",
-     "lenke": "https://www.vg.no/sport/i/6Pk0yW/reagerer-paa-kvinnevraking-til-idrettsgallaen-herrene-backer-herrene?utm_medium=rss",
-     "tid": "2026-12-23T22:00:23+00:00"
+     "tittel": "Mann frikjent etter dødsvold i Halden",
+     "lenke": "https://www.vg.no/nyheter/i/lMz5rL/mann-frikjent-etter-doedsvold-i-halden?utm_medium=rss",
+     "tid": "2026-12-24T08:35:36+00:00"
     },
     {
-     "tittel": "Mindreårig gutt siktet for drapsbestilling i Oslo",
-     "lenke": "https://www.vg.no/nyheter/i/lMz0do/mindreaarig-gutt-siktet-for-drapsbestilling-i-oslo?utm_medium=rss",
-     "tid": "2026-12-23T21:58:41+00:00"
+     "tittel": "Den største – også i 100-historien",
+     "lenke": "https://www.vg.no/sport/i/9BELmd/aarets-100-norske-idrettsstjerner-haaland-topp?utm_medium=rss",
+     "tid": "2026-12-24T08:01:07+00:00"
     },
     {
-     "tittel": "Én million Coop-kunder rammet av dataangrep",
-     "lenke": "https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep?utm_medium=rss",
-     "tid": "2026-12-23T21:50:47+00:00"
+     "tittel": "LeBron James: Alt forblir uendret med Nike",
+     "lenke": "https://www.vg.no/sport/i/kM3O8B/lebron-james-alt-forblir-uendret-med-nike?utm_medium=rss",
+     "tid": "2026-12-24T07:20:13+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "– Jenta mi, kunne du ikke bare ha ringt meg, selv om det var midt på natta?",
-     "lenke": "https://www.an.no/hanne-myrvang-mistet-datteren-24-til-selvmord-jeg-har-selvfolgelig-skyldfolelse/f/80-4-86684",
-     "tid": "2026-12-23T23:05:00+00:00"
+     "tittel": "Brave New AI-World – eller?",
+     "lenke": "https://www.an.no/brave-new-ai-world-eller/o/80-4-93563",
+     "tid": "2026-12-24T11:07:11+00:00"
     },
     {
-     "tittel": "Studio Glimt kårer: Dette er årets mål",
-     "lenke": "https://www.an.no/studio-glimt-karer-dette-er-arets-mal/s/80-4-89111",
-     "tid": "2026-12-23T23:01:00+00:00"
+     "tittel": "Bygget som endret byen",
+     "lenke": "https://www.an.no/bygget-som-endret-byen/f/80-4-1004",
+     "tid": "2026-12-24T11:00:47+00:00"
     },
     {
-     "tittel": "Bryter regelverket – gikk mot anbefalingen for å rette opp",
-     "lenke": "https://www.an.no/bryter-regelverket-gikk-mot-anbefalingen-for-a-rette-opp/s/80-4-93281",
-     "tid": "2026-12-23T22:02:49+00:00"
+     "tittel": "Godt Nytt År, herr ordfører!",
+     "lenke": "https://www.an.no/godt-nytt-ar-herr-ordforer/o/80-4-93278",
+     "tid": "2026-12-24T09:53:30+00:00"
     },
     {
-     "tittel": "Slår alarm om ambulansekutt i nabokommunen – frykter for beredskapen langs E6",
-     "lenke": "https://www.an.no/slar-alarm-om-ambulansekutt-i-nabokommunen-frykter-for-beredskapen-langs-e6/s/80-4-92770",
-     "tid": "2026-12-23T21:02:20+00:00"
+     "tittel": "Hvem har fullmakt til å slutte fred?",
+     "lenke": "https://www.an.no/hvem-har-fullmakt-til-a-slutte-fred/o/80-4-92692",
+     "tid": "2026-12-24T09:45:09+00:00"
     },
     {
-     "tittel": "Her kommer lavtrykket: – Vil bli regn",
-     "lenke": "https://www.an.no/her-kommer-lavtrykket-vil-bli-regn/s/80-4-93332",
-     "tid": "2026-12-23T19:26:26+00:00"
+     "tittel": "Jakten på Bodø-dialekten",
+     "lenke": "https://www.an.no/jakten-pa-bodo-dialekten/o/80-4-91999",
+     "tid": "2026-12-24T09:44:53+00:00"
     },
     {
-     "tittel": "Det er noe som går igjen i Salten",
-     "lenke": "https://www.an.no/det-er-noe-som-gar-igjen-i-salten/f/80-4-70460",
-     "tid": "2026-12-23T19:00:00+00:00"
+     "tittel": "Medier: Skal være på ønskelista til Glimt",
+     "lenke": "https://www.an.no/medier-skal-vare-pa-onskelista-til-glimt/s/80-4-93536",
+     "tid": "2026-12-24T09:03:30+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Megaflis ramma av datainnbrot",
-     "lenke": "https://www.nrk.no/artikkel/megaflis-ramma-av-datainnbrot-1536879",
-     "tid": "2026-12-24T00:32:37+00:00"
+     "tittel": "Helge feirer jul ved fronten for fjerde år på rad",
+     "lenke": "https://www.nrk.no/artikkel/helge-feirer-jul-ved-fronten-for-fjerde-ar-pa-rad-1536885",
+     "tid": "2026-12-24T10:01:36+00:00"
     },
     {
-     "tittel": "Ti år med blålys og juleglede på sykehuset",
-     "lenke": "https://www.nrk.no/artikkel/ti-ar-med-blalys-og-juleglede-pa-sykehuset-1536871",
-     "tid": "2026-12-23T21:47:58+00:00"
+     "tittel": "Erik Solér er død: – En ordentlig fargeklatt",
+     "lenke": "https://www.nrk.no/artikkel/erik-soler-er-dod-en-ordentlig-fargeklatt-1536894",
+     "tid": "2026-12-24T09:42:49+00:00"
     },
     {
-     "tittel": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
-     "lenke": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
-     "tid": "2026-12-23T21:11:51+00:00"
+     "tittel": "Lege advarer: – Vurder å utsette hytteturen",
+     "lenke": "https://www.nrk.no/artikkel/lege-advarer-vurder-a-utsette-hytteturen-1536777",
+     "tid": "2026-12-24T06:48:07+00:00"
     },
     {
-     "tittel": "USA sat henne på sanksjonslista – nå verkar verken kredittkort eller Google",
-     "lenke": "https://www.nrk.no/artikkel/usa-sat-henne-pa-sanksjonslista-na-verkar-verken-kredittkort-eller-google-1536748",
-     "tid": "2026-12-23T20:14:00+00:00"
+     "tittel": "Kor ille er det at uvedkomande får tak i personopplysingane dine?",
+     "lenke": "https://www.nrk.no/artikkel/kor-ille-er-det-at-uvedkomande-far-tak-i-personopplysingane-dine-1536179",
+     "tid": "2026-12-24T07:08:30+00:00"
     },
     {
-     "tittel": "Mehl om ledervervet: – Jeg har lyst til å tenke mer, det er et stort spørsmål",
-     "lenke": "https://www.nrk.no/artikkel/mehl-om-ledervervet-jeg-har-lyst-til-a-tenke-mer-det-er-et-stort-sporsmal-1536830",
-     "tid": "2026-12-23T20:43:50+00:00"
+     "tittel": "Dødelig halsgrep på nachspiel: Frifunnet for straff",
+     "lenke": "https://www.nrk.no/artikkel/dodelig-halsgrep-pa-nachspiel-frifunnet-for-straff-1535997",
+     "tid": "2026-12-24T06:59:35+00:00"
     },
     {
-     "tittel": "Mehl sier hun har behov for betenkningstid",
-     "lenke": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
-     "tid": "2026-12-23T20:32:20+00:00"
+     "tittel": "Første jul uten Ebba (11): – Alt som kunne gå galt, gikk galt",
+     "lenke": "https://www.nrk.no/nordland/sandra-torstensson-mistet-datteren-ebba-i-ulykken-i-nappstraumen-i-lofoten-1.18097356",
+     "tid": "2026-12-24T06:56:55+00:00"
     }
    ]
   },
@@ -142,40 +142,55 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "– En følelse av ekstrem ensomhet",
-     "lenke": "https://www.tv2.no/nyheter/en-folelse-av-ekstrem-ensomhet/19559487/",
-     "tid": "2026-12-23T23:01:10+00:00"
+     "tittel": "– Kommer alltid til å huske han med glede",
+     "lenke": "https://www.tv2.no/nyheter/kommer-alltid-til-a-huske-han-med-glede/19563705/",
+     "tid": "2026-12-24T10:27:33+00:00"
     },
     {
-     "tittel": "Datainnbrudd hos Coop",
-     "lenke": "https://www.tv2.no/nyheter/datainnbrudd-hos-coop/19563076/",
-     "tid": "2026-12-23T22:08:36+00:00"
+     "tittel": "Russland anklager Ukraina for av brudd på julevåpenhvilen",
+     "lenke": "https://www.tv2.no/nyheter/russland-anklager-ukraina-for-av-brudd-pa-julevapenhvilen/19563634/",
+     "tid": "2026-12-24T09:45:30+00:00"
     },
     {
-     "tittel": "Advarer mot bakteriebomber i jula: – Flere gjør denne feilen",
-     "lenke": "https://www.tv2.no/nyheter/advarer-mot-bakteriebomber-i-jula-flere-gjor-denne-feilen/19527506/",
-     "tid": "2026-12-23T21:33:39+00:00"
+     "tittel": "Disse juleuhellene frykter ekspertene",
+     "lenke": "https://www.tv2.no/nyheter/disse-juleuhellene-frykter-ekspertene/19558435/",
+     "tid": "2026-12-24T07:39:35+00:00"
     },
     {
-     "tittel": "Emilie Mehl er hjemme: – Motivert for å gjøre en jobb",
-     "lenke": "https://www.tv2.no/nyheter/emilie-mehl-er-hjemme-motivert-for-a-gjore-en-jobb/19551985/",
-     "tid": "2026-12-23T20:05:15+00:00"
+     "tittel": "Datainnbrudd i bank - fødselsnummer på avveie",
+     "lenke": "https://www.tv2.no/nyheter/datainnbrudd-i-bank-fodselsnummer-pa-avveie/19563244/",
+     "tid": "2026-12-24T07:12:00+00:00"
     },
     {
-     "tittel": "Måtte avbryte takeoff: Høyt smell og bortfall av en motor",
-     "lenke": "https://www.tv2.no/nyheter/matte-avbryte-takeoff-hoyt-smell-og-bortfall-av-en-motor/19562854/",
-     "tid": "2026-12-23T20:04:01+00:00"
+     "tittel": "SpaceX bekrefter å ha begrenset Starlink-hastigheten i Ukraina",
+     "lenke": "https://www.tv2.no/nyheter/spacex-bekrefter-a-ha-begrenset-starlink-hastigheten-i-ukraina/19563218/",
+     "tid": "2026-12-24T06:47:42+00:00"
     },
     {
-     "tittel": "Zelenskyj ba Trump om hjelp før lille julaften",
-     "lenke": "https://www.tv2.no/nyheter/zelenskyj-ba-trump-om-hjelp-for-lille-julaften/19562795/",
-     "tid": "2026-12-23T19:55:31+00:00"
+     "tittel": "Mistet øynene, hendene og ansiktet: – Ikke se bort",
+     "lenke": "https://www.tv2.no/nyheter/mistet-oynene-hendene-og-ansiktet-ikke-se-bort/19509563/",
+     "tid": "2026-12-24T05:01:05+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Konkurranse: Hvor er julepynten?",
+     "lenke": "https://www.fremover.no/konkurranse-hvor-er-julepynten/s/80-17-45418",
+     "tid": "2026-12-24T10:19:15+00:00"
+    },
+    {
+     "tittel": "Sportssjefen etter skrekktaklingen: – Vi krysser det vi har",
+     "lenke": "https://www.fremover.no/sportssjefen-etter-skrekktaklingen-vi-krysser-det-vi-har/s/80-17-47072",
+     "tid": "2026-12-24T08:50:31+00:00"
+    },
+    {
+     "tittel": "Her begynner jula for Mathias",
+     "lenke": "https://www.fremover.no/her-begynner-jula-for-mathias/s/80-17-43621",
+     "tid": "2026-12-24T04:00:00+00:00"
+    },
     {
      "tittel": "Casper ble grisetaklet og båret av banen: Lagene avsluttet kampen",
      "lenke": "https://www.fremover.no/casper-ble-grisetaklet-og-baret-av-banen-lagene-avsluttet-kampen/s/80-17-47039",
@@ -190,21 +205,6 @@
      "tittel": "Uten bioingeniører, ingen blodberedskap",
      "lenke": "https://www.fremover.no/uten-bioingeniorer-ingen-blodberedskap/o/80-17-46937",
      "tid": "2026-12-23T20:24:20+00:00"
-    },
-    {
-     "tittel": "Måtte bråbremse på rullebanen",
-     "lenke": "https://www.fremover.no/full-beredskap-satt-pa-tromso-fly/s/80-34-69707",
-     "tid": "2026-12-23T19:52:17+00:00"
-    },
-    {
-     "tittel": "Sager ned juleværet: – Det er nok mange som blir skuffet",
-     "lenke": "https://www.fremover.no/sager-ned-julevaret-det-er-nok-mange-som-blir-skuffet/s/80-17-46853",
-     "tid": "2026-12-23T19:38:16+00:00"
-    },
-    {
-     "tittel": "KI-fabrikk: Kommunen snur – krever omregulering",
-     "lenke": "https://www.fremover.no/ki-fabrikk-kommunen-snur-krever-omregulering/s/80-17-46643",
-     "tid": "2026-12-23T16:02:53+00:00"
     }
    ]
   }
