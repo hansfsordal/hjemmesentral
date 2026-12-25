@@ -1,14 +1,14 @@
 {
- "oppdatert": "2026-12-25T13:35:03.777201+00:00",
+ "oppdatert": "2026-12-25T19:45:55.117102+00:00",
  "vaer": {
-  "temp": 4,
+  "temp": 6,
   "vind": 5,
-  "symbol": "lightrainshowers",
-  "tekst": "Lette regnbyger",
+  "symbol": "heavyrain",
+  "tekst": "Kraftig regn",
   "dager": [
    {
     "dato": "2026-12-27",
-    "temp": 3,
+    "temp": 4,
     "symbol": "rain",
     "tekst": "Regn"
    },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Dronning Sonja om kong Harald i «Året med kongefamilien»: – Livsgnisten forsvant",
-     "lenke": "https://www.vg.no/nyheter/i/GPQAgx/kong-haakon-forteller-om-aaret-som-snudde-livet-hans-paa-hodet?utm_medium=rss",
-     "tid": "2026-12-25T12:21:32+00:00"
+     "tittel": "Biler i brann ved politistasjon i Oslo",
+     "lenke": "https://www.vg.no/nyheter/i/0v4Ae0/biler-i-brann-ved-politistasjon-i-oslo?utm_medium=rss",
+     "tid": "2026-12-25T19:19:58+00:00"
     },
     {
-     "tittel": "Over 2000 var uten strøm i Trysil",
-     "lenke": "https://www.vg.no/nyheter/i/dJm9Bz/stroembrudd-i-trysil-1-juledag-uten-stroem?utm_medium=rss",
-     "tid": "2026-12-25T11:43:38+00:00"
+     "tittel": "Forsvarer brutal barnedraps­scene",
+     "lenke": "https://www.vg.no/rampelys/i/GPaOkJ/forsvarer-brutal-barnedrapsscene-i-the-further-mis-adventures-of-cliff-booth?utm_medium=rss",
+     "tid": "2026-12-25T19:15:36+00:00"
     },
     {
-     "tittel": "Stubb: Trolig russisk missil som ble skutt ned over Finland",
-     "lenke": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
-     "tid": "2026-12-25T10:49:57+00:00"
+     "tittel": "«Året med kongefamilien»: – Som å se «Grevinnen og hovmesteren»",
+     "lenke": "https://www.vg.no/rampelys/i/dJm9KB/kongehusekspertene-om-aaret-med-kongefamilien-same-procedure?utm_medium=rss",
+     "tid": "2026-12-25T19:12:59+00:00"
     },
     {
-     "tittel": "Medier: Ekstremister planla angrep under innsettelsen av Lula i Brasil",
-     "lenke": "https://www.vg.no/nyheter/i/QrxkW8/ekstremistgruppe-planla-angrep-i-brasil?utm_medium=rss",
-     "tid": "2026-12-25T10:36:04+00:00"
+     "tittel": "United-slakt: - Har det noen gang eksistert et dårligere fotballag?",
+     "lenke": "https://www.vg.no/sport/i/Vx1w03/manchester-united-i-krise-verdens-femte-dyreste-spillerstall-ligger-sist-i-premier-league?utm_medium=rss",
+     "tid": "2026-12-25T18:55:14+00:00"
     },
     {
-     "tittel": "Busskur-desperado løs i Stavanger – 24 skur knust i natt",
-     "lenke": "https://www.vg.no/nyheter/i/9BEAer/24-busskur-knust-i-stavanger?utm_medium=rss",
-     "tid": "2026-12-25T10:22:40+00:00"
+     "tittel": "Kong Charles med klar KI-advarsel i juletalen",
+     "lenke": "https://www.vg.no/nyheter/i/Xo6QPm/kong-charles-advarer-mot-kunstig-intelligens?utm_medium=rss",
+     "tid": "2026-12-25T18:21:15+00:00"
     },
     {
-     "tittel": "– Et mirakel at det skulle skje",
-     "lenke": "https://www.vg.no/sport/i/pMA7OE/silje-opseth-og-mathias-harstad-om-graviditet-og-tidlig-overgangsalder-et-mirakel?utm_medium=rss",
-     "tid": "2026-12-25T10:02:00+00:00"
+     "tittel": "AFP: Al Jazeera kastes ut av Pakistan",
+     "lenke": "https://www.vg.no/nyheter/i/6PkAxQ/afp-al-jazeera-kastes-ut-av-pakistan?utm_medium=rss",
+     "tid": "2026-12-25T18:16:01+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
+     "tittel": "Hjertelegen advarer: – Oppdages ikke før du får hjerneslag",
+     "lenke": "https://www.an.no/hjertelegen-advarer-oppdages-ikke-for-du-far-hjerneslag/f/80-4-75809",
+     "tid": "2026-12-25T18:54:43+00:00"
+    },
+    {
+     "tittel": "Forteller om det spesielle øyeblikket: – Noe jeg vil ta med meg resten av livet",
+     "lenke": "https://www.an.no/forteller-om-det-spesielle-oyeblikket-noe-jeg-vil-ta-med-meg-resten-av-livet/s/80-4-93728",
+     "tid": "2026-12-25T17:49:32+00:00"
+    },
+    {
+     "tittel": "Måtte sende folk til andre gudstjenester: - Gledelig at budskapet fortsatt trekker folk",
+     "lenke": "https://www.an.no/matte-sende-folk-til-andre-gudstjenester-gledelig-at-budskapet-fortsatt-trekker-folk/s/80-4-93725",
+     "tid": "2026-12-25T16:08:35+00:00"
+    },
+    {
+     "tittel": "Trafikkuhell ved Snippen",
+     "lenke": "https://www.an.no/trafikkuhell-ved-snippe/s/80-4-93746",
+     "tid": "2026-12-25T15:53:43+00:00"
+    },
+    {
+     "tittel": "«Alle» har en teori om bildet: – Det ble bare creepy",
+     "lenke": "https://www.an.no/alle-har-en-teori-om-bildet-det-ble-bare-creepy/s/80-4-73976",
+     "tid": "2026-12-25T14:53:03+00:00"
+    },
+    {
      "tittel": "Anna (17) rørte publikum: – Kvelden var spesiell, stemningen var magisk",
      "lenke": "https://www.an.no/anna-17-rorte-publikum-kvelden-var-spesiell-stemningen-var-magisk/s/80-4-90997",
      "tid": "2026-12-25T12:47:13+00:00"
-    },
-    {
-     "tittel": "Gutten som ikke fikk leve",
-     "lenke": "https://www.an.no/gutten-som-ikke-fikk-leve/f/80-4-512",
-     "tid": "2026-12-25T11:42:41+00:00"
-    },
-    {
-     "tittel": "Kommunen vurderer å kvitte seg med flere veier",
-     "lenke": "https://www.an.no/kommunen-vurderer-a-kvitte-seg-med-flere-veier/s/80-4-93671",
-     "tid": "2026-12-25T11:19:57+00:00"
-    },
-    {
-     "tittel": "Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner",
-     "lenke": "https://www.an.no/flekken-var-stor-som-ei-krone-na-har-brita-vart-gjennom-tolv-operasjoner/f/80-4-93701",
-     "tid": "2026-12-25T09:59:48+00:00"
-    },
-    {
-     "tittel": "Rykket ut etter melding om bil i vannet: Mistanke om ruspåvirket kjøring",
-     "lenke": "https://www.an.no/rykket-ut-etter-melding-om-bil-i-vannet-mistanke-om-ruspavirket-kjoring/s/80-4-93704",
-     "tid": "2026-12-25T09:27:57+00:00"
-    },
-    {
-     "tittel": "Pernille (30) sa opp jobben for å satse på egen idé: – Jeg har vært bombesikker fra dag én",
-     "lenke": "https://www.an.no/pernille-30-sa-opp-jobben-for-a-satse-pa-egen-id-jeg-har-vart-bombesikker-fra-dag-n/s/80-4-87041",
-     "tid": "2026-12-25T08:00:09+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Stusselig romjulsvær over hele landet",
-     "lenke": "https://www.nrk.no/artikkel/stusselig-romjulsvar-over-hele-landet-1536935",
-     "tid": "2026-12-25T13:01:56+00:00"
+     "tittel": "Venter at 2027 sprenger varmerekorder",
+     "lenke": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
+     "tid": "2026-12-25T19:27:58+00:00"
     },
     {
-     "tittel": "Dronning Sonja om kong Harald: – Tror han har det bedre nå",
-     "lenke": "https://www.nrk.no/artikkel/dronning-sonja-om-kong-harald-tror-han-har-det-bedre-na-1536655",
-     "tid": "2026-12-25T12:14:41+00:00"
+     "tittel": "Brann i to biler ved politistasjon",
+     "lenke": "https://www.nrk.no/artikkel/brann-i-to-biler-ved-politistasjon-1536951",
+     "tid": "2026-12-25T19:12:57+00:00"
     },
     {
-     "tittel": "Kong Haralds farvel med familien: – Han fikk sett oss i øynene og hatt en siste prat",
-     "lenke": "https://www.nrk.no/artikkel/kong-haralds-farvel-med-familien-han-fikk-sett-oss-i-oynene-og-hatt-en-siste-prat-1536268",
-     "tid": "2026-12-25T12:14:47+00:00"
+     "tittel": "Tenåringsgutt siktet for forsøk på  terrorhandling",
+     "lenke": "https://www.nrk.no/artikkel/tenaringsgutt-siktet-for-forsok-pa-terrorhandling-1536944",
+     "tid": "2026-12-25T17:47:25+00:00"
     },
     {
-     "tittel": "Brutal julemorgen i Stavanger: 24 busskur knust",
-     "lenke": "https://www.nrk.no/rogaland/24-busskur-utsatt-for-skadeverk-i-stavanger-1.18098328",
-     "tid": "2026-12-25T11:51:12+00:00"
+     "tittel": "Pasientinfo kan være på avveier etter dataangrep",
+     "lenke": "https://www.nrk.no/artikkel/pasientinfo-kan-vare-pa-avveier-etter-dataangrep-1536946",
+     "tid": "2026-12-25T17:39:40+00:00"
     },
     {
-     "tittel": "Stubb: Flygande objekt var truleg russisk",
-     "lenke": "https://www.nrk.no/artikkel/stubb-flygande-objekt-var-truleg-russisk-1536934",
-     "tid": "2026-12-25T10:56:05+00:00"
+     "tittel": "Fremdeles 22 gaver uten kjente eiere",
+     "lenke": "https://www.nrk.no/artikkel/fremdeles-22-gaver-uten-kjente-eiere-1536910",
+     "tid": "2026-12-25T15:51:34+00:00"
     },
     {
-     "tittel": "Stubb: Flygande objekt var truleg russisk",
-     "lenke": "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321",
-     "tid": "2026-12-25T10:50:46+00:00"
+     "tittel": "Dukket opp midt under julemiddagen: – Veldig spesielt",
+     "lenke": "https://www.nrk.no/artikkel/dukket-opp-midt-under-julemiddagen-veldig-spesielt-1536937",
+     "tid": "2026-12-25T12:46:15+00:00"
     }
    ]
   },
@@ -142,34 +142,34 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "67.000 rammet av Vipps-trøbbel: – Vi jobber med å finne ut hvorfor",
-     "lenke": "https://www.tv2.no/nyheter/67000-rammet-av-vipps-trobbel-vi-jobber-med-a-finne-ut-hvorfor/19564585/",
-     "tid": "2026-12-25T13:22:29+00:00"
+     "tittel": "Slår alarm om mangel på legemidler: – Krise",
+     "lenke": "https://www.tv2.no/nyheter/slar-alarm-om-mangel-pa-legemidler-krise/19556556/",
+     "tid": "2026-12-25T18:23:51+00:00"
     },
     {
-     "tittel": "Nå kommer mildværet – varmere i Tromsø enn Torino",
-     "lenke": "https://www.tv2.no/nyheter/na-kommer-mildvaeret-varmere-i-tromso-enn-torino/19564561/",
-     "tid": "2026-12-25T12:22:49+00:00"
+     "tittel": "Tenåring pågrepet og siktet for forsøk på terrorhandling",
+     "lenke": "https://www.tv2.no/nyheter/tenaring-pagrepet-og-siktet-for-forsok-pa-terrorhandling/19565172/",
+     "tid": "2026-12-25T18:10:08+00:00"
     },
     {
-     "tittel": "Stubb: Finland skjøt ned russisk missil",
-     "lenke": "https://www.tv2.no/nyheter/stubb-finland-skjot-ned-russisk-missil/19564679/",
-     "tid": "2026-12-25T11:41:47+00:00"
+     "tittel": "Uvanlig julehilsen fra Forsvaret: – Ikke gjort før",
+     "lenke": "https://www.tv2.no/nyheter/uvanlig-julehilsen-fra-forsvaret-ikke-gjort-for/19565028/",
+     "tid": "2026-12-25T17:47:52+00:00"
     },
     {
-     "tittel": "Ryktene svirrer: Peker på «jerngeneralen» som etterfølger",
-     "lenke": "https://www.tv2.no/nyheter/ryktene-svirrer-peker-pa-jerngeneralen-som-etterfolger/19563969/",
-     "tid": "2026-12-25T10:32:22+00:00"
+     "tittel": "Dataangrep hos leverandør av sms-tjenester for pasienter",
+     "lenke": "https://www.tv2.no/nyheter/dataangrep-hos-leverandor-av-sms-tjenester-for-pasienter/19565128/",
+     "tid": "2026-12-25T17:34:05+00:00"
     },
     {
-     "tittel": "Nå krangler norske par om dette: – En klassiker i parterapi",
-     "lenke": "https://www.tv2.no/nyheter/na-krangler-norske-par-om-dette-en-klassiker-i-parterapi/19542215/",
-     "tid": "2026-12-25T09:57:04+00:00"
+     "tittel": "Trudde mannen var utru. Det ho fann på mobilen var mykje verre",
+     "lenke": "https://www.tv2.no/nyheter/trudde-mannen-var-utru-det-ho-fann-pa-mobilen-var-mykje-verre/19556794/",
+     "tid": "2026-12-25T14:16:10+00:00"
     },
     {
-     "tittel": "Støres jul: Savner å bare være Jonas",
-     "lenke": "https://www.tv2.no/nyheter/stores-jul-savner-a-bare-vaere-jonas/19564498/",
-     "tid": "2026-12-25T09:23:20+00:00"
+     "tittel": "Putin kaller inn nesten 300.000 vernepliktige",
+     "lenke": "https://www.tv2.no/nyheter/putin-kaller-inn-nesten-300000-vernepliktige/19564938/",
+     "tid": "2026-12-25T13:56:20+00:00"
     }
    ]
   },
@@ -177,34 +177,34 @@
    "kilde": "Fremover",
    "saker": [
     {
+     "tittel": "Hockeystjernen etter Caspers skrekkskade: – Vi skal spille denne turneringen for ham",
+     "lenke": "https://www.fremover.no/hockeystjernen-etter-caspers-skrekkskade-vi-skal-spille-denne-turneringen-for-ham/s/80-17-47285",
+     "tid": "2026-12-25T19:25:50+00:00"
+    },
+    {
+     "tittel": "Fred i verden begynner med selvkritikk",
+     "lenke": "https://www.fremover.no/fred-i-verden-begynner-med-selvkritikk/o/80-17-47249",
+     "tid": "2026-12-25T18:59:34+00:00"
+    },
+    {
+     "tittel": "Ble for kjent i hjembyen – kom til Narvik i stedet",
+     "lenke": "https://www.fremover.no/ble-for-kjent-i-hjembyen-kom-til-narvik-i-stedet/s/80-17-46631",
+     "tid": "2026-12-25T17:01:40+00:00"
+    },
+    {
+     "tittel": "Så du nissen på narvikbesøk?",
+     "lenke": "https://www.fremover.no/sa-du-nissen-pa-narvikbesok/v/80-17-46799",
+     "tid": "2026-12-25T16:58:34+00:00"
+    },
+    {
+     "tittel": "Ivar Morten gjør uventet comeback – én tekstmelding endret alt",
+     "lenke": "https://www.fremover.no/ivar-morten-gjor-uventet-comeback-n-tekstmelding-endret-alt/s/80-17-46952",
+     "tid": "2026-12-25T14:03:13+00:00"
+    },
+    {
      "tittel": "Konkurranse: Hvor er julepynten?",
      "lenke": "https://www.fremover.no/25-desember-konkurranse-hvor-er-julepynten/s/80-17-45421",
      "tid": "2026-12-25T10:25:55+00:00"
-    },
-    {
-     "tittel": "Dypdykk 1. juledag: Slik var desember 2014",
-     "lenke": "https://www.fremover.no/dypdykk-1-juledag-slik-var-desember-2014/g/80-17-45721",
-     "tid": "2026-12-25T09:27:10+00:00"
-    },
-    {
-     "tittel": "– Fortsatt på sykehuset familien drar til Canada",
-     "lenke": "https://www.fremover.no/fortsatt-pa-sykehus/s/80-17-47204",
-     "tid": "2026-12-25T09:06:41+00:00"
-    },
-    {
-     "tittel": "88 år i samme bedrift: – Lite drama, trygt og godt",
-     "lenke": "https://www.fremover.no/88-ar-i-samme-bedrift-lite-drama-trygt-og-godt/s/80-17-47063",
-     "tid": "2026-12-25T04:00:00+00:00"
-    },
-    {
-     "tittel": "Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner",
-     "lenke": "https://www.fremover.no/flekken-var-stor-som-ei-krone-na-har-brita-vart-gjennom-tolv-operasjoner/f/80-17-46718",
-     "tid": "2026-12-24T23:01:00+00:00"
-    },
-    {
-     "tittel": "Fra støvtørking til fred i verden",
-     "lenke": "https://www.fremover.no/fra-stovtorking-til-fred-i-verden/o/80-17-46898",
-     "tid": "2026-12-24T20:44:21+00:00"
     }
    ]
   }
