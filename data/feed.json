@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-24T23:26:17.827823+00:00",
+ "oppdatert": "2026-12-25T05:49:52.675505+00:00",
  "vaer": {
-  "temp": 4,
-  "vind": 7,
-  "symbol": "cloudy",
-  "tekst": "Skyet",
+  "temp": 5,
+  "vind": 8,
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2026-12-26",
     "temp": 5,
-    "symbol": "fair",
-    "tekst": "Lettskyet"
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
    },
    {
     "dato": "2026-12-27",
-    "temp": 3,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 5,
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2026-12-28",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
+     "tittel": "«Det er bare tull»",
+     "lenke": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst?utm_medium=rss",
+     "tid": "2026-12-25T04:56:32+00:00"
+    },
+    {
+     "tittel": "Tre til legevakt etter brann på Fagerstrand",
+     "lenke": "https://www.vg.no/nyheter/i/Br3Xrl/brann-i-seksmannsbolig-paa-fagerstrand?utm_medium=rss",
+     "tid": "2026-12-25T01:29:14+00:00"
+    },
+    {
+     "tittel": "Trump: Vi får snart vite årsaken til Serbia-eksplosjonen",
+     "lenke": "https://www.vg.no/nyheter/i/3B631L/trump-vi-faar-snart-vite-aarsaken-til-serbia-eksplosjonen?utm_medium=rss",
+     "tid": "2026-12-25T01:20:24+00:00"
+    },
+    {
+     "tittel": "Frykter kvante-hacking: Ber myndighetene ta grep",
+     "lenke": "https://www.vg.no/nyheter/i/r8AMgw/frykter-kvante-hacking-ber-myndighetene-ta-grep?utm_medium=rss",
+     "tid": "2026-12-25T00:57:05+00:00"
+    },
+    {
+     "tittel": "Jake Paul slått ut av Cédric Doumbé",
+     "lenke": "https://www.vg.no/sport/i/oM6aKR/jake-paul-slaatt-ut-av-cedric-doumbe?utm_medium=rss",
+     "tid": "2026-12-25T00:30:12+00:00"
+    },
+    {
      "tittel": "Kjendiser lokker med helseeffekt: – Direkte feil",
      "lenke": "https://www.vg.no/forbruker/i/4Ona0G/test-av-effekt-vellafit-stanser-vibrasjonsplate-annonser?utm_medium=rss",
      "tid": "2026-12-24T21:53:33+00:00"
-    },
-    {
-     "tittel": "Reuters: 115 har omkommet i flom i Kongos hovedstad Kinshasa denne uken",
-     "lenke": "https://www.vg.no/nyheter/i/Br3Xje/reuters-115-har-omkommet-i-flom-i-kongos-hovedstad-kinshasa-denne-uken?utm_medium=rss",
-     "tid": "2026-12-24T21:36:21+00:00"
-    },
-    {
-     "tittel": "Trump vurderer militærmakt mot Cuba",
-     "lenke": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
-     "tid": "2026-12-24T21:30:58+00:00"
-    },
-    {
-     "tittel": "Vipps-trøbbel: – Vi jobber på spreng",
-     "lenke": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
-     "tid": "2026-12-24T20:10:18+00:00"
-    },
-    {
-     "tittel": "Putin hevder våpen­hvilen holder: Ukraina melder om drepte",
-     "lenke": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt?utm_medium=rss",
-     "tid": "2026-12-24T20:01:06+00:00"
-    },
-    {
-     "tittel": "Melding om knivstikking på Oslo S – politiet søker etter gjerningsperson",
-     "lenke": "https://www.vg.no/nyheter/i/QrxkoA/melding-om-knivstikking-paa-oslo-s-politiet-soeker-etter-gjerningsperson?utm_medium=rss",
-     "tid": "2026-12-24T19:40:09+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
+     "tittel": "Trump varslar svar om Serbia-eksplosjonen",
+     "lenke": "https://www.nrk.no/artikkel/trump-varslar-svar-om-serbia-eksplosjonen-1536925",
+     "tid": "2026-12-25T04:25:38+00:00"
+    },
+    {
+     "tittel": "Bilist kjørte mot kjøreretningen på E18",
+     "lenke": "https://www.nrk.no/nyheter/bilist-kjorte-mot-kjoreretningen-pa-e18-1.18098308",
+     "tid": "2026-12-25T01:44:47+00:00"
+    },
+    {
+     "tittel": "Melding om brann i flermannsbolig på Nesodden",
+     "lenke": "https://www.nrk.no/nyheter/melding-om-brann-i-flermannsbolig-pa-nesodden-1.18098306",
+     "tid": "2026-12-25T01:28:22+00:00"
+    },
+    {
      "tittel": "Over 44 pluss i sør – snøstormer og tornadoer i nord",
      "lenke": "https://www.nrk.no/artikkel/over-44-pluss-i-sor-snostormer-og-tornadoer-i-nord-1536920",
      "tid": "2026-12-24T20:34:20+00:00"
     },
     {
-     "tittel": "Vipps har problem: – Vi jobbar på spreng",
-     "lenke": "https://www.nrk.no/artikkel/vipps-har-problem-vi-jobbar-pa-spreng-1536924",
+     "tittel": "Vipps beklagar trøbbel på julaftan",
+     "lenke": "https://www.nrk.no/artikkel/vipps-beklagar-trobbel-pa-julaftan-1536924",
      "tid": "2026-12-24T20:18:36+00:00"
     },
     {
      "tittel": "Nasa feirar jul med bilde av «juletreklynge»",
      "lenke": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
      "tid": "2026-12-24T20:00:37+00:00"
-    },
-    {
-     "tittel": "Da Tor-Aanen (42) så i doskåla skjønte han at noe var galt",
-     "lenke": "https://www.nrk.no/artikkel/da-tor-aanen-42-sa-i-doskala-skjonte-han-at-noe-var-galt-1535224",
-     "tid": "2026-12-24T18:24:10+00:00"
-    },
-    {
-     "tittel": "Her er de morsomste julesakene fra avisene",
-     "lenke": "https://www.nrk.no/artikkel/her-er-de-morsomste-julesakene-fra-avisene-1536623",
-     "tid": "2026-12-24T17:36:37+00:00"
-    },
-    {
-     "tittel": "Stoppa  «julenisse» på E6",
-     "lenke": "https://www.nrk.no/nyheter/stoppa-__julenisse_-pa-e6-1.18098296",
-     "tid": "2026-12-24T16:50:46+00:00"
     }
    ]
   },
@@ -142,8 +142,8 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Julestorm i USA: Reddet ut med kajakk",
-     "lenke": "https://www.tv2.no/nyheter/julestorm-i-usa-reddet-ut-med-kajakk/19564347/",
+     "tittel": "Julestorm i USA: Beboere må evakuere",
+     "lenke": "https://www.tv2.no/nyheter/julestorm-i-usa-beboere-ma-evakuere/19564347/",
      "tid": "2026-12-24T22:34:25+00:00"
     },
     {
@@ -167,8 +167,8 @@
      "tid": "2026-12-24T20:58:11+00:00"
     },
     {
-     "tittel": "Teknisk trøbbel for Vipps på julaften",
-     "lenke": "https://www.tv2.no/nyheter/teknisk-trobbel-for-vipps-pa-julaften/19564270/",
+     "tittel": "Teknisk trøbbel for Vipps på julaften: – Feilen er rettet",
+     "lenke": "https://www.tv2.no/nyheter/teknisk-trobbel-for-vipps-pa-julaften-feilen-er-rettet/19564270/",
      "tid": "2026-12-24T20:23:06+00:00"
     }
    ]
@@ -176,6 +176,16 @@
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "88 år i samme bedrift: – Lite drama, trygt og godt",
+     "lenke": "https://www.fremover.no/88-ar-i-samme-bedrift-lite-drama-trygt-og-godt/s/80-17-47063",
+     "tid": "2026-12-25T04:00:00+00:00"
+    },
+    {
+     "tittel": "Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner",
+     "lenke": "https://www.fremover.no/flekken-var-stor-som-ei-krone-na-har-brita-vart-gjennom-tolv-operasjoner/f/80-17-46718",
+     "tid": "2026-12-24T23:01:00+00:00"
+    },
     {
      "tittel": "Fra støvtørking til fred i verden",
      "lenke": "https://www.fremover.no/fra-stovtorking-til-fred-i-verden/o/80-17-46898",
@@ -195,16 +205,6 @@
      "tittel": "Julaftens dypdykk: Slik feiret man desember i 2014",
      "lenke": "https://www.fremover.no/julaftens-dypdykk-slik-feiret-man-desember-i-2014/g/80-17-44668",
      "tid": "2026-12-24T11:32:23+00:00"
-    },
-    {
-     "tittel": "Denne skjæra er helt tam",
-     "lenke": "https://www.fremover.no/denne-skjara-er-helt-tam/v/80-17-46835",
-     "tid": "2026-12-24T11:28:04+00:00"
-    },
-    {
-     "tittel": "Sportssjefen etter skrekktaklingen: – Vi krysser det vi har",
-     "lenke": "https://www.fremover.no/sportssjefen-etter-skrekktaklingen-vi-krysser-det-vi-har/s/80-17-47072",
-     "tid": "2026-12-24T08:50:31+00:00"
     }
    ]
   }
