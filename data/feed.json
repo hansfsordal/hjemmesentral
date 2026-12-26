@@ -1,32 +1,32 @@
 {
- "oppdatert": "2026-12-26T05:42:37.543318+00:00",
+ "oppdatert": "2026-12-26T12:52:11.507222+00:00",
  "vaer": {
-  "temp": 3,
-  "vind": 3,
+  "temp": 5,
+  "vind": 5,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-27",
-    "temp": 3,
-    "symbol": "lightrain",
-    "tekst": "Lett regn"
+    "temp": 4,
+    "symbol": "lightrainshowers",
+    "tekst": "Lette regnbyger"
    },
    {
     "dato": "2026-12-28",
-    "temp": 2,
-    "symbol": "",
-    "tekst": ""
+    "temp": 3,
+    "symbol": "lightsleet",
+    "tekst": "Lett sludd"
    },
    {
     "dato": "2026-12-29",
-    "temp": -1,
+    "temp": 0,
     "symbol": "cloudy",
     "tekst": "Skyet"
    },
    {
     "dato": "2026-12-30",
-    "temp": -2,
+    "temp": -1,
     "symbol": "cloudy",
     "tekst": "Skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Nannestad: Mann alvorlig skadet etter knivstikking på bensinstasjon",
-     "lenke": "https://www.vg.no/nyheter/i/nLwx1o/person-knivstukket-flere-ganger-paa-maura?utm_medium=rss",
-     "tid": "2026-12-26T04:53:26+00:00"
+     "tittel": "Vendela Kirsebom: – Det føles vanvittig vondt",
+     "lenke": "https://www.vg.no/rampelys/i/z0rJx9/vendela-kirsebom-bodde-hos-epstein-tilknyttet-modellagent?utm_medium=rss",
+     "tid": "2026-12-26T12:31:17+00:00"
     },
     {
-     "tittel": "Én omkom i boligbrann i Møre og Romsdal",
-     "lenke": "https://www.vg.no/nyheter/i/KLpmMG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
-     "tid": "2026-12-26T03:27:07+00:00"
+     "tittel": "Kaldere vær i vente – kan bli snø på nyttårsaften",
+     "lenke": "https://www.vg.no/nyheter/i/R1yenJ/kaldere-vaer-i-vente-kan-bli-snoe-paa-nyttaarsaften?utm_medium=rss",
+     "tid": "2026-12-26T12:07:46+00:00"
     },
     {
-     "tittel": "Lesbisk masse­bryllup med KI-agenter: Her er OpenAIs funn",
-     "lenke": "https://www.vg.no/nyheter/i/dJm9bj/ki-bryllupet-her-er-openais-nye-funn?utm_medium=rss",
-     "tid": "2026-12-26T00:29:08+00:00"
+     "tittel": "To siktet for bunadstyveri",
+     "lenke": "https://www.vg.no/nyheter/i/qORgbg/denne-bunaden-er-politiet-paa-jakt-etter?utm_medium=rss",
+     "tid": "2026-12-26T10:39:19+00:00"
     },
     {
-     "tittel": "Gisseldrama på rettspsykiatrisk klinikk i Nederland",
-     "lenke": "https://www.vg.no/nyheter/i/4Eze7o/gisseldrama-paa-rettspsykiatrisk-klinikk-i-nederland?utm_medium=rss",
-     "tid": "2026-12-26T00:23:50+00:00"
+     "tittel": "Følg VM i lyn- og hurtigsjakk 2026",
+     "lenke": "https://www.vg.no/i/vg_619?utm_medium=rss",
+     "tid": "2026-12-26T10:30:11+00:00"
     },
     {
-     "tittel": "Våpenhvilen over – Kyiv angrepet",
-     "lenke": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
-     "tid": "2026-12-25T22:41:34+00:00"
+     "tittel": "Ida Fladen: Brakk ryggen etter danse-stunt på julebord",
+     "lenke": "https://www.vg.no/nyheter/i/AR3wqq/ida-fladen-brakk-ryggen-etter-danse-stunt-paa-julebord?utm_medium=rss",
+     "tid": "2026-12-26T10:29:09+00:00"
     },
     {
-     "tittel": "Skjøv mammas bil til verdens­toppen: – Helt utrolig",
-     "lenke": "https://www.vg.no/sport/i/3BJ1z9/henriette-jaeger-skjoev-mammas-bil-til-verdenstoppen-helt-utrolig?utm_medium=rss",
-     "tid": "2026-12-25T21:38:36+00:00"
+     "tittel": "Riiber om prisen for suksessen: – Her ofret man litt vel mye",
+     "lenke": "https://www.vg.no/sport/i/Xo8KJr/jarl-magnus-riiber-om-livet-etter-karrieren?utm_medium=rss",
+     "tid": "2026-12-26T10:27:51+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
+     "tittel": "Snart blir det kaldt igjen",
+     "lenke": "https://www.an.no/snart-blir-det-kaldt-igjen/s/80-4-93806",
+     "tid": "2026-12-26T12:15:12+00:00"
+    },
+    {
+     "tittel": "Nå våkner byen til liv igjen",
+     "lenke": "https://www.an.no/na-vakner-byen-til-liv-igjen/s/80-4-74477",
+     "tid": "2026-12-26T10:04:22+00:00"
+    },
+    {
+     "tittel": "Obs: – Senk farten",
+     "lenke": "https://www.an.no/obs-senk-farten/s/80-4-93830",
+     "tid": "2026-12-26T09:36:31+00:00"
+    },
+    {
+     "tittel": "Fire dager i retten er over: – Grunnleggende urettferdig",
+     "lenke": "https://www.an.no/fire-dager-i-retten-er-over-grunnleggende-urettferdig/s/80-4-93029",
+     "tid": "2026-12-26T08:01:55+00:00"
+    },
+    {
+     "tittel": "Skikkelsene dukket opp hver kveld",
+     "lenke": "https://www.an.no/skikkelsene-dukket-opp-hver-kveld/v/80-4-93218",
+     "tid": "2026-12-26T07:58:02+00:00"
+    },
+    {
      "tittel": "Sverre fikk beskjeden rett før jul: – Folk kom nesten og sa «kondolerer»",
      "lenke": "https://www.an.no/sverre-fikk-beskjeden-rett-for-jul-folk-kom-nesten-og-sa-kondolerer/f/80-4-84485",
      "tid": "2026-12-25T23:05:00+00:00"
-    },
-    {
-     "tittel": "Dette mener Studio Glimt er årets spiller",
-     "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-spiller/s/80-4-89480",
-     "tid": "2026-12-25T23:01:00+00:00"
-    },
-    {
-     "tittel": "Nye parkeringstakster fra nyttår",
-     "lenke": "https://www.an.no/nye-parkeringstakster-fra-nyttar/s/80-4-89204",
-     "tid": "2026-12-25T20:57:54+00:00"
-    },
-    {
-     "tittel": "Hjertelegen advarer: – Oppdages ikke før du får hjerneslag",
-     "lenke": "https://www.an.no/hjertelegen-advarer-oppdages-ikke-for-du-far-hjerneslag/f/80-4-75809",
-     "tid": "2026-12-25T18:54:43+00:00"
-    },
-    {
-     "tittel": "Forteller om det spesielle øyeblikket: – Noe jeg vil ta med meg resten av livet",
-     "lenke": "https://www.an.no/forteller-om-det-spesielle-oyeblikket-noe-jeg-vil-ta-med-meg-resten-av-livet/s/80-4-93728",
-     "tid": "2026-12-25T17:49:32+00:00"
-    },
-    {
-     "tittel": "Måtte sende folk til andre gudstjenester: - Gledelig at budskapet fortsatt trekker folk",
-     "lenke": "https://www.an.no/matte-sende-folk-til-andre-gudstjenester-gledelig-at-budskapet-fortsatt-trekker-folk/s/80-4-93725",
-     "tid": "2026-12-25T16:08:35+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "20-årene alvorlig skadd etter knivstikking i Nannestad",
-     "lenke": "https://www.nrk.no/artikkel/20-arene-alvorlig-skadd-etter-knivstikking-i-nannestad-1536956",
+     "tittel": "Brøytebil av veien – politiet advarer",
+     "lenke": "https://www.nrk.no/artikkel/broytebil-av-veien-politiet-advarer-1536973",
+     "tid": "2026-12-26T11:47:30+00:00"
+    },
+    {
+     "tittel": "Nytt bunadsbrekk på Gjøvik",
+     "lenke": "https://www.nrk.no/artikkel/nytt-bunadsbrekk-pa-gjovik-1536969",
+     "tid": "2026-12-26T11:58:49+00:00"
+    },
+    {
+     "tittel": "Drømmestart for Carlsen – norsk 16-åring med sensasjonell seier",
+     "lenke": "https://www.nrk.no/sport/drommestart-for-carlsen-_-norsk-16-aring-med-sensasjonell-seier-1.18098398",
+     "tid": "2026-12-26T11:39:10+00:00"
+    },
+    {
+     "tittel": "Kvinneleg matbod greip inn og stoppa mogleg partnarvald",
+     "lenke": "https://www.nrk.no/artikkel/kvinneleg-matbod-greip-inn-og-stoppa-mogleg-partnarvald-1536963",
+     "tid": "2026-12-26T09:51:21+00:00"
+    },
+    {
+     "tittel": "Roman (11) kan bli tidenes yngste: – Eit gudbenåda talent",
+     "lenke": "https://www.nrk.no/artikkel/roman-11-kan-bli-tidenes-yngste-eit-gudbenada-talent-1535968",
+     "tid": "2026-12-26T06:43:08+00:00"
+    },
+    {
+     "tittel": "Mann alvorlig skadd etter knivstikking – politiet måtte true med våpen",
+     "lenke": "https://www.nrk.no/artikkel/mann-alvorlig-skadd-etter-knivstikking-politiet-matte-true-med-vapen-1536956",
      "tid": "2026-12-26T05:00:29+00:00"
-    },
-    {
-     "tittel": "Flere døde i brann på sykehjem i Brasil",
-     "lenke": "https://www.nrk.no/artikkel/flere-dode-i-brann-pa-sykehjem-i-brasil-1536955",
-     "tid": "2026-12-26T03:36:33+00:00"
-    },
-    {
-     "tittel": "Ein person omkom i bustadbrann",
-     "lenke": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926",
-     "tid": "2026-12-26T02:21:46+00:00"
-    },
-    {
-     "tittel": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
-     "lenke": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
-     "tid": "2026-12-25T22:27:04+00:00"
-    },
-    {
-     "tittel": "Mistenker at russisk fly krenka grensa til Finland",
-     "lenke": "https://www.nrk.no/artikkel/mistenker-at-russisk-fly-krenka-grensa-til-finland-1536934",
-     "tid": "2026-12-25T10:56:05+00:00"
-    },
-    {
-     "tittel": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-     "lenke": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-     "tid": "2026-12-25T20:35:24+00:00"
     }
    ]
   },
@@ -142,40 +142,55 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Magne (39) satset alt for å bli far. Så inntraff marerittet",
-     "lenke": "https://www.tv2.no/nyheter/magne-39-satset-alt-for-a-bli-far-sa-inntraff-marerittet/19222815/",
-     "tid": "2026-12-26T04:53:04+00:00"
+     "tittel": "Krenket finsk luftrom: – Inkompetanse,slurv, eller villetkonfrontasjon",
+     "lenke": "https://www.tv2.no/nyheter/krenket-finsk-luftrom-inkompetanse-slurv-eller-villet-konfrontasjon/19565620/",
+     "tid": "2026-12-26T12:12:17+00:00"
     },
     {
-     "tittel": "Kyiv angrepet etter julevåpenhvilen: – Hold dere i tilfluktsrom",
-     "lenke": "https://www.tv2.no/nyheter/kyiv-angrepet-etter-julevapenhvilen-hold-dere-i-tilfluktsrom/19565346/",
-     "tid": "2026-12-25T23:32:33+00:00"
+     "tittel": "Innbrudd hos Husfliden – stjal bunad til 60.000 kroner",
+     "lenke": "https://www.tv2.no/nyheter/innbrudd-hos-husfliden-stjal-bunad-til-60000-kroner/19565878/",
+     "tid": "2026-12-26T12:11:20+00:00"
     },
     {
-     "tittel": "Tror krigen vil vare i to år til",
-     "lenke": "https://www.tv2.no/nyheter/tror-krigen-vil-vare-i-to-ar-til/19564883/",
-     "tid": "2026-12-25T22:33:46+00:00"
+     "tittel": "Krigsskip observert utenfor Cuba",
+     "lenke": "https://www.tv2.no/nyheter/krigsskip-observert-utenfor-cuba/19565551/",
+     "tid": "2026-12-26T11:17:58+00:00"
     },
     {
-     "tittel": "Dømt etter hermetikk-trøbbel: «Vanskelig jobb»",
-     "lenke": "https://www.tv2.no/nyheter/domt-etter-hermetikk-trobbel-vanskelig-jobb/19556603/",
-     "tid": "2026-12-25T22:20:45+00:00"
+     "tittel": "Mann kritisk skadd etter knivstikking",
+     "lenke": "https://www.tv2.no/nyheter/mann-kritisk-skadd-etter-knivstikking/19565602/",
+     "tid": "2026-12-26T09:56:24+00:00"
     },
     {
-     "tittel": "Mistenker at russisk militærfly krenket finsk luftrom",
-     "lenke": "https://www.tv2.no/nyheter/mistenker-at-russisk-militaerfly-krenket-finsk-luftrom/19565302/",
-     "tid": "2026-12-25T20:58:23+00:00"
+     "tittel": "Politiet: – En travel natt",
+     "lenke": "https://www.tv2.no/nyheter/politiet-en-travel-natt/19565415/",
+     "tid": "2026-12-26T07:31:10+00:00"
     },
     {
-     "tittel": "Kvinne i 20-årene reddet av håndsignal",
-     "lenke": "https://www.tv2.no/nyheter/kvinne-i-20-arene-reddet-av-handsignal/19564906/",
-     "tid": "2026-12-25T20:32:40+00:00"
+     "tittel": "– Jeg er oppriktig sjokkert",
+     "lenke": "https://www.tv2.no/nyheter/jeg-er-oppriktig-sjokkert/19472253/",
+     "tid": "2026-12-26T07:23:03+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Konkurranse: Hvor er julepynten?",
+     "lenke": "https://www.fremover.no/konkurranse-hvor-er-julepynten/s/80-17-45424",
+     "tid": "2026-12-26T11:17:38+00:00"
+    },
+    {
+     "tittel": "Dypdykk 2. juledag: Slik var desember i 2014",
+     "lenke": "https://www.fremover.no/dypdykk-2-juledag-slik-var-desember-i-2014/g/80-17-46003",
+     "tid": "2026-12-26T08:12:24+00:00"
+    },
+    {
+     "tittel": "Innlagt på sykehus: Motspiller får straff",
+     "lenke": "https://www.fremover.no/innlagt-pa-sykehus-motspiller-far-straff/s/80-17-47321",
+     "tid": "2026-12-26T07:19:00+00:00"
+    },
     {
      "tittel": "Over 400 fattige barn i Narvik: – Begrens julehysteriet",
      "lenke": "https://www.fremover.no/over-400-fattige-barn-i-narvik-begrens-julehysteriet/s/80-17-47192",
@@ -190,21 +205,6 @@
      "tittel": "Per Heimly på begge sider av kameraet",
      "lenke": "https://www.fremover.no/per-heimly-pa-begge-sider-av-kameraet/g/80-17-45604",
      "tid": "2026-12-25T21:25:49+00:00"
-    },
-    {
-     "tittel": "Reagerer på «tyveri»-stempelet fra SNN: – Vi følger norsk lov",
-     "lenke": "https://www.fremover.no/reagerer-pa-tyveri-stempelet-fra-snn-vi-folger-norsk-lov/s/80-17-47279",
-     "tid": "2026-12-25T20:00:41+00:00"
-    },
-    {
-     "tittel": "Hockeystjernen etter Caspers skrekkskade: – Vi skal spille denne turneringen for ham",
-     "lenke": "https://www.fremover.no/hockeystjernen-etter-caspers-skrekkskade-vi-skal-spille-denne-turneringen-for-ham/s/80-17-47285",
-     "tid": "2026-12-25T19:25:50+00:00"
-    },
-    {
-     "tittel": "Fred i verden begynner med selvkritikk",
-     "lenke": "https://www.fremover.no/fred-i-verden-begynner-med-selvkritikk/o/80-17-47249",
-     "tid": "2026-12-25T18:59:34+00:00"
     }
    ]
   }
