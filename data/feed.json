@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-25T23:53:50.055642+00:00",
+ "oppdatert": "2026-12-26T05:42:37.543318+00:00",
  "vaer": {
-  "temp": 5,
-  "vind": 7,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "temp": 3,
+  "vind": 3,
+  "symbol": "cloudy",
+  "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-27",
     "temp": 3,
-    "symbol": "rain",
-    "tekst": "Regn"
+    "symbol": "lightrain",
+    "tekst": "Lett regn"
    },
    {
     "dato": "2026-12-28",
     "temp": 2,
-    "symbol": "lightsleet",
-    "tekst": "Lett sludd"
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2026-12-29",
@@ -37,7 +37,27 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Våpenhvilen er over – nytt angrep mot Kyiv",
+     "tittel": "Nannestad: Mann alvorlig skadet etter knivstikking på bensinstasjon",
+     "lenke": "https://www.vg.no/nyheter/i/nLwx1o/person-knivstukket-flere-ganger-paa-maura?utm_medium=rss",
+     "tid": "2026-12-26T04:53:26+00:00"
+    },
+    {
+     "tittel": "Én omkom i boligbrann i Møre og Romsdal",
+     "lenke": "https://www.vg.no/nyheter/i/KLpmMG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
+     "tid": "2026-12-26T03:27:07+00:00"
+    },
+    {
+     "tittel": "Lesbisk masse­bryllup med KI-agenter: Her er OpenAIs funn",
+     "lenke": "https://www.vg.no/nyheter/i/dJm9bj/ki-bryllupet-her-er-openais-nye-funn?utm_medium=rss",
+     "tid": "2026-12-26T00:29:08+00:00"
+    },
+    {
+     "tittel": "Gisseldrama på rettspsykiatrisk klinikk i Nederland",
+     "lenke": "https://www.vg.no/nyheter/i/4Eze7o/gisseldrama-paa-rettspsykiatrisk-klinikk-i-nederland?utm_medium=rss",
+     "tid": "2026-12-26T00:23:50+00:00"
+    },
+    {
+     "tittel": "Våpenhvilen over – Kyiv angrepet",
      "lenke": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
      "tid": "2026-12-25T22:41:34+00:00"
     },
@@ -45,26 +65,6 @@
      "tittel": "Skjøv mammas bil til verdens­toppen: – Helt utrolig",
      "lenke": "https://www.vg.no/sport/i/3BJ1z9/henriette-jaeger-skjoev-mammas-bil-til-verdenstoppen-helt-utrolig?utm_medium=rss",
      "tid": "2026-12-25T21:38:36+00:00"
-    },
-    {
-     "tittel": "Mistenker russisk krenkelse av finsk luftrom",
-     "lenke": "https://www.vg.no/nyheter/i/6PkRno/mistenker-russisk-krenkelse-av-finsk-luftrom?utm_medium=rss",
-     "tid": "2026-12-25T20:37:28+00:00"
-    },
-    {
-     "tittel": "Nord-Kypros får regjering som støtter gjenforening",
-     "lenke": "https://www.vg.no/nyheter/i/2v3xnB/nord-kypros-faar-regjering-som-stoetter-gjenforening?utm_medium=rss",
-     "tid": "2026-12-25T20:02:18+00:00"
-    },
-    {
-     "tittel": "Forsvarer brutal barnedraps­scene",
-     "lenke": "https://www.vg.no/rampelys/i/GPaOkJ/forsvarer-brutal-barnedrapsscene-i-the-further-mis-adventures-of-cliff-booth?utm_medium=rss",
-     "tid": "2026-12-25T19:15:36+00:00"
-    },
-    {
-     "tittel": "«Året med kongefamilien»: – Som å se «Grevinnen og hovmesteren»",
-     "lenke": "https://www.vg.no/rampelys/i/dJm9KB/kongehusekspertene-om-aaret-med-kongefamilien-same-procedure?utm_medium=rss",
-     "tid": "2026-12-25T19:12:59+00:00"
     }
    ]
   },
@@ -107,6 +107,21 @@
    "kilde": "NRK",
    "saker": [
     {
+     "tittel": "20-årene alvorlig skadd etter knivstikking i Nannestad",
+     "lenke": "https://www.nrk.no/artikkel/20-arene-alvorlig-skadd-etter-knivstikking-i-nannestad-1536956",
+     "tid": "2026-12-26T05:00:29+00:00"
+    },
+    {
+     "tittel": "Flere døde i brann på sykehjem i Brasil",
+     "lenke": "https://www.nrk.no/artikkel/flere-dode-i-brann-pa-sykehjem-i-brasil-1536955",
+     "tid": "2026-12-26T03:36:33+00:00"
+    },
+    {
+     "tittel": "Ein person omkom i bustadbrann",
+     "lenke": "https://www.nrk.no/artikkel/ein-person-omkom-i-bustadbrann-1536926",
+     "tid": "2026-12-26T02:21:46+00:00"
+    },
+    {
      "tittel": "Nye angrep mot Kyiv etter at julevåpenhvilen gikk ut",
      "lenke": "https://www.nrk.no/artikkel/nye-angrep-mot-kyiv-etter-at-julevapenhvilen-gikk-ut-1536954",
      "tid": "2026-12-25T22:27:04+00:00"
@@ -120,27 +135,22 @@
      "tittel": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
      "lenke": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
      "tid": "2026-12-25T20:35:24+00:00"
-    },
-    {
-     "tittel": "Ukraina-flyktningen skal spille VM for Norge",
-     "lenke": "https://www.nrk.no/artikkel/ukraina-flyktningen-skal-spille-vm-for-norge-1536491",
-     "tid": "2026-12-25T21:24:35+00:00"
-    },
-    {
-     "tittel": "Sjekk! Det er 25 år mellom desse bileta",
-     "lenke": "https://www.nrk.no/artikkel/sjekk-det-er-25-ar-mellom-desse-bileta-1536943",
-     "tid": "2026-12-25T19:50:32+00:00"
-    },
-    {
-     "tittel": "Venter at 2027 sprenger varmerekorder",
-     "lenke": "https://www.nrk.no/artikkel/venter-at-2027-sprenger-varmerekorder-1535972",
-     "tid": "2026-12-25T19:27:58+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Magne (39) satset alt for å bli far. Så inntraff marerittet",
+     "lenke": "https://www.tv2.no/nyheter/magne-39-satset-alt-for-a-bli-far-sa-inntraff-marerittet/19222815/",
+     "tid": "2026-12-26T04:53:04+00:00"
+    },
+    {
+     "tittel": "Kyiv angrepet etter julevåpenhvilen: – Hold dere i tilfluktsrom",
+     "lenke": "https://www.tv2.no/nyheter/kyiv-angrepet-etter-julevapenhvilen-hold-dere-i-tilfluktsrom/19565346/",
+     "tid": "2026-12-25T23:32:33+00:00"
+    },
     {
      "tittel": "Tror krigen vil vare i to år til",
      "lenke": "https://www.tv2.no/nyheter/tror-krigen-vil-vare-i-to-ar-til/19564883/",
@@ -160,22 +170,17 @@
      "tittel": "Kvinne i 20-årene reddet av håndsignal",
      "lenke": "https://www.tv2.no/nyheter/kvinne-i-20-arene-reddet-av-handsignal/19564906/",
      "tid": "2026-12-25T20:32:40+00:00"
-    },
-    {
-     "tittel": "Brann i strømkabel: Grefsenveien er åpnet igjen",
-     "lenke": "https://www.tv2.no/nyheter/brann-i-stromkabel-grefsenveien-er-apnet-igjen/19565191/",
-     "tid": "2026-12-25T19:24:05+00:00"
-    },
-    {
-     "tittel": "Slår alarm om mangel på legemidler: – Krise",
-     "lenke": "https://www.tv2.no/nyheter/slar-alarm-om-mangel-pa-legemidler-krise/19556556/",
-     "tid": "2026-12-25T18:23:51+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Over 400 fattige barn i Narvik: – Begrens julehysteriet",
+     "lenke": "https://www.fremover.no/over-400-fattige-barn-i-narvik-begrens-julehysteriet/s/80-17-47192",
+     "tid": "2026-12-26T04:00:00+00:00"
+    },
     {
      "tittel": "Verdensklovnen er hjemme",
      "lenke": "https://www.fremover.no/verdensklovnen-er-hjemme/f/80-17-44956",
@@ -200,11 +205,6 @@
      "tittel": "Fred i verden begynner med selvkritikk",
      "lenke": "https://www.fremover.no/fred-i-verden-begynner-med-selvkritikk/o/80-17-47249",
      "tid": "2026-12-25T18:59:34+00:00"
-    },
-    {
-     "tittel": "Ble for kjent i hjembyen – kom til Narvik i stedet",
-     "lenke": "https://www.fremover.no/ble-for-kjent-i-hjembyen-kom-til-narvik-i-stedet/s/80-17-46631",
-     "tid": "2026-12-25T17:01:40+00:00"
     }
    ]
   }
