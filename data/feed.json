@@ -1,16 +1,16 @@
 {
- "oppdatert": "2026-12-26T21:42:08.298342+00:00",
+ "oppdatert": "2026-12-27T01:26:24.142241+00:00",
  "vaer": {
   "temp": 4,
-  "vind": 7,
+  "vind": 8,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-28",
     "temp": 3,
-    "symbol": "sleetshowers",
-    "tekst": "Sluddbyger"
+    "symbol": "lightsleetshowers",
+    "tekst": "Lette sluddbyger"
    },
    {
     "dato": "2026-12-29",
@@ -37,40 +37,50 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-     "lenke": "https://www.vg.no/nyheter/i/6PkQ6r/israel-hevder-aa-ha-drept-hizbollah-topp-i-libanon?utm_medium=rss",
-     "tid": "2026-12-26T21:08:16+00:00"
+     "tittel": "Florida: Fire knivstukket og drept, tre av dem barn",
+     "lenke": "https://www.vg.no/nyheter/i/j3z23A/florida-fire-knivstukket-og-drept-tre-av-dem-barn?utm_medium=rss",
+     "tid": "2026-12-27T00:27:43+00:00"
     },
     {
-     "tittel": "Hvem skal passe på Unni?",
-     "lenke": "https://www.vg.no/helse/i/g37vQ0/unni-har-alzheimers-og-trenger-hjelp-steigen-har-inntaksstopp-paa-sykehjem?utm_medium=rss",
-     "tid": "2026-12-26T20:46:51+00:00"
+     "tittel": "Nina (88) reddet av robot fra frontlinjen",
+     "lenke": "https://www.vg.no/nyheter/i/6PkRRO/nina-88-reddet-av-robot-fra-frontlinjen?utm_medium=rss",
+     "tid": "2026-12-26T23:53:25+00:00"
     },
     {
-     "tittel": "Maratonhåpet løper igjen: – Veldig redd for å få vondt",
-     "lenke": "https://www.vg.no/forbruker/i/R19k7r/marte-maehlum-johansen-loeper-igjen-etter-kneproblemene?utm_medium=rss",
-     "tid": "2026-12-26T19:47:18+00:00"
+     "tittel": "Ulykke med to biler og ti personer i Surnadal",
+     "lenke": "https://www.vg.no/nyheter/i/JnE8OP/ulykke-med-to-biler-og-ti-personer-i-surnadal?utm_medium=rss",
+     "tid": "2026-12-26T22:57:39+00:00"
     },
     {
-     "tittel": "Ella Marie Hætta Isaksen har blitt mamma",
-     "lenke": "https://www.vg.no/rampelys/i/QrxzlR/ella-marie-haetta-isaksen-har-faatt-sitt-foerste-barn?utm_medium=rss",
-     "tid": "2026-12-26T19:31:11+00:00"
+     "tittel": "Bolig brente ned i Risør",
+     "lenke": "https://www.vg.no/nyheter/i/Lo17MJ/politiet-bolig-skal-vaere-overtent-i-risoer?utm_medium=rss",
+     "tid": "2026-12-26T22:10:14+00:00"
     },
     {
-     "tittel": "Liverpool-raseri: – Fullstendig latterlig",
-     "lenke": "https://www.vg.no/sport/i/qORg21/liverpool-hull-se-alexis-mac-allister-scoret?utm_medium=rss",
-     "tid": "2026-12-26T19:23:53+00:00"
+     "tittel": "Russisk drone styrtet i Polen",
+     "lenke": "https://www.vg.no/nyheter/i/xJ42r8/russisk-drone-styrtet-i-polen?utm_medium=rss",
+     "tid": "2026-12-26T22:09:49+00:00"
     },
     {
-     "tittel": "Norge blir trolig formannskapsland i OSSE",
-     "lenke": "https://www.vg.no/nyheter/i/7P5vn8/norge-blir-trolig-formannskapsland-i-osse?utm_medium=rss",
-     "tid": "2026-12-26T19:19:40+00:00"
+     "tittel": "Haaland-hyllest: – Finnes ikke noe mer spektakulært i Premier League",
+     "lenke": "https://www.vg.no/sport/i/PvyJRe/haaland-med-maal-og-maalgivende-da-city-slo-newcastle?utm_medium=rss",
+     "tid": "2026-12-26T21:58:36+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Rykker ut til trafikkulykke: Bil gikk rundt på taket",
+     "lenke": "https://www.an.no/rykker-ut-til-trafikkulykke-bil-gikk-rundt-pa-taket/s/80-4-94070",
+     "tid": "2026-12-27T00:50:47+00:00"
+    },
+    {
+     "tittel": "Håkon (33) vendte hjem etter 14 år – har én tydelig advarsel om byutviklingen",
+     "lenke": "https://www.an.no/hakon-33-vendte-hjem-etter-14-ar-har-n-tydelig-advarsel-om-byutviklingen/s/80-4-87956",
+     "tid": "2026-12-26T23:05:00+00:00"
+    },
     {
      "tittel": "Feirer andre juledag med Tungtvann: – Det har blitt en juletradisjon",
      "lenke": "https://www.an.no/feirer-andre-juledag-med-tungtvann-det-har-blitt-en-juletradisjon/s/80-4-94007",
@@ -90,22 +100,22 @@
      "tittel": "Far og sønn i samme cockpit",
      "lenke": "https://www.an.no/far-og-sonn-i-samme-cockpit/v/80-4-93950",
      "tid": "2026-12-26T16:11:20+00:00"
-    },
-    {
-     "tittel": "- Det blir en veldig spesiell dag",
-     "lenke": "https://www.an.no/det-blir-en-veldig-spesiell-dag/v/80-4-93944",
-     "tid": "2026-12-26T16:10:33+00:00"
-    },
-    {
-     "tittel": "Odin skal flyet tilbake",
-     "lenke": "https://www.an.no/odin-skal-flyet-tilbake/v/80-4-93938",
-     "tid": "2026-12-26T16:09:52+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Demonstrasjonar mot Israels nye regjering",
+     "lenke": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
+     "tid": "2026-12-26T23:31:05+00:00"
+    },
+    {
+     "tittel": "Haaland brøt barriere med ny scoring: – Nådeløs",
+     "lenke": "https://www.nrk.no/artikkel/haaland-brot-barriere-med-ny-scoring-nadelos-1536985",
+     "tid": "2026-12-26T19:24:05+00:00"
+    },
     {
      "tittel": "Israel hevder å ha drept Hizbollah-topp i Libanon",
      "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
@@ -125,22 +135,27 @@
      "tittel": "Karateroboten gjekk verda rundt",
      "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987",
      "tid": "2026-12-26T19:09:44+00:00"
-    },
-    {
-     "tittel": "«Sesongens bom» i Liverpool-nedtur: – Skal ikke være mulig",
-     "lenke": "https://www.nrk.no/artikkel/sesongens-bom-i-liverpool-nedtur-skal-ikke-vare-mulig-1536985",
-     "tid": "2026-12-26T19:24:05+00:00"
-    },
-    {
-     "tittel": "E-sjefen: – Russland blir farligere",
-     "lenke": "https://www.nrk.no/artikkel/e-sjefen-russland-blir-farligere-1536834",
-     "tid": "2026-12-26T18:40:42+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Flyktet fra hæren: – Jeg kunne ikke drepe",
+     "lenke": "https://www.tv2.no/nyheter/flyktet-fra-haeren-jeg-kunne-ikke-drepe/19473235/",
+     "tid": "2026-12-26T22:24:07+00:00"
+    },
+    {
+     "tittel": "– Legevakta er for alle, men ikke alt",
+     "lenke": "https://www.tv2.no/nyheter/legevakta-er-for-alle-men-ikke-alt/19564535/",
+     "tid": "2026-12-26T21:47:09+00:00"
+    },
+    {
+     "tittel": "Voldsomme protester i Israel",
+     "lenke": "https://www.tv2.no/nyheter/voldsomme-protester-i-israel/19566702/",
+     "tid": "2026-12-26T21:22:52+00:00"
+    },
     {
      "tittel": "Christian og Hasse dro til Ukraina for å hjelpe – så smalt det",
      "lenke": "https://www.tv2.no/nyheter/christian-og-hasse-dro-til-ukraina-for-a-hjelpe-sa-smalt-det/19565903/",
@@ -155,27 +170,32 @@
      "tittel": "Russisk advarsel til Armenia",
      "lenke": "https://www.tv2.no/nyheter/russisk-advarsel-til-armenia/19566486/",
      "tid": "2026-12-26T18:31:45+00:00"
-    },
-    {
-     "tittel": "Krigsskip ved Cuba: – Noe er på gang",
-     "lenke": "https://www.tv2.no/nyheter/krigsskip-ved-cuba-noe-er-pa-gang/19565598/",
-     "tid": "2026-12-26T16:40:08+00:00"
-    },
-    {
-     "tittel": "Finland og Russland skal diskutere krenkelser av finsk luftrom",
-     "lenke": "https://www.tv2.no/nyheter/finland-og-russland-skal-diskutere-krenkelser-av-finsk-luftrom/19566282/",
-     "tid": "2026-12-26T15:55:51+00:00"
-    },
-    {
-     "tittel": "Tesla med sju tenåringer kjørte inn i hus i Danmark i 100 km/t",
-     "lenke": "https://www.tv2.no/nyheter/tesla-med-sju-tenaringer-kjorte-inn-i-hus-i-danmark-i-100-km/t/19566105/",
-     "tid": "2026-12-26T14:29:03+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Slo lens foran politiet i sentrum",
+     "lenke": "https://www.fremover.no/slo-lens-foran-politiet-i-sentrum/s/80-17-47567",
+     "tid": "2026-12-27T01:16:23+00:00"
+    },
+    {
+     "tittel": "Lagkameratene med støtte til Casper: Stjernespiller mener straffen var for lav",
+     "lenke": "https://www.fremover.no/kom-med-stotte-til-skadde-casper-vi-er-med-deg/s/80-17-47552",
+     "tid": "2026-12-27T01:01:03+00:00"
+    },
+    {
+     "tittel": "Michelle skal samle næringslivet: – Ikke bare forbeholdt giganter",
+     "lenke": "https://www.fremover.no/michelle-skal-samle-naringslivet-ikke-bare-forbeholdt-giganter/s/80-17-45988",
+     "tid": "2026-12-27T00:21:24+00:00"
+    },
+    {
+     "tittel": "Tar regningen selv for å låne ut ansatt til VM: – Kommer til å høljeregne på Narvik",
+     "lenke": "https://www.fremover.no/tar-regningen-selv-for-a-lane-ut-ansatt-til-vm-kommer-til-a-holjeregne-pa-narvik/s/80-17-45877",
+     "tid": "2026-12-26T23:01:00+00:00"
+    },
     {
      "tittel": "Narvik blir 26 kilometer nærmere: – Ligger flere måneder foran skjema",
      "lenke": "https://www.fremover.no/narvik-blir-26-kilometer-narmere-ligger-flere-maneder-foran-skjema/s/80-17-47429",
@@ -185,26 +205,6 @@
      "tittel": "Trosset glatta i Narvik: – Risky business",
      "lenke": "https://www.fremover.no/trosset-glatta-i-narvik-risky-business/s/80-17-47474",
      "tid": "2026-12-26T18:29:06+00:00"
-    },
-    {
-     "tittel": "Bil på taket på E6",
-     "lenke": "https://www.fremover.no/utforkjoring-pa-e6/s/80-17-47504",
-     "tid": "2026-12-26T16:22:05+00:00"
-    },
-    {
-     "tittel": "Det lukter Old Spice og tigerbalsam – men rekordmange damer tok over Ribbecupen",
-     "lenke": "https://www.fremover.no/det-lukter-old-spice-og-tigerbalsam-men-rekordmange-damer-tok-over-ribbecupen/s/80-17-47417",
-     "tid": "2026-12-26T15:14:09+00:00"
-    },
-    {
-     "tittel": "Russisk missil skutt ned i Finland: Kunne endt nord for Fauske",
-     "lenke": "https://www.fremover.no/russisk-missil-skutt-ned-i-finland-kunne-endt-nord-for-fauske/s/80-4-93848",
-     "tid": "2026-12-26T13:04:53+00:00"
-    },
-    {
-     "tittel": "Heiet frem av barn og samboer",
-     "lenke": "https://www.fremover.no/heiet-frem-av-barn-og-samboer/s/80-17-47345",
-     "tid": "2026-12-26T13:03:29+00:00"
     }
    ]
   }
