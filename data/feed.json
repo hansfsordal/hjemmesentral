@@ -1,7 +1,7 @@
 {
- "oppdatert": "2026-12-27T01:26:24.142241+00:00",
+ "oppdatert": "2026-12-27T08:42:37.183526+00:00",
  "vaer": {
-  "temp": 4,
+  "temp": 3,
   "vind": 8,
   "symbol": "cloudy",
   "tekst": "Skyet",
@@ -14,9 +14,9 @@
    },
    {
     "dato": "2026-12-29",
-    "temp": 0,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 2,
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2026-12-30",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Florida: Fire knivstukket og drept, tre av dem barn",
-     "lenke": "https://www.vg.no/nyheter/i/j3z23A/florida-fire-knivstukket-og-drept-tre-av-dem-barn?utm_medium=rss",
-     "tid": "2026-12-27T00:27:43+00:00"
+     "tittel": "Rykket ut til feststøy – fant bål i stua",
+     "lenke": "https://www.vg.no/nyheter/i/Qrxz2R/rykket-ut-til-feststoey-fant-baal-i-stua?utm_medium=rss",
+     "tid": "2026-12-27T08:33:43+00:00"
     },
     {
-     "tittel": "Nina (88) reddet av robot fra frontlinjen",
-     "lenke": "https://www.vg.no/nyheter/i/6PkRRO/nina-88-reddet-av-robot-fra-frontlinjen?utm_medium=rss",
-     "tid": "2026-12-26T23:53:25+00:00"
+     "tittel": "Skal du bytte julegaven? Her er ekspertenes råd",
+     "lenke": "https://www.vg.no/nyheter/i/Xo613o/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss",
+     "tid": "2026-12-27T08:05:34+00:00"
     },
     {
-     "tittel": "Ulykke med to biler og ti personer i Surnadal",
-     "lenke": "https://www.vg.no/nyheter/i/JnE8OP/ulykke-med-to-biler-og-ti-personer-i-surnadal?utm_medium=rss",
-     "tid": "2026-12-26T22:57:39+00:00"
+     "tittel": "3. juledag er julens verste dag for bilskader",
+     "lenke": "https://www.vg.no/nyheter/i/GPQRKB/3-juledag-er-julens-verste-dag-for-bilskader?utm_medium=rss",
+     "tid": "2026-12-27T07:14:38+00:00"
     },
     {
-     "tittel": "Bolig brente ned i Risør",
-     "lenke": "https://www.vg.no/nyheter/i/Lo17MJ/politiet-bolig-skal-vaere-overtent-i-risoer?utm_medium=rss",
-     "tid": "2026-12-26T22:10:14+00:00"
+     "tittel": "– Trump ser på oss som avskum",
+     "lenke": "https://www.vg.no/nyheter/i/j3Boon/trump-ser-paa-oss-som-avskum?utm_medium=rss",
+     "tid": "2026-12-27T06:51:27+00:00"
     },
     {
-     "tittel": "Russisk drone styrtet i Polen",
-     "lenke": "https://www.vg.no/nyheter/i/xJ42r8/russisk-drone-styrtet-i-polen?utm_medium=rss",
-     "tid": "2026-12-26T22:09:49+00:00"
+     "tittel": "Hizbollah bekrefter at gruppens militære stabssjef er drept i israelsk angrep",
+     "lenke": "https://www.vg.no/nyheter/i/3B60o0/hizbollah-bekrefter-at-gruppens-militaere-stabssjef-er-drept-i-israelsk-angrep?utm_medium=rss",
+     "tid": "2026-12-27T06:13:55+00:00"
     },
     {
-     "tittel": "Haaland-hyllest: – Finnes ikke noe mer spektakulært i Premier League",
-     "lenke": "https://www.vg.no/sport/i/PvyJRe/haaland-med-maal-og-maalgivende-da-city-slo-newcastle?utm_medium=rss",
-     "tid": "2026-12-26T21:58:36+00:00"
+     "tittel": "To skutt og drept i Stockholm",
+     "lenke": "https://www.vg.no/nyheter/i/j3z2rb/to-skutt-og-drept-i-stockholm?utm_medium=rss",
+     "tid": "2026-12-27T05:26:24+00:00"
     }
    ]
   },
@@ -72,7 +72,17 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Rykker ut til trafikkulykke: Bil gikk rundt på taket",
+     "tittel": "Nå har de flyttet inn i nye lokaler: – Vi sikter mot noe som kan minne om en restaurant",
+     "lenke": "https://www.an.no/na-har-de-flyttet-inn-i-nye-lokaler-vi-sikter-mot-noe-som-kan-minne-om-en-restaurant/s/80-4-86276",
+     "tid": "2026-12-27T07:59:27+00:00"
+    },
+    {
+     "tittel": "Slagsmål, ordensforstyrrelser og urinering: – Det er en god blanding",
+     "lenke": "https://www.an.no/slagsmal-ordensforstyrrelser-og-urinering-det-er-en-god-blanding/s/80-4-94082",
+     "tid": "2026-12-27T02:58:23+00:00"
+    },
+    {
+     "tittel": "Fløyet til sykehus etter trafikkulykke",
      "lenke": "https://www.an.no/rykker-ut-til-trafikkulykke-bil-gikk-rundt-pa-taket/s/80-4-94070",
      "tid": "2026-12-27T00:50:47+00:00"
     },
@@ -90,22 +100,27 @@
      "tittel": "Disse fastlegene topper lista i Bodø – mener rangeringen ikke forteller hele sannheten",
      "lenke": "https://www.an.no/disse-fastlegene-far-best-tilbakemeldinger-i-bodo/s/80-4-75560",
      "tid": "2026-12-26T19:00:56+00:00"
-    },
-    {
-     "tittel": "Ser du denne hjemme, må du reagere raskt",
-     "lenke": "https://www.an.no/ser-du-denne-hjemme-ma-du-reagere-raskt/f/80-4-93251",
-     "tid": "2026-12-26T17:58:55+00:00"
-    },
-    {
-     "tittel": "Far og sønn i samme cockpit",
-     "lenke": "https://www.an.no/far-og-sonn-i-samme-cockpit/v/80-4-93950",
-     "tid": "2026-12-26T16:11:20+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "To skutt og drept i Stockholm",
+     "lenke": "https://www.nrk.no/artikkel/to-skutt-og-drept-i-stockholm-1536996",
+     "tid": "2026-12-27T05:34:25+00:00"
+    },
+    {
+     "tittel": "Cubas president: – Vi overgir oss ikke til USA",
+     "lenke": "https://www.nrk.no/artikkel/cubas-president-vi-overgir-oss-ikke-til-usa-1536995",
+     "tid": "2026-12-27T04:59:25+00:00"
+    },
+    {
+     "tittel": "Massedrap i Florida: – Heilt mogleg å unngå",
+     "lenke": "https://www.nrk.no/artikkel/massedrap-i-florida-heilt-mogleg-a-unnga-1536994",
+     "tid": "2026-12-27T00:51:07+00:00"
+    },
     {
      "tittel": "Demonstrasjonar mot Israels nye regjering",
      "lenke": "https://www.nrk.no/artikkel/demonstrasjonar-mot-israels-nye-regjering-1536993",
@@ -120,27 +135,22 @@
      "tittel": "Israel hevder å ha drept Hizbollah-topp i Libanon",
      "lenke": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
      "tid": "2026-12-26T20:33:33+00:00"
-    },
-    {
-     "tittel": "Kommentar: Russland og Ukraina uenige om når Jesus ble født",
-     "lenke": "https://www.nrk.no/artikkel/russland-og-ukraina-uenige-om-nar-jesus-ble-fodt-1536239",
-     "tid": "2026-12-26T21:07:04+00:00"
-    },
-    {
-     "tittel": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
-     "lenke": "https://www.nrk.no/artikkel/kong-haakon-om-kronprinsesse-ingrid-alexandra-stolt-av-henne-1536069",
-     "tid": "2026-12-26T20:06:21+00:00"
-    },
-    {
-     "tittel": "Karateroboten gjekk verda rundt",
-     "lenke": "https://www.nrk.no/artikkel/karateroboten-gjekk-verda-rundt-1536987",
-     "tid": "2026-12-26T19:09:44+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Tatt på rømmen i Irak: Norske David frykter dødsstraff",
+     "lenke": "https://www.tv2.no/nyheter/tatt-pa-rommen-i-irak-norske-david-frykter-dodsstraff/19557233/",
+     "tid": "2026-12-27T07:08:51+00:00"
+    },
+    {
+     "tittel": "I dag skal sola skinne i hovedstaden for første gang på to uker",
+     "lenke": "https://www.tv2.no/nyheter/i-dag-skal-sola-skinne-i-hovedstaden-for-forste-gang-pa-to-uker/19566832/",
+     "tid": "2026-12-27T07:06:07+00:00"
+    },
     {
      "tittel": "Flyktet fra hæren: – Jeg kunne ikke drepe",
      "lenke": "https://www.tv2.no/nyheter/flyktet-fra-haeren-jeg-kunne-ikke-drepe/19473235/",
@@ -160,16 +170,6 @@
      "tittel": "Christian og Hasse dro til Ukraina for å hjelpe – så smalt det",
      "lenke": "https://www.tv2.no/nyheter/christian-og-hasse-dro-til-ukraina-for-a-hjelpe-sa-smalt-det/19565903/",
      "tid": "2026-12-26T20:53:24+00:00"
-    },
-    {
-     "tittel": "Ruster opp: – Skjer svært nær Norge",
-     "lenke": "https://www.tv2.no/nyheter/ruster-opp-skjer-svaert-naer-norge/19544032/",
-     "tid": "2026-12-26T19:01:53+00:00"
-    },
-    {
-     "tittel": "Russisk advarsel til Armenia",
-     "lenke": "https://www.tv2.no/nyheter/russisk-advarsel-til-armenia/19566486/",
-     "tid": "2026-12-26T18:31:45+00:00"
     }
    ]
   },
