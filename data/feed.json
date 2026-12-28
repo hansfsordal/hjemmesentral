@@ -1,32 +1,32 @@
 {
- "oppdatert": "2026-12-28T00:57:40.055655+00:00",
+ "oppdatert": "2026-12-28T07:59:07.824008+00:00",
  "vaer": {
   "temp": 4,
-  "vind": 13,
-  "symbol": "cloudy",
-  "tekst": "Skyet",
+  "vind": 10,
+  "symbol": "rain",
+  "tekst": "Regn",
   "dager": [
    {
     "dato": "2026-12-29",
     "temp": 3,
-    "symbol": "rain",
-    "tekst": "Regn"
+    "symbol": "lightrain",
+    "tekst": "Lett regn"
    },
    {
     "dato": "2026-12-30",
-    "temp": -2,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 1,
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2026-12-31",
-    "temp": -2,
+    "temp": -3,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-01",
-    "temp": -2,
+    "temp": -3,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Ektepar dømt for drap på utleier i Luleå",
-     "lenke": "https://www.vg.no/nyheter/i/nLwxqa/ektepar-doemt-etter-avsloerende-opptak?utm_medium=rss",
-     "tid": "2026-12-28T00:03:49+00:00"
+     "tittel": "Reagerer etter Ødegaard-assist – etterlyser flere VAR-kameraer",
+     "lenke": "https://www.vg.no/sport/i/WmqzGa/arsenal-crystal-palace-thomas-frank-vil-ha-flere-var-kameraer?utm_medium=rss",
+     "tid": "2026-12-28T07:18:22+00:00"
     },
     {
-     "tittel": "Advarer om glatt føre: – Aldri opplevd maken",
-     "lenke": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
-     "tid": "2026-12-27T22:00:02+00:00"
+     "tittel": "Trump: USA har angrepet Cuba",
+     "lenke": "https://www.vg.no/nyheter/i/Ebwr85/usa-har-angrepet-cuba?utm_medium=rss",
+     "tid": "2026-12-28T07:09:45+00:00"
     },
     {
-     "tittel": "Frank Ocean overrasker med ny låt",
-     "lenke": "https://www.vg.no/rampelys/i/Br3Pbv/frank-ocean-overrasker-med-ny-laat?utm_medium=rss",
-     "tid": "2026-12-27T21:58:56+00:00"
+     "tittel": "Hadia Tajiks nye liv",
+     "lenke": "https://www.vg.no/nyheter/i/yzRPvA/hadia-tajiks-nye-liv-klar-for-nm-i-benkpress?utm_medium=rss",
+     "tid": "2026-12-28T07:07:33+00:00"
     },
     {
-     "tittel": "Trump snur om ny lov: – Unødvendig",
-     "lenke": "https://www.vg.no/nyheter/i/Lo1RjJ/donald-trump-vil-ikke-signere-ny-lovgivning-mot-kina?utm_medium=rss",
-     "tid": "2026-12-27T21:53:45+00:00"
+     "tittel": "Sheikh Hasina har ankommet grensa til Bangladesh",
+     "lenke": "https://www.vg.no/nyheter/i/wd8zzM/sheikh-hasina-har-ankommet-grensa-til-bangladesh?utm_medium=rss",
+     "tid": "2026-12-28T06:49:52+00:00"
     },
     {
-     "tittel": "Nyttårsaften: Disse kan bli værvinnerne",
-     "lenke": "https://www.vg.no/nyheter/i/JnE8e8/nyttaarsvaeret-fyrverkeriopplevelsen-i-fare?utm_medium=rss",
-     "tid": "2026-12-27T21:43:10+00:00"
+     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
+     "lenke": "https://www.vg.no/nyheter/i/2v377l/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
+     "tid": "2026-12-28T06:46:08+00:00"
     },
     {
-     "tittel": "Iran: USA har bedt om direkte samtaler",
-     "lenke": "https://www.vg.no/nyheter/i/pMp8n6/iran-usa-har-bedt-om-direkte-samtaler?utm_medium=rss",
-     "tid": "2026-12-27T21:22:57+00:00"
+     "tittel": "Fant kroppsdeler i mistenkelig pakke",
+     "lenke": "https://www.vg.no/nyheter/i/R1yeW2/fant-kroppsdeler-i-mistenkelig-pakke?utm_medium=rss",
+     "tid": "2026-12-28T06:40:31+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Trump snur og vil ikke signere brikkelov mot Kina",
-     "lenke": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
-     "tid": "2026-12-28T00:12:29+00:00"
+     "tittel": "– USA har angrepet Cuba",
+     "lenke": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042",
+     "tid": "2026-12-28T07:11:41+00:00"
     },
     {
-     "tittel": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
-     "lenke": "https://www.nrk.no/artikkel/klar-for-stjernemote-blaser-i-hvem-jeg-spiller-mot-1536992",
-     "tid": "2026-12-27T14:07:46+00:00"
+     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
+     "lenke": "https://www.nrk.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland-1.18098618",
+     "tid": "2026-12-28T06:30:04+00:00"
     },
     {
-     "tittel": "Støtten til vindkraft går ned",
-     "lenke": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
-     "tid": "2026-12-27T21:04:24+00:00"
+     "tittel": "Advarer mot useriøse smykkeselgere på Finn",
+     "lenke": "https://www.nrk.no/artikkel/advarer-mot-useriose-smykkeselgere-pa-finn-1536053",
+     "tid": "2026-12-28T05:59:21+00:00"
     },
     {
-     "tittel": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
-     "lenke": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
-     "tid": "2026-12-27T20:37:23+00:00"
+     "tittel": "Ingen forstår teknologien vi nå slipper løs",
+     "lenke": "https://www.nrk.no/artikkel/ingen-forstar-teknologien-vi-na-slipper-los-1533654",
+     "tid": "2026-12-28T05:24:18+00:00"
     },
     {
-     "tittel": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
-     "lenke": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
-     "tid": "2026-12-27T20:04:48+00:00"
+     "tittel": "Oljeselskapet høstet applaus for å redde regnskog – så ble alt stille",
+     "lenke": "https://www.nrk.no/artikkel/oljeselskapet-hostet-applaus-for-a-redde-regnskog-sa-ble-alt-stille-1528245",
+     "tid": "2026-12-28T04:33:37+00:00"
     },
     {
-     "tittel": "– Det er så vidt det er nok snø, men det går bra",
-     "lenke": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769",
-     "tid": "2026-12-27T18:12:36+00:00"
+     "tittel": "Ingvild (19) liker å være for seg selv – på TikTok viser hun seg frem",
+     "lenke": "https://www.nrk.no/artikkel/ingvild-19-liker-a-vare-for-seg-selv-pa-tiktok-viser-hun-seg-frem-1534090",
+     "tid": "2026-12-28T04:27:42+00:00"
     }
    ]
   },
@@ -142,40 +142,50 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Tusener på flukt fra kamper nær Sudans grense mot Etiopia",
-     "lenke": "https://www.tv2.no/nyheter/tusener-pa-flukt-fra-kamper-naer-sudans-grense-mot-etiopia/19568196/",
-     "tid": "2026-12-27T23:51:14+00:00"
+     "tittel": "Trump: USA har angrepet Cuba",
+     "lenke": "https://www.tv2.no/nyheter/trump-usa-har-angrepet-cuba/19568379/",
+     "tid": "2026-12-28T07:17:30+00:00"
     },
     {
-     "tittel": "Advarer mot juletrend blant unge: – Skadelig",
-     "lenke": "https://www.tv2.no/nyheter/advarer-mot-juletrend-blant-unge-skadelig/19566826/",
-     "tid": "2026-12-27T21:40:20+00:00"
+     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
+     "lenke": "https://www.tv2.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland/19568362/",
+     "tid": "2026-12-28T07:11:09+00:00"
     },
     {
-     "tittel": "Cuba-advarsler fra Kongressen: – Angrepskrig er ikke svaret",
-     "lenke": "https://www.tv2.no/nyheter/cuba-advarsler-fra-kongressen-angrepskrig-er-ikke-svaret/19567981/",
-     "tid": "2026-12-27T20:20:37+00:00"
+     "tittel": "Prissjokk: – Bør gripe inn",
+     "lenke": "https://www.tv2.no/nyheter/prissjokk-bor-gripe-inn/19544849/",
+     "tid": "2026-12-28T06:44:49+00:00"
     },
     {
-     "tittel": "Fryktet mygg kan spre seg globalt",
-     "lenke": "https://www.tv2.no/nyheter/fryktet-mygg-kan-spre-seg-globalt/19541411/",
-     "tid": "2026-12-27T20:02:36+00:00"
+     "tittel": "Analyserte Trumps taler: Ser en tydelig endring",
+     "lenke": "https://www.tv2.no/nyheter/analyserte-trumps-taler-ser-en-tydelig-endring/19568268/",
+     "tid": "2026-12-28T06:27:16+00:00"
     },
     {
-     "tittel": "Bak rattet sitter to norske tenåringer på vei til Ukraina",
-     "lenke": "https://www.tv2.no/nyheter/bak-rattet-sitter-to-norske-tenaringer-pa-vei-til-ukraina/19547918/",
-     "tid": "2026-12-27T20:02:06+00:00"
+     "tittel": "– Noe av det mest ekstreme",
+     "lenke": "https://www.tv2.no/nyheter/noe-av-det-mest-ekstreme/19564610/",
+     "tid": "2026-12-28T06:24:24+00:00"
     },
     {
-     "tittel": "Lette i fem år – så gjorde de den historiske oppdagelsen",
-     "lenke": "https://www.tv2.no/nyheter/lette-i-fem-ar-sa-gjorde-de-den-historiske-oppdagelsen/19558766/",
-     "tid": "2026-12-27T19:22:07+00:00"
+     "tittel": "Tar grep etter dødsfall på sykehjem: – Ikke godt nok",
+     "lenke": "https://www.tv2.no/nyheter/tar-grep-etter-dodsfall-pa-sykehjem-ikke-godt-nok/19437540/",
+     "tid": "2026-12-28T04:57:36+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Vil ha OL-fest i Narvik",
+     "lenke": "https://www.fremover.no/vil-ha-ol-fest-i-narvik/s/80-17-47660",
+     "tid": "2026-12-28T07:05:38+00:00"
+    },
+    {
+     "tittel": "Våpen, knivstikking og rekruttering av barn: Nå kommer det millionhjelp",
+     "lenke": "https://www.fremover.no/vapen-knivstikking-og-rekruttering-av-barn-na-kommer-det-millionhjelp/s/80-17-46297",
+     "tid": "2026-12-28T04:00:00+00:00"
+    },
     {
      "tittel": "Varsler sak mot «turistcamp» – nå slår eieren tilbake",
      "lenke": "https://www.fremover.no/varsler-sak-mot-turistcamp-na-slar-eieren-tilbake/s/80-17-46480",
@@ -195,16 +205,6 @@
      "tittel": "Sender ut farevarsel – så snur været før nyttår",
      "lenke": "https://www.fremover.no/sender-ut-farevarsel-sa-snur-varet-for-nyttar/s/80-17-47618",
      "tid": "2026-12-27T16:56:41+00:00"
-    },
-    {
-     "tittel": "Turister i fjellvegg: –Ikke straffbart å være en dårlig sjåfør",
-     "lenke": "https://www.fremover.no/turister-mistet-kontroll-kjorte-i-fjellvegg/s/80-17-47621",
-     "tid": "2026-12-27T15:38:32+00:00"
-    },
-    {
-     "tittel": "Kjølmoen har alvorlig nakkeskade – viser små tegn til fremgang",
-     "lenke": "https://www.fremover.no/kjolmoen-har-alvorlig-nakkeskade-viser-sma-tegn-til-fremgang/s/80-17-47612",
-     "tid": "2026-12-27T12:10:26+00:00"
     }
    ]
   }
