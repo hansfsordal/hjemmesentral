@@ -1,16 +1,16 @@
 {
- "oppdatert": "2026-12-27T20:36:42.078845+00:00",
+ "oppdatert": "2026-12-28T00:57:40.055655+00:00",
  "vaer": {
   "temp": 4,
-  "vind": 16,
-  "symbol": "lightrain",
-  "tekst": "Lett regn",
+  "vind": 13,
+  "symbol": "cloudy",
+  "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-29",
-    "temp": 2,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 3,
+    "symbol": "rain",
+    "tekst": "Regn"
    },
    {
     "dato": "2026-12-30",
@@ -37,40 +37,50 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Økende uro i Kongressen for angrep på Cuba",
-     "lenke": "https://www.vg.no/nyheter/i/kM3gMB/oekende-uro-i-kongressen-for-angrep-paa-cuba?utm_medium=rss",
-     "tid": "2026-12-27T20:18:07+00:00"
+     "tittel": "Ektepar dømt for drap på utleier i Luleå",
+     "lenke": "https://www.vg.no/nyheter/i/nLwxqa/ektepar-doemt-etter-avsloerende-opptak?utm_medium=rss",
+     "tid": "2026-12-28T00:03:49+00:00"
     },
     {
-     "tittel": "Sudan beskylder Etiopia for aggresjon",
-     "lenke": "https://www.vg.no/nyheter/i/aGWnO5/sudan-beskylder-etiopia-for-aggresjon?utm_medium=rss",
-     "tid": "2026-12-27T19:58:23+00:00"
+     "tittel": "Advarer om glatt føre: – Aldri opplevd maken",
+     "lenke": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
+     "tid": "2026-12-27T22:00:02+00:00"
     },
     {
-     "tittel": "To russiske fly fløy inn i norsk luftrom",
-     "lenke": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet?utm_medium=rss",
-     "tid": "2026-12-27T19:13:45+00:00"
+     "tittel": "Frank Ocean overrasker med ny låt",
+     "lenke": "https://www.vg.no/rampelys/i/Br3Pbv/frank-ocean-overrasker-med-ny-laat?utm_medium=rss",
+     "tid": "2026-12-27T21:58:56+00:00"
     },
     {
-     "tittel": "Rashford hylles etter United-opptur: – Veldig spesiell spiller",
-     "lenke": "https://www.vg.no/sport/i/2v37GG/premier-league-manchester-united-knuste-nottingham-forest?utm_medium=rss",
-     "tid": "2026-12-27T18:23:27+00:00"
+     "tittel": "Trump snur om ny lov: – Unødvendig",
+     "lenke": "https://www.vg.no/nyheter/i/Lo1RjJ/donald-trump-vil-ikke-signere-ny-lovgivning-mot-kina?utm_medium=rss",
+     "tid": "2026-12-27T21:53:45+00:00"
     },
     {
-     "tittel": "Tolv drept i nye russiske angrep i Ukraina",
-     "lenke": "https://www.vg.no/nyheter/i/R1y7yr/tolv-drept-i-nye-russiske-angrep-i-ukraina?utm_medium=rss",
-     "tid": "2026-12-27T17:29:48+00:00"
+     "tittel": "Nyttårsaften: Disse kan bli værvinnerne",
+     "lenke": "https://www.vg.no/nyheter/i/JnE8e8/nyttaarsvaeret-fyrverkeriopplevelsen-i-fare?utm_medium=rss",
+     "tid": "2026-12-27T21:43:10+00:00"
     },
     {
-     "tittel": "Hilary Swank (52) har født sitt tredje barn",
-     "lenke": "https://www.vg.no/rampelys/i/0v4de2/hilary-swank-har-blitt-mor-igjen-som-52-aaring?utm_medium=rss",
-     "tid": "2026-12-27T16:48:52+00:00"
+     "tittel": "Iran: USA har bedt om direkte samtaler",
+     "lenke": "https://www.vg.no/nyheter/i/pMp8n6/iran-usa-har-bedt-om-direkte-samtaler?utm_medium=rss",
+     "tid": "2026-12-27T21:22:57+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Bitter strid: Byggmester må punge ut millioner: - De er lettet",
+     "lenke": "https://www.an.no/bitter-strid-byggmester-ma-punge-ut-millioner-de-er-lettet/s/80-4-91642",
+     "tid": "2026-12-27T23:05:00+00:00"
+    },
+    {
+     "tittel": "Dette mener Studio Glimt er årets skuffelse",
+     "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-skuffelse/s/80-4-89561",
+     "tid": "2026-12-27T22:02:47+00:00"
+    },
     {
      "tittel": "Båt sank i Bodø – venter på bedre vær",
      "lenke": "https://www.an.no/bat-sank-i-bodo-bergingen-venter-pa-bedre-var/s/80-4-94241",
@@ -90,22 +100,32 @@
      "tittel": "Oskar står værfast på fjellet: – Helt jævlig!",
      "lenke": "https://www.an.no/oskar-star-varfast-pa-fjellet-helt-javlig/s/80-4-94130",
      "tid": "2026-12-27T16:20:36+00:00"
-    },
-    {
-     "tittel": "Da kameraene kom, dukket dette opp: – Det var hver kveld",
-     "lenke": "https://www.an.no/da-kameraene-kom-dukket-dette-opp-det-var-hver-kveld/s/80-4-73052",
-     "tid": "2026-12-27T15:33:13+00:00"
-    },
-    {
-     "tittel": "Hva er det som filmes?",
-     "lenke": "https://www.an.no/hva-er-det-som-filmes/v/80-4-86693",
-     "tid": "2026-12-27T15:32:31+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Trump snur og vil ikke signere brikkelov mot Kina",
+     "lenke": "https://www.nrk.no/artikkel/trump-snur-og-vil-ikke-signere-brikkelov-mot-kina-1537035",
+     "tid": "2026-12-28T00:12:29+00:00"
+    },
+    {
+     "tittel": "Klar for stjernemøte: – Blåser i hvem jeg spiller mot",
+     "lenke": "https://www.nrk.no/artikkel/klar-for-stjernemote-blaser-i-hvem-jeg-spiller-mot-1536992",
+     "tid": "2026-12-27T14:07:46+00:00"
+    },
+    {
+     "tittel": "Støtten til vindkraft går ned",
+     "lenke": "https://www.nrk.no/artikkel/stotten-til-vindkraft-gar-ned-1537020",
+     "tid": "2026-12-27T21:04:24+00:00"
+    },
+    {
+     "tittel": "Lokka med gratis bustad – fekk berre éin ny politibetjent",
+     "lenke": "https://www.nrk.no/artikkel/lokka-med-gratis-bustad-fekk-berre-ein-ny-politibetjent-1536463",
+     "tid": "2026-12-27T20:37:23+00:00"
+    },
     {
      "tittel": "Færre sjefer skal gjøre brannvesenet bedre til å takle kriser",
      "lenke": "https://www.nrk.no/artikkel/farre-sjefer-skal-gjore-brannvesenet-bedre-til-a-takle-kriser-1534816",
@@ -115,26 +135,6 @@
      "tittel": "– Det er så vidt det er nok snø, men det går bra",
      "lenke": "https://www.nrk.no/artikkel/det-er-sa-vidt-det-er-nok-sno-men-det-gar-bra-1536769",
      "tid": "2026-12-27T18:12:36+00:00"
-    },
-    {
-     "tittel": "Ny studie: Kvar femte bilførar i alvorlege ulykker er ruspåverka",
-     "lenke": "https://www.nrk.no/artikkel/ny-studie-kvar-femte-bilforar-i-alvorlege-ulykker-er-ruspaverka-1535479",
-     "tid": "2026-12-27T18:38:34+00:00"
-    },
-    {
-     "tittel": "Prøver å løse mysteriet bak Nordens største gravhaug",
-     "lenke": "https://www.nrk.no/artikkel/prover-a-lose-mysteriet-bak-nordens-storste-gravhaug-1535761",
-     "tid": "2026-12-27T18:36:29+00:00"
-    },
-    {
-     "tittel": "United-opptur etter rask dobbel – endelig over streken",
-     "lenke": "https://www.nrk.no/artikkel/united-opptur-etter-rask-dobbel-endelig-over-streken-1537028",
-     "tid": "2026-12-27T18:23:22+00:00"
-    },
-    {
-     "tittel": "Vil ha mer ramp blant ungdom: – Både sunt og fornuftig",
-     "lenke": "https://www.nrk.no/artikkel/vil-ha-mer-ramp-blant-ungdom-bade-sunt-og-fornuftig-1535587",
-     "tid": "2026-12-27T16:42:45+00:00"
     }
    ]
   },
@@ -142,40 +142,45 @@
    "kilde": "TV 2",
    "saker": [
     {
+     "tittel": "Tusener på flukt fra kamper nær Sudans grense mot Etiopia",
+     "lenke": "https://www.tv2.no/nyheter/tusener-pa-flukt-fra-kamper-naer-sudans-grense-mot-etiopia/19568196/",
+     "tid": "2026-12-27T23:51:14+00:00"
+    },
+    {
+     "tittel": "Advarer mot juletrend blant unge: – Skadelig",
+     "lenke": "https://www.tv2.no/nyheter/advarer-mot-juletrend-blant-unge-skadelig/19566826/",
+     "tid": "2026-12-27T21:40:20+00:00"
+    },
+    {
+     "tittel": "Cuba-advarsler fra Kongressen: – Angrepskrig er ikke svaret",
+     "lenke": "https://www.tv2.no/nyheter/cuba-advarsler-fra-kongressen-angrepskrig-er-ikke-svaret/19567981/",
+     "tid": "2026-12-27T20:20:37+00:00"
+    },
+    {
+     "tittel": "Fryktet mygg kan spre seg globalt",
+     "lenke": "https://www.tv2.no/nyheter/fryktet-mygg-kan-spre-seg-globalt/19541411/",
+     "tid": "2026-12-27T20:02:36+00:00"
+    },
+    {
+     "tittel": "Bak rattet sitter to norske tenåringer på vei til Ukraina",
+     "lenke": "https://www.tv2.no/nyheter/bak-rattet-sitter-to-norske-tenaringer-pa-vei-til-ukraina/19547918/",
+     "tid": "2026-12-27T20:02:06+00:00"
+    },
+    {
      "tittel": "Lette i fem år – så gjorde de den historiske oppdagelsen",
      "lenke": "https://www.tv2.no/nyheter/lette-i-fem-ar-sa-gjorde-de-den-historiske-oppdagelsen/19558766/",
      "tid": "2026-12-27T19:22:07+00:00"
-    },
-    {
-     "tittel": "E6 stengt over Saltfjellet – uvær deler landet i to",
-     "lenke": "https://www.tv2.no/nyheter/e6-stengt-over-saltfjellet-uvaer-deler-landet-i-to/19567867/",
-     "tid": "2026-12-27T18:44:31+00:00"
-    },
-    {
-     "tittel": "Fikk danskene til å ro: – En kjempeskandale",
-     "lenke": "https://www.tv2.no/nyheter/fikk-danskene-til-a-ro-en-kjempeskandale/19566357/",
-     "tid": "2026-12-27T18:28:23+00:00"
-    },
-    {
-     "tittel": "Trump sier han vil forby pengeoverføringer til Somalia",
-     "lenke": "https://www.tv2.no/nyheter/trump-sier-han-vil-forby-pengeoverforinger-til-somalia/19567802/",
-     "tid": "2026-12-27T18:00:53+00:00"
-    },
-    {
-     "tittel": "Kvinne ansatt i politiet og hennes sønn drept i Stockholm",
-     "lenke": "https://www.tv2.no/nyheter/kvinne-ansatt-i-politiet-og-hennes-sonn-drept-i-stockholm/19567764/",
-     "tid": "2026-12-27T17:52:16+00:00"
-    },
-    {
-     "tittel": "– Brukte skjøte­ledninger, stropper og det vi hadde",
-     "lenke": "https://www.tv2.no/nyheter/brukte-skjoteledninger-stropper-og-det-vi-hadde/19567485/",
-     "tid": "2026-12-27T17:40:16+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Varsler sak mot «turistcamp» – nå slår eieren tilbake",
+     "lenke": "https://www.fremover.no/varsler-sak-mot-turistcamp-na-slar-eieren-tilbake/s/80-17-46480",
+     "tid": "2026-12-27T23:01:00+00:00"
+    },
     {
      "tittel": "Fra «tyskertøs»-advarsler i Narvik til KI-stjerne: – Jeg var en veldig slitsom unge",
      "lenke": "https://www.fremover.no/fra-tyskertos-advarsler-i-narvik-til-ki-stjerne-jeg-var-en-veldig-slitsom-unge/f/80-17-47522",
@@ -200,11 +205,6 @@
      "tittel": "Kjølmoen har alvorlig nakkeskade – viser små tegn til fremgang",
      "lenke": "https://www.fremover.no/kjolmoen-har-alvorlig-nakkeskade-viser-sma-tegn-til-fremgang/s/80-17-47612",
      "tid": "2026-12-27T12:10:26+00:00"
-    },
-    {
-     "tittel": "Bil havnet på siden",
-     "lenke": "https://www.fremover.no/bil-havnet-pa-siden/s/80-17-47600",
-     "tid": "2026-12-27T11:25:16+00:00"
     }
    ]
   }
