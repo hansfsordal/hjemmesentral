@@ -1,32 +1,32 @@
 {
- "oppdatert": "2026-12-28T07:59:07.824008+00:00",
+ "oppdatert": "2026-12-28T18:55:58.445508+00:00",
  "vaer": {
-  "temp": 4,
-  "vind": 10,
-  "symbol": "rain",
-  "tekst": "Regn",
+  "temp": 3,
+  "vind": 9,
+  "symbol": "lightsleet",
+  "tekst": "Lett sludd",
   "dager": [
-   {
-    "dato": "2026-12-29",
-    "temp": 3,
-    "symbol": "lightrain",
-    "tekst": "Lett regn"
-   },
    {
     "dato": "2026-12-30",
     "temp": 1,
-    "symbol": "",
-    "tekst": ""
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    },
    {
     "dato": "2026-12-31",
-    "temp": -3,
+    "temp": -2,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-01",
-    "temp": -3,
+    "temp": -2,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
+   },
+   {
+    "dato": "2027-01-02",
+    "temp": -2,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Reagerer etter Ødegaard-assist – etterlyser flere VAR-kameraer",
-     "lenke": "https://www.vg.no/sport/i/WmqzGa/arsenal-crystal-palace-thomas-frank-vil-ha-flere-var-kameraer?utm_medium=rss",
-     "tid": "2026-12-28T07:18:22+00:00"
+     "tittel": "Narvik viste støtte til Kjølmoen: – Klart vi har ham i tankene",
+     "lenke": "https://www.vg.no/sport/i/8PBavw/narvik-viste-stoette-til-kjoelmoen-klart-vi-har-ham-i-tankene?utm_medium=rss",
+     "tid": "2026-12-28T18:51:02+00:00"
     },
     {
-     "tittel": "Trump: USA har angrepet Cuba",
-     "lenke": "https://www.vg.no/nyheter/i/Ebwr85/usa-har-angrepet-cuba?utm_medium=rss",
-     "tid": "2026-12-28T07:09:45+00:00"
+     "tittel": "Lindvik beholder favorittstempelet: – Setter standarden",
+     "lenke": "https://www.vg.no/sport/i/Oy3Kqb/lindvik-beholder-favorittstempelet-setter-standarden?utm_medium=rss",
+     "tid": "2026-12-28T18:50:05+00:00"
     },
     {
-     "tittel": "Hadia Tajiks nye liv",
-     "lenke": "https://www.vg.no/nyheter/i/yzRPvA/hadia-tajiks-nye-liv-klar-for-nm-i-benkpress?utm_medium=rss",
-     "tid": "2026-12-28T07:07:33+00:00"
+     "tittel": "UD: Gjeninnfører reiseadvarsel for hele Cuba",
+     "lenke": "https://www.vg.no/nyheter/i/GPQ75J/ud-gjeninnfoerer-reiseadvarsel-for-hele-cuba?utm_medium=rss",
+     "tid": "2026-12-28T18:14:28+00:00"
     },
     {
-     "tittel": "Sheikh Hasina har ankommet grensa til Bangladesh",
-     "lenke": "https://www.vg.no/nyheter/i/wd8zzM/sheikh-hasina-har-ankommet-grensa-til-bangladesh?utm_medium=rss",
-     "tid": "2026-12-28T06:49:52+00:00"
+     "tittel": "Øyenvitne i Cuba til VG: – Hørte et kraftig drønn",
+     "lenke": "https://www.vg.no/nyheter/i/EbwPrA/usa-angrep-cuba-vitner-forteller-om-eksplosjoner-og-risting?utm_medium=rss",
+     "tid": "2026-12-28T17:22:36+00:00"
     },
     {
-     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "lenke": "https://www.vg.no/nyheter/i/2v377l/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
-     "tid": "2026-12-28T06:46:08+00:00"
+     "tittel": "Så du opp? Himmelfenomen danset over hele landet",
+     "lenke": "https://www.vg.no/nyheter/i/7P5a34/saa-du-opp-himmelfenomen-danset-over-hele-landet?utm_medium=rss",
+     "tid": "2026-12-28T16:41:09+00:00"
     },
     {
-     "tittel": "Fant kroppsdeler i mistenkelig pakke",
-     "lenke": "https://www.vg.no/nyheter/i/R1yeW2/fant-kroppsdeler-i-mistenkelig-pakke?utm_medium=rss",
-     "tid": "2026-12-28T06:40:31+00:00"
+     "tittel": "Sola-gull: Herrem og Stegaviks drømmeavskjed i skandalefinale",
+     "lenke": "https://www.vg.no/sport/i/1v7aPK/sola-gull-herrem-og-stegaviks-droemmeavskjed-i-skandalefinale?utm_medium=rss",
+     "tid": "2026-12-28T16:39:34+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Bitter strid: Byggmester må punge ut millioner: - De er lettet",
-     "lenke": "https://www.an.no/bitter-strid-byggmester-ma-punge-ut-millioner-de-er-lettet/s/80-4-91642",
-     "tid": "2026-12-27T23:05:00+00:00"
+     "tittel": "Los Rojos – Fette Tragisk FK",
+     "lenke": "https://www.an.no/los-rojos-fette-tragisk-fk/v/80-4-95663",
+     "tid": "2026-12-28T18:50:46+00:00"
     },
     {
-     "tittel": "Dette mener Studio Glimt er årets skuffelse",
-     "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-skuffelse/s/80-4-89561",
-     "tid": "2026-12-27T22:02:47+00:00"
+     "tittel": "Bunnskraperne – Etablert",
+     "lenke": "https://www.an.no/bunnskraperne-etablert/v/80-4-95657",
+     "tid": "2026-12-28T18:32:50+00:00"
     },
     {
-     "tittel": "Båt sank i Bodø – venter på bedre vær",
-     "lenke": "https://www.an.no/bat-sank-i-bodo-bergingen-venter-pa-bedre-var/s/80-4-94241",
-     "tid": "2026-12-27T19:55:13+00:00"
+     "tittel": "Gærningan – Samurai",
+     "lenke": "https://www.an.no/garningan-samurai/v/80-4-95651",
+     "tid": "2026-12-28T18:21:03+00:00"
     },
     {
-     "tittel": "Har regnet på Glimt-suksessen: Så mye får Bodø igjen",
-     "lenke": "https://www.an.no/har-regnet-pa-glimt-suksessen-sa-mye-far-bodo-igjen/f/80-4-79469",
-     "tid": "2026-12-27T18:58:10+00:00"
+     "tittel": "Fotballenciaga – BunnDassLiga",
+     "lenke": "https://www.an.no/fotballenciaga-bunndassliga/v/80-4-95645",
+     "tid": "2026-12-28T18:20:13+00:00"
     },
     {
-     "tittel": "Sjekk huset til jordmor Linn (40): – Jeg skal ikke selge huset, jeg skal bo i det",
-     "lenke": "https://www.an.no/sjekk-huset-til-jordmor-linn-40-jeg-skal-ikke-selge-huset-jeg-skal-bo-i-det/f/80-4-94238",
-     "tid": "2026-12-27T18:14:22+00:00"
+     "tittel": "Ballotellitubbies – Rønvik rampen",
+     "lenke": "https://www.an.no/ballotellitubbies-ronvik-rampen/v/80-4-95639",
+     "tid": "2026-12-28T18:19:23+00:00"
     },
     {
-     "tittel": "Oskar står værfast på fjellet: – Helt jævlig!",
-     "lenke": "https://www.an.no/oskar-star-varfast-pa-fjellet-helt-javlig/s/80-4-94130",
-     "tid": "2026-12-27T16:20:36+00:00"
+     "tittel": "Kjørte i fjellveggen ved E6",
+     "lenke": "https://www.an.no/kjorte-i-fjellveggen-ved-e6/s/80-4-95621",
+     "tid": "2026-12-28T18:05:26+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "– USA har angrepet Cuba",
-     "lenke": "https://www.nrk.no/artikkel/usa-har-angrepet-cuba-1537042",
-     "tid": "2026-12-28T07:11:41+00:00"
+     "tittel": "Flere hundre klager mot treningssentrene: – Tyder på at det ikke er helt enkelt for folk",
+     "lenke": "https://www.nrk.no/nordland/skal-du-begynne-a-trene-i-ar_-slik-far-du-den-beste-avtalen-for-deg-1.18087531",
+     "tid": "2026-12-28T18:43:11+00:00"
     },
     {
-     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "lenke": "https://www.nrk.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland-1.18098618",
-     "tid": "2026-12-28T06:30:04+00:00"
+     "tittel": "UD åtvarar mot å reise til Cuba",
+     "lenke": "https://www.nrk.no/nyheter/ud-atvarar-mot-a-reise-til-cuba-1.18098745",
+     "tid": "2026-12-28T18:16:16+00:00"
     },
     {
-     "tittel": "Advarer mot useriøse smykkeselgere på Finn",
-     "lenke": "https://www.nrk.no/artikkel/advarer-mot-useriose-smykkeselgere-pa-finn-1536053",
-     "tid": "2026-12-28T05:59:21+00:00"
+     "tittel": "Storma til då bil gjekk i fjorden: – Å komme seg på land der er heilt umogleg",
+     "lenke": "https://www.nrk.no/artikkel/storma-til-da-bil-gjekk-i-fjorden-a-komme-seg-pa-land-der-er-heilt-umogleg-1537051",
+     "tid": "2026-12-28T15:27:45+00:00"
     },
     {
-     "tittel": "Ingen forstår teknologien vi nå slipper løs",
-     "lenke": "https://www.nrk.no/artikkel/ingen-forstar-teknologien-vi-na-slipper-los-1533654",
-     "tid": "2026-12-28T05:24:18+00:00"
+     "tittel": "Forsker: Usannsynlig at russisk missil krysset finsk luftrom ved et uhell",
+     "lenke": "https://www.nrk.no/artikkel/forsker-usannsynlig-at-russisk-missil-krysset-finsk-luftrom-ved-et-uhell-1537018",
+     "tid": "2026-12-28T15:18:53+00:00"
     },
     {
-     "tittel": "Oljeselskapet høstet applaus for å redde regnskog – så ble alt stille",
-     "lenke": "https://www.nrk.no/artikkel/oljeselskapet-hostet-applaus-for-a-redde-regnskog-sa-ble-alt-stille-1528245",
-     "tid": "2026-12-28T04:33:37+00:00"
+     "tittel": "Putin seier russisk missil kryssa grensa til Finland ved ein feil",
+     "lenke": "https://www.nrk.no/nyheter/putin-seier-russisk-missil-kryssa-grensa-til-finland-ved-ein-feil-1.18098694",
+     "tid": "2026-12-28T15:13:30+00:00"
     },
     {
-     "tittel": "Ingvild (19) liker å være for seg selv – på TikTok viser hun seg frem",
-     "lenke": "https://www.nrk.no/artikkel/ingvild-19-liker-a-vare-for-seg-selv-pa-tiktok-viser-hun-seg-frem-1534090",
-     "tid": "2026-12-28T04:27:42+00:00"
+     "tittel": "Rynker på nesen av favorittstempel: – Blir jo ekstra trykk",
+     "lenke": "https://www.nrk.no/artikkel/rynker-pa-nesen-av-favorittstempel-blir-jo-ekstra-trykk-1537088",
+     "tid": "2026-12-28T14:53:55+00:00"
     }
    ]
   },
@@ -142,34 +142,34 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Trump: USA har angrepet Cuba",
-     "lenke": "https://www.tv2.no/nyheter/trump-usa-har-angrepet-cuba/19568379/",
-     "tid": "2026-12-28T07:17:30+00:00"
+     "tittel": "Helle inviterte på tur – så oppdaget hun den «håpløse tabben»",
+     "lenke": "https://www.tv2.no/nyheter/helle-inviterte-pa-tur-sa-oppdaget-hun-den-haplose-tabben/19569293/",
+     "tid": "2026-12-28T17:33:25+00:00"
     },
     {
-     "tittel": "Elleve savnet etter at boligblokk raste i Tyskland",
-     "lenke": "https://www.tv2.no/nyheter/elleve-savnet-etter-at-boligblokk-raste-i-tyskland/19568362/",
-     "tid": "2026-12-28T07:11:09+00:00"
+     "tittel": "Fikk politiet på døra julaften: – Et lite mirakel",
+     "lenke": "https://www.tv2.no/nyheter/fikk-politiet-pa-dora-julaften-et-lite-mirakel/19567951/",
+     "tid": "2026-12-28T16:38:09+00:00"
     },
     {
-     "tittel": "Prissjokk: – Bør gripe inn",
-     "lenke": "https://www.tv2.no/nyheter/prissjokk-bor-gripe-inn/19544849/",
-     "tid": "2026-12-28T06:44:49+00:00"
+     "tittel": "Slik skal USA ha gjennomført angrepet",
+     "lenke": "https://www.tv2.no/nyheter/slik-skal-usa-ha-gjennomfort-angrepet/19568771/",
+     "tid": "2026-12-28T16:33:10+00:00"
     },
     {
-     "tittel": "Analyserte Trumps taler: Ser en tydelig endring",
-     "lenke": "https://www.tv2.no/nyheter/analyserte-trumps-taler-ser-en-tydelig-endring/19568268/",
-     "tid": "2026-12-28T06:27:16+00:00"
+     "tittel": "Innrømmet missil-feil: – Oppsiktsvekkende",
+     "lenke": "https://www.tv2.no/nyheter/innrommet-missil-feil-oppsiktsvekkende/19569584/",
+     "tid": "2026-12-28T15:36:35+00:00"
     },
     {
-     "tittel": "– Noe av det mest ekstreme",
-     "lenke": "https://www.tv2.no/nyheter/noe-av-det-mest-ekstreme/19564610/",
-     "tid": "2026-12-28T06:24:24+00:00"
+     "tittel": "Trump: USA er klare til å gå til angrep igjen",
+     "lenke": "https://www.tv2.no/nyheter/trump-usa-er-klare-til-a-ga-til-angrep-igjen/19569557/",
+     "tid": "2026-12-28T15:20:29+00:00"
     },
     {
-     "tittel": "Tar grep etter dødsfall på sykehjem: – Ikke godt nok",
-     "lenke": "https://www.tv2.no/nyheter/tar-grep-etter-dodsfall-pa-sykehjem-ikke-godt-nok/19437540/",
-     "tid": "2026-12-28T04:57:36+00:00"
+     "tittel": "Cuba bryter diplomatiske bånd med USA",
+     "lenke": "https://www.tv2.no/nyheter/cuba-bryter-diplomatiske-band-med-usa/19569402/",
+     "tid": "2026-12-28T14:20:47+00:00"
     }
    ]
   },
@@ -177,34 +177,34 @@
    "kilde": "Fremover",
    "saker": [
     {
-     "tittel": "Vil ha OL-fest i Narvik",
-     "lenke": "https://www.fremover.no/vil-ha-ol-fest-i-narvik/s/80-17-47660",
-     "tid": "2026-12-28T07:05:38+00:00"
+     "tittel": "Se hvem vi traff på hockeykamp mot Stavanger",
+     "lenke": "https://www.fremover.no/se-hvem-vi-traff-pa-hockeykamp-mot-stavanger/g/80-17-48074",
+     "tid": "2026-12-28T18:37:05+00:00"
     },
     {
-     "tittel": "Våpen, knivstikking og rekruttering av barn: Nå kommer det millionhjelp",
-     "lenke": "https://www.fremover.no/vapen-knivstikking-og-rekruttering-av-barn-na-kommer-det-millionhjelp/s/80-17-46297",
-     "tid": "2026-12-28T04:00:00+00:00"
+     "tittel": "Viser støtte til Casper: – Klart vi har ham i tankene",
+     "lenke": "https://www.fremover.no/viser-stotte-til-casper-klart-vi-har-ham-i-tankene/s/80-17-48017",
+     "tid": "2026-12-28T17:18:41+00:00"
     },
     {
-     "tittel": "Varsler sak mot «turistcamp» – nå slår eieren tilbake",
-     "lenke": "https://www.fremover.no/varsler-sak-mot-turistcamp-na-slar-eieren-tilbake/s/80-17-46480",
-     "tid": "2026-12-27T23:01:00+00:00"
+     "tittel": "Tomka sendt hjem: Sier han angrer",
+     "lenke": "https://www.fremover.no/tomka-sendt-hjem-sier-han-angrer/s/80-17-48014",
+     "tid": "2026-12-28T17:07:11+00:00"
     },
     {
-     "tittel": "Fra «tyskertøs»-advarsler i Narvik til KI-stjerne: – Jeg var en veldig slitsom unge",
-     "lenke": "https://www.fremover.no/fra-tyskertos-advarsler-i-narvik-til-ki-stjerne-jeg-var-en-veldig-slitsom-unge/f/80-17-47522",
-     "tid": "2026-12-27T20:02:18+00:00"
+     "tittel": "Tannteknikk-selskap i Narvik melder oppbud etter 38 år",
+     "lenke": "https://www.fremover.no/tannteknikk-selskap-i-narvik-melder-oppbud-etter-38-ar/s/80-17-47987",
+     "tid": "2026-12-28T15:26:43+00:00"
     },
     {
-     "tittel": "Vil bygge flere boliger: – Alt er mulig",
-     "lenke": "https://www.fremover.no/vil-bygge-flere-boliger-alt-er-mulig/s/80-17-44338",
-     "tid": "2026-12-27T18:08:31+00:00"
+     "tittel": "Dagfinn fikk tre timer omvei om Narvik: – Nå må det bli tunnel i stedet for ferge",
+     "lenke": "https://www.fremover.no/dagfinn-fikk-tre-timer-omvei-om-narvik-na-ma-det-bli-tunnel-i-stedet-for-ferge/s/80-17-47984",
+     "tid": "2026-12-28T15:24:48+00:00"
     },
     {
-     "tittel": "Sender ut farevarsel – så snur været før nyttår",
-     "lenke": "https://www.fremover.no/sender-ut-farevarsel-sa-snur-varet-for-nyttar/s/80-17-47618",
-     "tid": "2026-12-27T16:56:41+00:00"
+     "tittel": "Mange venter på svaret – slik er status for bakken",
+     "lenke": "https://www.fremover.no/ingen-apningsdato-ma-apne-riktig-ikke-raskt/s/80-17-47807",
+     "tid": "2026-12-28T14:40:25+00:00"
     }
    ]
   }
