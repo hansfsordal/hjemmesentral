@@ -1,34 +1,34 @@
 {
- "oppdatert": "2026-12-29T02:20:52.883071+00:00",
+ "oppdatert": "2026-12-29T10:46:57.010602+00:00",
  "vaer": {
-  "temp": 4,
-  "vind": 8,
+  "temp": 3,
+  "vind": 4,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
    {
     "dato": "2026-12-30",
-    "temp": 0,
+    "temp": 1,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2026-12-31",
+    "temp": -1,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
+   },
+   {
+    "dato": "2027-01-01",
     "temp": -2,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
-    "dato": "2027-01-01",
-    "temp": -3,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
-   },
-   {
     "dato": "2027-01-02",
-    "temp": -4,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "temp": -3,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    }
   ]
  },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Over ti drept i angrep mot havneby i Jemen",
-     "lenke": "https://www.vg.no/nyheter/i/wd8oWA/over-ti-drept-i-angrep-mot-havneby-i-jemen?utm_medium=rss",
-     "tid": "2026-12-29T01:49:47+00:00"
+     "tittel": "Karlsson vil ta «en Johaug»: – Jeg elsker det",
+     "lenke": "https://www.vg.no/sport/i/kM3ngA/frida-karlsson-vil-ta-en-johaug-jeg-elsker-det?utm_medium=rss",
+     "tid": "2026-12-29T10:46:20+00:00"
     },
     {
-     "tittel": "Vært savnet i nesten et døgn: – Når vi har snudd hver eneste stein",
-     "lenke": "https://www.vg.no/nyheter/i/0v4aO0/bygning-kollapset-i-leverkusen-ti-savnet?utm_medium=rss",
-     "tid": "2026-12-29T00:31:56+00:00"
+     "tittel": "Nyttårsgaven fra oven: Gult farevarsel for snø",
+     "lenke": "https://www.vg.no/nyheter/i/ezPQRK/vaerprognose-nyttaarsaften-2026-hvor-er-det-beste-vaeret-for-aa-se-fyrverkeri?utm_medium=rss",
+     "tid": "2026-12-29T10:39:31+00:00"
     },
     {
-     "tittel": "Flere drept etter dødsdømt eksstatsministers returforsøk",
-     "lenke": "https://www.vg.no/nyheter/i/9BEJy9/bangladesh-statsminister-sheikh-hasina-forsoekte-aa-returnere?utm_medium=rss",
-     "tid": "2026-12-29T00:09:11+00:00"
+     "tittel": "Nå har Jens gått forbi Gro",
+     "lenke": "https://www.vg.no/nyheter/i/wd8lQ5/jens-stoltenberg-i-regjering-i-over-15-aar?utm_medium=rss",
+     "tid": "2026-12-29T10:34:24+00:00"
     },
     {
-     "tittel": "Mann døde etter skyting ved sikh-tempel i USA",
-     "lenke": "https://www.vg.no/nyheter/i/oM6ooB/mann-doede-etter-skyting-ved-sikh-tempel-i-usa?utm_medium=rss",
-     "tid": "2026-12-28T23:30:58+00:00"
+     "tittel": "Warholms brutale test: – Må gjøre naturstridige ting",
+     "lenke": "https://www.vg.no/sport/i/pMpdbW/karsten-warholms-brutale-test-maa-gjoere-naturstridige-ting?utm_medium=rss",
+     "tid": "2026-12-29T10:30:00+00:00"
     },
     {
-     "tittel": "Ronaldo røper beskjed fra kona: – Da får du mer tid med meg",
-     "lenke": "https://www.vg.no/sport/i/Br3aK7/konas-fleip-til-ronaldo-saa-legger-du-opp?utm_medium=rss",
-     "tid": "2026-12-28T21:52:41+00:00"
+     "tittel": "NRK: Én siktet etter at ettåring døde i Rogaland",
+     "lenke": "https://www.vg.no/nyheter/i/Xo6XBm/nrk-en-siktet-etter-at-ettaaring-doede-i-rogaland?utm_medium=rss",
+     "tid": "2026-12-29T09:56:29+00:00"
     },
     {
-     "tittel": "På gråten i retten",
-     "lenke": "https://tv.vg.no/video/422261?utm_medium=rss",
-     "tid": "2026-12-28T21:24:05+00:00"
+     "tittel": "Millioner av griser kan ikke snu seg – EU vil endre reglene",
+     "lenke": "https://www.vg.no/nyheter/i/wd8zrd/eu-vil-fjerne-fikseringsbaasene-for-purker?utm_medium=rss",
+     "tid": "2026-12-29T09:46:31+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Maria tar nyttårsforsettene på ramme alvor",
-     "lenke": "https://www.an.no/maria-tar-nyttarsforsettene-pa-ramme-alvor/f/80-4-86894",
-     "tid": "2026-12-28T23:05:00+00:00"
+     "tittel": "1/16-finale, Lagfest - Hårfint",
+     "lenke": "https://www.an.no/1-16-finale-lagfest-harfint/v/80-4-95993",
+     "tid": "2026-12-29T10:28:22+00:00"
     },
     {
-     "tittel": "Råkjørte i leiebil på riksvei 80",
-     "lenke": "https://www.an.no/rakjorte-i-leiebil-pa-riksvei-80/s/80-4-90667",
-     "tid": "2026-12-28T23:01:00+00:00"
+     "tittel": "1/16-finale, Samurai - Blendzz",
+     "lenke": "https://www.an.no/1-16-finale-samurai-blendzz/v/80-4-95987",
+     "tid": "2026-12-29T10:25:30+00:00"
     },
     {
-     "tittel": "Herregud, for en familie!",
-     "lenke": "https://www.an.no/herregud-for-en-familie/r/80-4-95771",
-     "tid": "2026-12-28T22:31:45+00:00"
+     "tittel": "La reina – De Andre",
+     "lenke": "https://www.an.no/la-reina-de-andre/v/80-4-95978",
+     "tid": "2026-12-29T10:23:19+00:00"
     },
     {
-     "tittel": "Werner blir ny leder: – Jeg ble imponert",
-     "lenke": "https://www.an.no/werner-blir-ny-leder-jeg-ble-imponert/s/80-4-95192",
-     "tid": "2026-12-28T21:55:35+00:00"
+     "tittel": "Opplysninger til politiet: – Stygg kjøring",
+     "lenke": "https://www.an.no/opplysninger-til-politiet-stygg-kjoring/s/80-4-95972",
+     "tid": "2026-12-29T10:20:08+00:00"
     },
     {
-     "tittel": "Over 8.500 pakker venter i Nordland: – Kanskje er det en julegave eller to",
-     "lenke": "https://www.an.no/over-8-500-pakker-venter-i-nordland-kanskje-er-det-en-julegave-eller-to/s/80-4-94481",
-     "tid": "2026-12-28T20:59:00+00:00"
+     "tittel": "Expect Toulouse – Dynamo Dritings",
+     "lenke": "https://www.an.no/expect-toulouse-dynamo-dritings/v/80-4-95957",
+     "tid": "2026-12-29T09:52:42+00:00"
     },
     {
-     "tittel": "Bytte av julegaver: Dette har du krav på",
-     "lenke": "https://www.an.no/bytte-av-julegaver-dette-har-du-krav-pa/s/80-4-94559",
-     "tid": "2026-12-28T19:45:50+00:00"
+     "tittel": "Marty’s Party – FK Ukjent",
+     "lenke": "https://www.an.no/marty-s-party-fk-ukjent/v/80-4-95963",
+     "tid": "2026-12-29T09:51:57+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Demonstranter samles over hele verden etter angrepet på Cuba",
-     "lenke": "https://www.nrk.no/artikkel/demonstranter-samles-over-hele-verden-etter-angrepet-pa-cuba-1537100",
-     "tid": "2026-12-28T20:23:08+00:00"
+     "tittel": "Ettåring døde – en person er siktet",
+     "lenke": "https://www.nrk.no/artikkel/ettaring-dode-en-person-er-siktet-1536689",
+     "tid": "2026-12-29T09:51:07+00:00"
     },
     {
-     "tittel": "KI gjør feil i legejournaler: – En god venn med dårlige sider",
-     "lenke": "https://www.nrk.no/artikkel/ki-gjor-feil-i-legejournaler-en-god-venn-med-darlige-sider-1536825",
-     "tid": "2026-12-28T19:44:11+00:00"
+     "tittel": "Forventa batterifabrikk – fekk datasenter",
+     "lenke": "https://www.nrk.no/artikkel/forventa-batterifabrikk-fekk-datasenter-1534904",
+     "tid": "2026-12-29T09:50:10+00:00"
     },
     {
-     "tittel": "Sola ble norgesmester etter klokketrøbbel",
-     "lenke": "https://www.nrk.no/artikkel/sola-ble-norgesmester-etter-klokketrobbel-1537098",
-     "tid": "2026-12-28T18:55:08+00:00"
+     "tittel": "Oppdaget ugle i pip-a: – Den var helt skremt",
+     "lenke": "https://www.nrk.no/artikkel/oppdaget-ugle-i-pip-a-den-var-helt-skremt-1537090",
+     "tid": "2026-12-29T08:53:49+00:00"
     },
     {
-     "tittel": "Flere hundre klager mot treningssentrene: – Tyder på at det ikke er helt enkelt for folk",
-     "lenke": "https://www.nrk.no/nordland/skal-du-begynne-a-trene-i-ar_-slik-far-du-den-beste-avtalen-for-deg-1.18087531",
-     "tid": "2026-12-28T18:43:11+00:00"
+     "tittel": "Tjente penger på Cuba-angrepet",
+     "lenke": "https://www.nrk.no/artikkel/tjente-penger-pa-cuba-angrepet-1537145",
+     "tid": "2026-12-29T08:36:22+00:00"
     },
     {
-     "tittel": "UD åtvarar mot å reise til Cuba",
-     "lenke": "https://www.nrk.no/nyheter/ud-atvarar-mot-a-reise-til-cuba-1.18098745",
-     "tid": "2026-12-28T18:16:16+00:00"
+     "tittel": "Milliardæren Michele (67) utfordrer fotballgutta",
+     "lenke": "https://www.nrk.no/artikkel/milliardaren-michele-67-utfordrer-fotballgutta-1536741",
+     "tid": "2026-12-29T05:59:28+00:00"
     },
     {
-     "tittel": "Storma til då bil gjekk i fjorden: – Å komme seg på land der er heilt umogleg",
-     "lenke": "https://www.nrk.no/artikkel/storma-til-da-bil-gjekk-i-fjorden-a-komme-seg-pa-land-der-er-heilt-umogleg-1537051",
-     "tid": "2026-12-28T15:27:45+00:00"
+     "tittel": "Håkon (33) har NM-medalje i «alt»",
+     "lenke": "https://www.nrk.no/artikkel/hakon-33-har-nm-medalje-i-alt-1536549",
+     "tid": "2026-12-29T04:25:20+00:00"
     }
    ]
   },
@@ -142,34 +142,34 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Eskalerer etter tiår med sabelrasling",
-     "lenke": "https://www.tv2.no/nyheter/eskalerer-etter-tiar-med-sabelrasling/19568537/",
-     "tid": "2026-12-28T23:27:03+00:00"
+     "tittel": "Advarer om glatte veier: – Nå er det vinter",
+     "lenke": "https://www.tv2.no/nyheter/advarer-om-glatte-veier-na-er-det-vinter/19570732/",
+     "tid": "2026-12-29T10:27:03+00:00"
     },
     {
-     "tittel": "Trumps tidligere rådgiver til TV 2: Tror ikke han har noen plan",
-     "lenke": "https://www.tv2.no/nyheter/trumps-tidligere-radgiver-til-tv-2-tror-ikke-han-har-noen-plan/19569799/",
-     "tid": "2026-12-28T21:22:22+00:00"
+     "tittel": "Ett år gammelt barn døde – én siktet",
+     "lenke": "https://www.tv2.no/nyheter/ett-ar-gammelt-barn-dode-en-siktet/19570844/",
+     "tid": "2026-12-29T10:02:21+00:00"
     },
     {
-     "tittel": "Kjemper for sønnens framtid: – Man føler seg hjelpeløs",
-     "lenke": "https://www.tv2.no/nyheter/kjemper-for-sonnens-framtid-man-foler-seg-hjelpelos/19475758/",
-     "tid": "2026-12-28T19:06:18+00:00"
+     "tittel": "Telegraph: Raul Castro ber familien drepe ham hvis USA forsøker kidnapping",
+     "lenke": "https://www.tv2.no/nyheter/telegraph-raul-castro-ber-familien-drepe-ham-hvis-usa-forsoker-kidnapping/19570620/",
+     "tid": "2026-12-29T08:44:06+00:00"
     },
     {
-     "tittel": "Helle inviterte på tur – så oppdaget hun den «håpløse tabben»",
-     "lenke": "https://www.tv2.no/nyheter/helle-inviterte-pa-tur-sa-oppdaget-hun-den-haplose-tabben/19569293/",
-     "tid": "2026-12-28T17:33:25+00:00"
+     "tittel": "Tjente store summer på angrepet",
+     "lenke": "https://www.tv2.no/nyheter/tjente-store-summer-pa-angrepet/19570523/",
+     "tid": "2026-12-29T08:41:24+00:00"
     },
     {
-     "tittel": "Fikk politiet på døra julaften: – Et lite mirakel",
-     "lenke": "https://www.tv2.no/nyheter/fikk-politiet-pa-dora-julaften-et-lite-mirakel/19567951/",
-     "tid": "2026-12-28T16:38:09+00:00"
+     "tittel": "Fordømmer USAs angrep på Cuba",
+     "lenke": "https://www.tv2.no/nyheter/fordommer-usas-angrep-pa-cuba/19570327/",
+     "tid": "2026-12-29T05:37:07+00:00"
     },
     {
-     "tittel": "Slik skal USA ha gjennomført angrepet",
-     "lenke": "https://www.tv2.no/nyheter/slik-skal-usa-ha-gjennomfort-angrepet/19568771/",
-     "tid": "2026-12-28T16:33:10+00:00"
+     "tittel": "Han var Castros supermuldvarp i USA",
+     "lenke": "https://www.tv2.no/nyheter/han-var-castros-supermuldvarp-i-usa/19568386/",
+     "tid": "2026-12-29T05:04:35+00:00"
     }
    ]
   },
@@ -177,9 +177,19 @@
    "kilde": "Fremover",
    "saker": [
     {
-     "tittel": "Her har klubben store planer: Bet kommunen om millionstøtte",
-     "lenke": "https://www.fremover.no/her-har-klubben-store-planer-bet-kommunen-om-millionstotte/s/80-17-47678",
-     "tid": "2026-12-28T23:05:00+00:00"
+     "tittel": "Vil gjøre ABS til flyktningeboliger",
+     "lenke": "https://www.fremover.no/vil-gjore-abs-til-flyktningeboliger/s/80-17-48290",
+     "tid": "2026-12-29T10:06:44+00:00"
+    },
+    {
+     "tittel": "Sier opp sjefsjobben",
+     "lenke": "https://www.fremover.no/sier-opp-sjefsjobben/s/80-17-48278",
+     "tid": "2026-12-29T05:56:48+00:00"
+    },
+    {
+     "tittel": "Hjæm te Nord: Burgere, øl og framtidstro i Lokstallen",
+     "lenke": "https://www.fremover.no/hjam-te-nord-burgere-ol-og-framtidstro-i-lokstallen/g/80-17-48248",
+     "tid": "2026-12-29T04:20:51+00:00"
     },
     {
      "tittel": "Trond fikk saftig P-bot selv om bilen var vraket for ett år siden",
@@ -195,16 +205,6 @@
      "tittel": "Trailer har kjørt av veien i Evenes",
      "lenke": "https://www.fremover.no/trailer-har-kjort-av-veien-i-evenes/s/80-17-48077",
      "tid": "2026-12-28T19:26:22+00:00"
-    },
-    {
-     "tittel": "– Tror det ble planlagt større tyveri",
-     "lenke": "https://www.fremover.no/tror-det-ble-planlagt-storre-tyveri/s/80-17-47990",
-     "tid": "2026-12-28T19:02:27+00:00"
-    },
-    {
-     "tittel": "Se hvem vi traff på hockeykamp mot Stavanger",
-     "lenke": "https://www.fremover.no/se-hvem-vi-traff-pa-hockeykamp-mot-stavanger/g/80-17-48074",
-     "tid": "2026-12-28T18:37:05+00:00"
     }
    ]
   }
