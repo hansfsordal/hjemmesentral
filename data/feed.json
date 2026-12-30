@@ -1,22 +1,16 @@
 {
- "oppdatert": "2026-12-30T07:51:12.203172+00:00",
+ "oppdatert": "2026-12-30T15:59:34.832969+00:00",
  "vaer": {
   "temp": 0,
   "vind": 4,
-  "symbol": "cloudy",
-  "tekst": "Skyet",
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
-    "dato": "2026-12-31",
-    "temp": -1,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
-   },
-   {
     "dato": "2027-01-01",
-    "temp": -2,
-    "symbol": "",
-    "tekst": ""
+    "temp": -1,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-02",
@@ -26,7 +20,13 @@
    },
    {
     "dato": "2027-01-03",
-    "temp": -4,
+    "temp": -2,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
+   },
+   {
+    "dato": "2027-01-04",
+    "temp": -1,
     "symbol": "cloudy",
     "tekst": "Skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "«Jeg ble fortalt at jeg ikke hadde noe valg»",
-     "lenke": "https://www.vg.no/nyheter/i/KLy51G/harvey-weinstein-assistenten-fikk-sin-revansje-etter-russell-brand-dommen?utm_medium=rss",
-     "tid": "2026-12-30T07:36:58+00:00"
+     "tittel": "11-åring sjokkerer i lynsjakk-VM – skal spille finale",
+     "lenke": "https://www.vg.no/sport/i/aGW6BM/11-aaring-sjokkerer-i-lynsjakk-vm-kjemper-om-tittelen?utm_medium=rss",
+     "tid": "2026-12-30T14:32:13+00:00"
     },
     {
-     "tittel": "Sprintboom venter Formel 1-stjernene – dette må du vite om 2027-sesongen",
-     "lenke": "https://www.vg.no/sport/i/z0rme4/formel-1-2027-datoer-sprintloep-nye-regler-og-foerere?utm_medium=rss",
-     "tid": "2026-12-30T07:27:10+00:00"
+     "tittel": "Familien får frem tårene hos Patrick Berg: – Ofrer mye av sine liv",
+     "lenke": "https://www.vg.no/sport/i/8PBG4A/patrick-berg-om-aaret-som-forandre-livet-hans?utm_medium=rss",
+     "tid": "2026-12-30T13:59:41+00:00"
     },
     {
-     "tittel": "Kaos på Gardermoen: – Kø fra alle mulige steder",
-     "lenke": "https://www.vg.no/nyheter/i/6Pk2dO/kaotisk-paa-gardermoen-folk-har-staatt-nesten-en-time-i-koe?utm_medium=rss",
-     "tid": "2026-12-30T07:26:34+00:00"
+     "tittel": "TV 2: Person pågrepet etter Hermés-brekket i Oslo",
+     "lenke": "https://www.vg.no/nyheter/i/qOR0xO/tv-2-person-paagrepet-etter-ran-av-hermes-butikk-i-oslo?utm_medium=rss",
+     "tid": "2026-12-30T13:56:09+00:00"
     },
     {
-     "tittel": "Siste savnede funnet død etter bygningskollaps i Tyskland – totalt åtte døde",
-     "lenke": "https://www.vg.no/nyheter/i/vkOLyV/leverkusen-den-siste-savnede-er-hentet-ut-etter-boligblokk-kollaps?utm_medium=rss",
-     "tid": "2026-12-30T07:11:17+00:00"
+     "tittel": "Gutt (16) døde i skiulykke på Stranda",
+     "lenke": "https://www.vg.no/nyheter/i/Vx1mpW/skiulykke-i-moere-og-romsdal-en-mindreaarig-svaert-alvorlig-skadd?utm_medium=rss",
+     "tid": "2026-12-30T13:33:57+00:00"
     },
     {
-     "tittel": "19-åring tiltalt etter telefonsvindel mot advokat Arvid Sjødin",
-     "lenke": "https://www.vg.no/nyheter/i/8PB271/19-aaring-tiltalt-etter-telefonsvindel-mot-advokat-arvid-sjoedin?utm_medium=rss",
-     "tid": "2026-12-30T06:30:04+00:00"
+     "tittel": "Santos-keeper (25) døde etter båttur",
+     "lenke": "https://www.vg.no/sport/i/KLp0W4/santos-keeper-25-doede-i-baatulykke?utm_medium=rss",
+     "tid": "2026-12-30T12:36:58+00:00"
     },
     {
-     "tittel": "Nytt norsk tap i U20-VM i ishockey – nå venter skjebnekamp",
-     "lenke": "https://www.vg.no/sport/i/9BE2XE/u20-vm-ishockey-norge-tapte-1-7-for-canada?utm_medium=rss",
-     "tid": "2026-12-30T06:13:34+00:00"
+     "tittel": "Finsk varetektsfengslet mann tar pause i sultestreik",
+     "lenke": "https://www.vg.no/nyheter/i/2v3rqG/finsk-varetektsfengslet-mann-tar-pause-i-sultestreik?utm_medium=rss",
+     "tid": "2026-12-30T12:33:15+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Mann funnet etter omfattende leteaksjon",
-     "lenke": "https://www.an.no/har-startet-omfattende-leteaksjon-etter-mann-i-30-arene/s/80-4-96931",
-     "tid": "2026-12-30T03:27:15+00:00"
+     "tittel": "En ukjent Instagram-melding startet eventyret for Herman (22): – Trodde ikke det var seriøst",
+     "lenke": "https://www.an.no/en-ukjent-instagram-melding-startet-eventyret-for-herman-22-trodde-ikke-det-var-seriost/s/80-4-96368",
+     "tid": "2026-12-30T14:59:08+00:00"
     },
     {
-     "tittel": "Brann i bygning i Bodø",
-     "lenke": "https://www.an.no/brann-i-bygning-i-bodo/s/80-4-96914",
-     "tid": "2026-12-30T00:33:45+00:00"
+     "tittel": "Strammer inn etter nyttår: – Vi må gjøre mer for å informere om risikoene",
+     "lenke": "https://www.an.no/strammer-inn-etter-nyttar-vi-ma-gjore-mer-for-a-informere-om-risikoene/s/80-4-95843",
+     "tid": "2026-12-30T14:34:32+00:00"
     },
     {
-     "tittel": "Rakel (42) hadde helt andre planer – så ble hun sjef i hjembyen",
-     "lenke": "https://www.an.no/rakel-42-hadde-helt-andre-planer-sa-ble-hun-sjef-i-hjembyen/f/80-4-88022",
-     "tid": "2026-12-29T23:05:00+00:00"
+     "tittel": "Ove skjønte ikke at den fremmede mannen i gangen var hans egen sønn",
+     "lenke": "https://www.an.no/ove-skjonte-ikke-at-den-fremmede-mannen-i-gangen-var-hans-egen-sonn/f/80-4-96575",
+     "tid": "2026-12-30T13:03:57+00:00"
     },
     {
-     "tittel": "Kompisene bor i forskjellige land: – Glimt gjør at vi treffes",
-     "lenke": "https://www.an.no/kompisene-bor-i-forskjellige-land-glimt-gjor-at-vi-treffes/s/80-4-88772",
-     "tid": "2026-12-29T23:01:00+00:00"
+     "tittel": "Til sykehus etter arbeidsulykke: – Framstår alvorlig",
+     "lenke": "https://www.an.no/rykker-ut-til-arbeidsulykke-framstar-som-alvorlig/s/80-4-97570",
+     "tid": "2026-12-30T11:33:36+00:00"
     },
     {
-     "tittel": "Slik blir nyttårsværet: – Oppskyting vil sikkert gå greit",
-     "lenke": "https://www.an.no/slik-blir-nyttarsvaret-oppskyting-vil-sikkert-ga-greit/s/80-4-96776",
-     "tid": "2026-12-29T22:05:27+00:00"
+     "tittel": "Forlot Glimt etter seriegull, nå nyter Runar (25) profftilværelsen i Danmark: – Blir stolt når jeg ser dem herje",
+     "lenke": "https://www.an.no/forlot-glimt-etter-seriegull-na-nyter-runar-25-profftilvarelsen-i-danmark-blir-stolt-nar-jeg-ser-dem-herje/s/80-4-96752",
+     "tid": "2026-12-30T10:54:00+00:00"
     },
     {
-     "tittel": "Dette mener Studio Glimt er årets øyeblikk",
-     "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-oyeblikk/s/80-4-90283",
-     "tid": "2026-12-29T20:58:17+00:00"
+     "tittel": "Ensomhetens ansikt",
+     "lenke": "https://www.an.no/ensomhetens-ansikt/o/80-4-97426",
+     "tid": "2026-12-30T10:44:41+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
-     "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
-     "tid": "2026-12-30T05:37:52+00:00"
+     "tittel": "TV 2: Én pågrepet for Hermès-tyveri",
+     "lenke": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261",
+     "tid": "2026-12-30T13:58:08+00:00"
     },
     {
-     "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
-     "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
-     "tid": "2026-12-30T04:50:27+00:00"
+     "tittel": "Slik var kong Haralds siste år",
+     "lenke": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464",
+     "tid": "2026-12-30T13:56:11+00:00"
     },
     {
-     "tittel": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
-     "lenke": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025",
-     "tid": "2026-12-30T04:17:23+00:00"
+     "tittel": "Dødsulykke på Strandafjellet",
+     "lenke": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259",
+     "tid": "2026-12-30T13:36:03+00:00"
     },
     {
-     "tittel": "Angrep mot Ukraina kort tid før våpenhvile",
-     "lenke": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
-     "tid": "2026-12-30T00:31:00+00:00"
+     "tittel": "Fann plasttau i endetarmen på den døde kvalen",
+     "lenke": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233",
+     "tid": "2026-12-30T11:10:30+00:00"
     },
     {
-     "tittel": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
-     "lenke": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
-     "tid": "2026-12-29T22:57:12+00:00"
+     "tittel": "Alvorlig arbeidsulykke i Glomfjord",
+     "lenke": "https://www.nrk.no/artikkel/alvorlig-arbeidsulykke-i-glomfjord-1537247",
+     "tid": "2026-12-30T11:36:35+00:00"
     },
     {
-     "tittel": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
-     "lenke": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200",
-     "tid": "2026-12-29T22:08:03+00:00"
+     "tittel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
+     "lenke": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363",
+     "tid": "2026-12-30T10:53:27+00:00"
     }
    ]
   },
@@ -142,34 +142,34 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Spår knusende varmerekorder: – Suverent",
-     "lenke": "https://www.tv2.no/nyheter/spar-knusende-varmerekorder-suverent/19570636/",
-     "tid": "2026-12-30T05:22:31+00:00"
+     "tittel": "Gutt i tenårene død etter skiulykke",
+     "lenke": "https://www.tv2.no/nyheter/gutt-i-tenarene-dod-etter-skiulykke/19573284/",
+     "tid": "2026-12-30T14:36:55+00:00"
     },
     {
-     "tittel": "Trump: – USAs tålmodighet med Cuba er ikke uendelig",
-     "lenke": "https://www.tv2.no/nyheter/trump-usas-talmodighet-med-cuba-er-ikke-uendelig/19572438/",
-     "tid": "2026-12-30T02:19:11+00:00"
+     "tittel": "Person pågrepet etter ran på luksusbutikk",
+     "lenke": "https://www.tv2.no/nyheter/person-pagrepet-etter-ran-pa-luksusbutikk/19573230/",
+     "tid": "2026-12-30T13:53:08+00:00"
     },
     {
-     "tittel": "– Har brukt militære fly for å bombe lekefly",
-     "lenke": "https://www.tv2.no/nyheter/har-brukt-militaere-fly-for-a-bombe-lekefly/19571087/",
-     "tid": "2026-12-29T23:11:54+00:00"
+     "tittel": "Parkeringsbøtene øker med over 20 prosent fra nyttår",
+     "lenke": "https://www.tv2.no/nyheter/parkeringsbotene-oker-med-over-20-prosent-fra-nyttar/19573098/",
+     "tid": "2026-12-30T12:10:15+00:00"
     },
     {
-     "tittel": "– Telte ned dagene til jul i frykt",
-     "lenke": "https://www.tv2.no/nyheter/telte-ned-dagene-til-jul-i-frykt/19511231/",
-     "tid": "2026-12-29T23:11:32+00:00"
+     "tittel": "Elleveåring utpekt som toppleder",
+     "lenke": "https://www.tv2.no/nyheter/ellevearing-utpekt-som-toppleder/19572806/",
+     "tid": "2026-12-30T12:05:53+00:00"
     },
     {
-     "tittel": "Hjalp TV 2 – nå risikerer han flere år i fengsel",
-     "lenke": "https://www.tv2.no/nyheter/hjalp-tv-2-na-risikerer-han-flere-ar-i-fengsel/19572030/",
-     "tid": "2026-12-29T21:39:02+00:00"
+     "tittel": "Slik kan Demokratene stanse Trump: – Det blir en kamp",
+     "lenke": "https://www.tv2.no/nyheter/slik-kan-demokratene-stanse-trump-det-blir-en-kamp/19571009/",
+     "tid": "2026-12-30T11:30:47+00:00"
     },
     {
-     "tittel": "– Helt hodeløst",
-     "lenke": "https://www.tv2.no/nyheter/helt-hodelost/19570675/",
-     "tid": "2026-12-29T19:51:49+00:00"
+     "tittel": "Snur: Dømt i Sverige likevel",
+     "lenke": "https://www.tv2.no/nyheter/snur-domt-i-sverige-likevel/19572869/",
+     "tid": "2026-12-30T10:18:56+00:00"
     }
    ]
   },
@@ -177,34 +177,34 @@
    "kilde": "Fremover",
    "saker": [
     {
-     "tittel": "Marius om sjokkoppsigelsen: – Gir oss utfordringer",
-     "lenke": "https://www.fremover.no/marius-om-sjokkoppsigelsen-gir-oss-utfordringer/s/80-17-48353",
-     "tid": "2026-12-30T04:00:00+00:00"
+     "tittel": "Stemningen nådde nye høyder: Disse var på Romjulsjazzen",
+     "lenke": "https://www.fremover.no/stemningen-nadde-nye-hoyder-disse-var-pa-romjulsjazzen/g/80-17-48908",
+     "tid": "2026-12-30T13:49:51+00:00"
     },
     {
-     "tittel": "Her røper han en hemmelighet fra scenen",
-     "lenke": "https://www.fremover.no/her-roper-han-en-hemmelighet-fra-scenen/s/80-17-48461",
-     "tid": "2026-12-29T23:01:00+00:00"
+     "tittel": "Knuste dør på Nav: Påsatt håndjern og satt i arresten",
+     "lenke": "https://www.fremover.no/full-utrykning-til-nav-i-narvik-knuser-ting/s/80-17-48923",
+     "tid": "2026-12-30T12:47:42+00:00"
     },
     {
-     "tittel": "Har fått nye tall: Klar advarsel til Statnett",
-     "lenke": "https://www.fremover.no/har-fatt-nye-tall-klar-advarsel-til-statnett/s/80-17-48302",
-     "tid": "2026-12-29T20:00:26+00:00"
+     "tittel": "Hjæm te nord- del 2",
+     "lenke": "https://www.fremover.no/hjam-te-nord-del-2/o/80-17-48581",
+     "tid": "2026-12-30T12:06:03+00:00"
     },
     {
-     "tittel": "Hildegunn (48) : – Dette er favorittene",
-     "lenke": "https://www.fremover.no/hildegunn-48-dette-er-favorittene/s/80-17-48434",
-     "tid": "2026-12-29T18:18:08+00:00"
+     "tittel": "Semitrailer i grøfta ved ulykkesstedet – svært glatt",
+     "lenke": "https://www.fremover.no/semitrailer-i-grofta-ved-ulykkesstedet-svart-glatt/s/80-17-48881",
+     "tid": "2026-12-30T11:58:53+00:00"
     },
     {
-     "tittel": "Ville ikke svare Fremover – nå må han svare Stortinget",
-     "lenke": "https://www.fremover.no/ville-ikke-svare-fremover-na-ma-han-svare-stortinget/s/80-17-48323",
-     "tid": "2026-12-29T16:55:30+00:00"
+     "tittel": "UP delte testresultatet: – Flere narkotiske stoffer",
+     "lenke": "https://www.fremover.no/up-delte-testresultatet-flere-narkotiske-stoffer/s/80-17-48869",
+     "tid": "2026-12-30T11:53:37+00:00"
     },
     {
-     "tittel": "Seks elgpåkjørsler på få timer – politiet ber bilister være ekstra oppmerksomme",
-     "lenke": "https://www.fremover.no/seks-elgpakjorsler-pa-fa-timer-politiet-ber-bilister-vare-ekstra-oppmerksomme/s/80-17-48584",
-     "tid": "2026-12-29T16:29:49+00:00"
+     "tittel": "Trafikkulykke på E10",
+     "lenke": "https://www.fremover.no/trafikkulykke-pa-e10/s/80-17-48851",
+     "tid": "2026-12-30T11:13:11+00:00"
     }
    ]
   }
