@@ -1,8 +1,8 @@
 {
- "oppdatert": "2026-12-29T18:45:16.827227+00:00",
+ "oppdatert": "2026-12-30T00:28:57.724499+00:00",
  "vaer": {
-  "temp": 3,
-  "vind": 4,
+  "temp": 1,
+  "vind": 3,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
@@ -15,18 +15,18 @@
    {
     "dato": "2027-01-01",
     "temp": -2,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    },
    {
     "dato": "2027-01-02",
-    "temp": -3,
+    "temp": -2,
     "symbol": "cloudy",
     "tekst": "Skyet"
    },
    {
     "dato": "2027-01-03",
-    "temp": -2,
+    "temp": -4,
     "symbol": "cloudy",
     "tekst": "Skyet"
    }
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Lindvik til topps i Oberstdorf: – Helt sykt",
-     "lenke": "https://www.vg.no/sport/i/WmqVJd/marius-lindvik-vant-aapningsrennet-i-hoppuka?utm_medium=rss",
-     "tid": "2026-12-29T17:47:01+00:00"
+     "tittel": "Åpner opp etter kidnappingen av moren: – Det er nådeløst",
+     "lenke": "https://www.vg.no/nyheter/i/WmqVXk/aapner-opp-etter-kidnappingen-av-moren-det-er-naadeloest?utm_medium=rss",
+     "tid": "2026-12-29T23:54:40+00:00"
     },
     {
-     "tittel": "Kollegaene hyller sensasjonen: – Han er en av oss",
-     "lenke": "https://www.vg.no/sport/i/PvybKR/cor-dekker-i-dart-vm-kjoelelageret-i-vestby-heier-paa-verdensstjernen?utm_medium=rss",
-     "tid": "2026-12-29T17:14:36+00:00"
+     "tittel": "Dekker rystet superstjernen Littler: – Forventet mer av meg selv",
+     "lenke": "https://www.vg.no/sport/i/oM6qXa/dekker-rystet-superstjernen-littler-situasjon-han-ikke-vil-vaere-i?utm_medium=rss",
+     "tid": "2026-12-29T22:57:13+00:00"
     },
     {
-     "tittel": "Carlsen mistet seieren mot erkerivalen: – Det er for dårlig",
-     "lenke": "https://www.vg.no/sport/i/KLpV2e/magnus-carlsen-avsluttet-med-remis-mot-erkerivalen-i-lynsjakk-vm?utm_medium=rss",
-     "tid": "2026-12-29T17:13:44+00:00"
+     "tittel": "Benfica vant storkamp mot rivalen - Schjelderup målløs",
+     "lenke": "https://www.vg.no/sport/i/Lo1V24/lisboa-derby-schjelderup-og-benfica-slo-sporting-cp?utm_medium=rss",
+     "tid": "2026-12-29T22:46:19+00:00"
     },
     {
-     "tittel": "KI-sjefer må møte i kongressen: – Sterke regler",
-     "lenke": "https://www.vg.no/nyheter/i/oM6qPB/ai-sjefer-maa-moete-i-kongressen-sterke-regler?utm_medium=rss",
-     "tid": "2026-12-29T16:43:57+00:00"
+     "tittel": "Everton rystet Manchester City: Kledde av Haaland",
+     "lenke": "https://www.vg.no/sport/i/aGWVX2/haaland-scoret-ikke-i-sin-kamp-nummer-150-i-premier-league?utm_medium=rss",
+     "tid": "2026-12-29T22:08:32+00:00"
     },
     {
-     "tittel": "Derfor byttet Schjelderup posisjon",
-     "lenke": "https://www.vg.no/sport/i/Lo1VLp/derfor-byttet-schjelderup-posisjon?utm_medium=rss",
-     "tid": "2026-12-29T16:40:28+00:00"
+     "tittel": "Marmoush slo tilbake etter managerkritikk – uavgjort mot Brighton",
+     "lenke": "https://www.vg.no/sport/i/7P5rbW/marmoush-slo-tilbake-etter-managerkritikk-uavgjort-mot-brighton?utm_medium=rss",
+     "tid": "2026-12-29T21:21:31+00:00"
     },
     {
-     "tittel": "Reagerer på USAs Cuba-rapport: – Ingen reell trussel",
-     "lenke": "https://www.vg.no/nyheter/i/4Ezp39/derfor-sier-usa-at-de-angrep-cuba?utm_medium=rss",
-     "tid": "2026-12-29T15:49:59+00:00"
+     "tittel": "Den norske ambassadøren til Cuba: – Folk har mer enn nok med å få ting til å gå rundt",
+     "lenke": "https://www.vg.no/nyheter/i/R1yV1J/den-norske-ambassadoeren-til-cuba-folk-har-mer-enn-nok-med-aa-faa-ting-til-aa-gaa-rundt?utm_medium=rss",
+     "tid": "2026-12-29T21:16:50+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Bookingsystemet til bodørestaurant hacket - flere hundre gjester kan være utsatt for svindelforsøk",
+     "tittel": "Rakel (42) hadde helt andre planer – så ble hun sjef i hjembyen",
+     "lenke": "https://www.an.no/rakel-42-hadde-helt-andre-planer-sa-ble-hun-sjef-i-hjembyen/f/80-4-88022",
+     "tid": "2026-12-29T23:05:00+00:00"
+    },
+    {
+     "tittel": "Kompisene bor i forskjellige land: – Glimt gjør at vi treffes",
+     "lenke": "https://www.an.no/kompisene-bor-i-forskjellige-land-glimt-gjor-at-vi-treffes/s/80-4-88772",
+     "tid": "2026-12-29T23:01:00+00:00"
+    },
+    {
+     "tittel": "Slik blir nyttårsværet: – Oppskyting vil sikkert gå greit",
+     "lenke": "https://www.an.no/slik-blir-nyttarsvaret-oppskyting-vil-sikkert-ga-greit/s/80-4-96776",
+     "tid": "2026-12-29T22:05:27+00:00"
+    },
+    {
+     "tittel": "Dette mener Studio Glimt er årets øyeblikk",
+     "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-oyeblikk/s/80-4-90283",
+     "tid": "2026-12-29T20:58:17+00:00"
+    },
+    {
+     "tittel": "Mister tusenvis av unge i nord: – For få nye jobber",
+     "lenke": "https://www.an.no/mister-tusenvis-av-unge-i-nord-for-fa-nye-jobber/s/80-4-95534",
+     "tid": "2026-12-29T19:52:03+00:00"
+    },
+    {
+     "tittel": "Bookingsystemet til bodørestaurant hacket – flere hundre gjester kan være utsatt for svindelforsøk",
      "lenke": "https://www.an.no/bookingsystemet-til-bodorestaurant-hacket-flere-hundre-gjester-kan-vare-utsatt-for-svindelforsok/s/80-4-96881",
      "tid": "2026-12-29T18:35:12+00:00"
-    },
-    {
-     "tittel": "Annette (47) gransket tallene fra 1.207 sykepleiere i Bodø – fant skjult mønster i hverdagen deres",
-     "lenke": "https://www.an.no/annette-47-gransket-tallene-fra-1-207-sykepleiere-i-bodo-fant-skjult-monster-i-hverdagen-deres/s/80-4-75536",
-     "tid": "2026-12-29T17:51:37+00:00"
-    },
-    {
-     "tittel": "Finale, Samurai - Onkel Jamal",
-     "lenke": "https://www.an.no/finale-samurai-onkel-jamal/v/80-4-96866",
-     "tid": "2026-12-29T17:38:24+00:00"
-    },
-    {
-     "tittel": "Finale, De Andre - FK Ukjent",
-     "lenke": "https://www.an.no/finale-de-andre-fk-ukjent/v/80-4-96845",
-     "tid": "2026-12-29T17:23:50+00:00"
-    },
-    {
-     "tittel": "Dagfinn fikk tre timer omvei: – Nå må det bli tunnel i stedet for ferge",
-     "lenke": "https://www.an.no/dagfinn-fikk-tre-timer-omvei-na-ma-det-bli-tunnel-i-stedet-for-ferge/s/80-4-96536",
-     "tid": "2026-12-29T17:23:43+00:00"
-    },
-    {
-     "tittel": "Finale, FC Cheeky Taka - Frantz",
-     "lenke": "https://www.an.no/finale-fc-cheeky-taka-frantz/v/80-4-96851",
-     "tid": "2026-12-29T17:23:19+00:00"
     }
    ]
   },
@@ -107,40 +107,60 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Mener Haaland-drakt er ulovlig: – Veldig uvanlig",
-     "lenke": "https://www.nrk.no/sport/mener-erling-braut-haaland-drakt-er-ulovlig_-_-veldig-uvanlig-1.18098901",
-     "tid": "2026-12-29T18:20:46+00:00"
+     "tittel": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+     "lenke": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
+     "tid": "2026-12-29T22:57:12+00:00"
     },
     {
-     "tittel": "Åtvarar om regelkaos: – Staten skvisar kommunane",
-     "lenke": "https://www.nrk.no/artikkel/atvarar-om-regelkaos-staten-skvisar-kommunane-1535427",
-     "tid": "2026-12-29T17:56:21+00:00"
+     "tittel": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
+     "lenke": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200",
+     "tid": "2026-12-29T22:08:03+00:00"
     },
     {
-     "tittel": "Barn påkjørt av bil i Trondheim",
-     "lenke": "https://www.nrk.no/artikkel/barn-pakjort-av-bil-i-trondheim-1537185",
-     "tid": "2026-12-29T15:16:33+00:00"
+     "tittel": "Kan Trump velte det cubanske regimet?",
+     "lenke": "https://www.nrk.no/artikkel/kan-trump-velte-det-cubanske-regimet-1537190",
+     "tid": "2026-12-29T21:40:37+00:00"
     },
     {
-     "tittel": "Dekkers uvanlige grep før stjernemøtet: – Det hjelper mye",
-     "lenke": "https://www.nrk.no/artikkel/dekkers-uvanlige-grep-for-stjernemotet-det-hjelper-mye-1537077",
-     "tid": "2026-12-29T16:37:29+00:00"
+     "tittel": "Slik gjorde Magnus Carlsen sjakk til «big business»",
+     "lenke": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902",
+     "tid": "2026-12-29T21:26:24+00:00"
     },
     {
-     "tittel": "Tre vogntog kollidert",
-     "lenke": "https://www.nrk.no/artikkel/tre-vogntog-kollidert-1537189",
-     "tid": "2026-12-29T15:40:00+00:00"
+     "tittel": "Draumeferien kan fort by på overraskingar",
+     "lenke": "https://www.nrk.no/artikkel/draumeferien-kan-fort-by-pa-overraskingar-1536108",
+     "tid": "2026-12-29T19:36:48+00:00"
     },
     {
-     "tittel": "Lindvik suveren i åpningsrennet: – Han utklasser de andre",
-     "lenke": "https://www.nrk.no/artikkel/lindvik-suveren-i-apningsrennet-han-utklasser-de-andre-1537186",
-     "tid": "2026-12-29T15:47:02+00:00"
+     "tittel": "150 personar evakuerte frå hotell etter propanbrann",
+     "lenke": "https://www.nrk.no/artikkel/150-personar-evakuerte-fra-hotell-etter-propanbrann-1537199",
+     "tid": "2026-12-29T19:19:22+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "– Har brukt militære fly for å bombe lekefly",
+     "lenke": "https://www.tv2.no/nyheter/har-brukt-militaere-fly-for-a-bombe-lekefly/19571087/",
+     "tid": "2026-12-29T23:11:54+00:00"
+    },
+    {
+     "tittel": "– Telte ned dagene til jul i frykt",
+     "lenke": "https://www.tv2.no/nyheter/telte-ned-dagene-til-jul-i-frykt/19511231/",
+     "tid": "2026-12-29T23:11:32+00:00"
+    },
+    {
+     "tittel": "Hjalp TV 2 – nå risikerer han flere år i fengsel",
+     "lenke": "https://www.tv2.no/nyheter/hjalp-tv-2-na-risikerer-han-flere-ar-i-fengsel/19572030/",
+     "tid": "2026-12-29T21:39:02+00:00"
+    },
+    {
+     "tittel": "– Helt hodeløst",
+     "lenke": "https://www.tv2.no/nyheter/helt-hodelost/19570675/",
+     "tid": "2026-12-29T19:51:49+00:00"
+    },
     {
      "tittel": "Våknet av gryteklut med butangass over munnen",
      "lenke": "https://www.tv2.no/nyheter/vaknet-av-gryteklut-med-butangass-over-munnen/19568757/",
@@ -150,32 +170,22 @@
      "tittel": "«Rødt mareritt»: Verste siden 1948",
      "lenke": "https://www.tv2.no/nyheter/rodt-mareritt-verste-siden-1948/19565450/",
      "tid": "2026-12-29T15:41:43+00:00"
-    },
-    {
-     "tittel": "Meteorologen om nyttårsværet: – Det kan jeg ikke love",
-     "lenke": "https://www.tv2.no/nyheter/meteorologen-om-nyttarsvaeret-det-kan-jeg-ikke-love/19570961/",
-     "tid": "2026-12-29T15:41:20+00:00"
-    },
-    {
-     "tittel": "Ville fengsle siktet en uke før drapet",
-     "lenke": "https://www.tv2.no/nyheter/ville-fengsle-siktet-en-uke-for-drapet/19571411/",
-     "tid": "2026-12-29T14:15:18+00:00"
-    },
-    {
-     "tittel": "Satellittbilder viser ødeleggelsene",
-     "lenke": "https://www.tv2.no/nyheter/satellittbilder-viser-odeleggelsene/19570504/",
-     "tid": "2026-12-29T13:22:07+00:00"
-    },
-    {
-     "tittel": "Ikke enighet i barnehagestreiken",
-     "lenke": "https://www.tv2.no/nyheter/ikke-enighet-i-barnehagestreiken/19571078/",
-     "tid": "2026-12-29T11:56:33+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Her røper han en hemmelighet fra scenen",
+     "lenke": "https://www.fremover.no/her-roper-han-en-hemmelighet-fra-scenen/s/80-17-48461",
+     "tid": "2026-12-29T23:01:00+00:00"
+    },
+    {
+     "tittel": "Har fått nye tall: Klar advarsel til Statnett",
+     "lenke": "https://www.fremover.no/har-fatt-nye-tall-klar-advarsel-til-statnett/s/80-17-48302",
+     "tid": "2026-12-29T20:00:26+00:00"
+    },
     {
      "tittel": "Hildegunn (48) : – Dette er favorittene",
      "lenke": "https://www.fremover.no/hildegunn-48-dette-er-favorittene/s/80-17-48434",
@@ -195,16 +205,6 @@
      "tittel": "Krever bråstopp for flyktningboliger i ABS: – Definitivt ikke det vi har sett for oss",
      "lenke": "https://www.fremover.no/krever-brastopp-for-flyktningboliger-i-abs-definitivt-ikke-det-vi-har-sett-for-oss/s/80-17-48566",
      "tid": "2026-12-29T14:35:18+00:00"
-    },
-    {
-     "tittel": "Sesongvarsel: Slik blir vinteren",
-     "lenke": "https://www.fremover.no/sesongvarsel-slik-blir-vinteren/s/80-17-48542",
-     "tid": "2026-12-29T13:56:18+00:00"
-    },
-    {
-     "tittel": "Et felles ansvar for fremtiden",
-     "lenke": "https://www.fremover.no/et-felles-ansvar-for-fremtiden/o/80-17-48410",
-     "tid": "2026-12-29T12:05:15+00:00"
     }
    ]
   }
