@@ -1,8 +1,8 @@
 {
- "oppdatert": "2026-12-30T00:28:57.724499+00:00",
+ "oppdatert": "2026-12-30T07:51:12.203172+00:00",
  "vaer": {
-  "temp": 1,
-  "vind": 3,
+  "temp": 0,
+  "vind": 4,
   "symbol": "cloudy",
   "tekst": "Skyet",
   "dager": [
@@ -15,8 +15,8 @@
    {
     "dato": "2027-01-01",
     "temp": -2,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2027-01-02",
@@ -37,40 +37,50 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Åpner opp etter kidnappingen av moren: – Det er nådeløst",
-     "lenke": "https://www.vg.no/nyheter/i/WmqVXk/aapner-opp-etter-kidnappingen-av-moren-det-er-naadeloest?utm_medium=rss",
-     "tid": "2026-12-29T23:54:40+00:00"
+     "tittel": "«Jeg ble fortalt at jeg ikke hadde noe valg»",
+     "lenke": "https://www.vg.no/nyheter/i/KLy51G/harvey-weinstein-assistenten-fikk-sin-revansje-etter-russell-brand-dommen?utm_medium=rss",
+     "tid": "2026-12-30T07:36:58+00:00"
     },
     {
-     "tittel": "Dekker rystet superstjernen Littler: – Forventet mer av meg selv",
-     "lenke": "https://www.vg.no/sport/i/oM6qXa/dekker-rystet-superstjernen-littler-situasjon-han-ikke-vil-vaere-i?utm_medium=rss",
-     "tid": "2026-12-29T22:57:13+00:00"
+     "tittel": "Sprintboom venter Formel 1-stjernene – dette må du vite om 2027-sesongen",
+     "lenke": "https://www.vg.no/sport/i/z0rme4/formel-1-2027-datoer-sprintloep-nye-regler-og-foerere?utm_medium=rss",
+     "tid": "2026-12-30T07:27:10+00:00"
     },
     {
-     "tittel": "Benfica vant storkamp mot rivalen - Schjelderup målløs",
-     "lenke": "https://www.vg.no/sport/i/Lo1V24/lisboa-derby-schjelderup-og-benfica-slo-sporting-cp?utm_medium=rss",
-     "tid": "2026-12-29T22:46:19+00:00"
+     "tittel": "Kaos på Gardermoen: – Kø fra alle mulige steder",
+     "lenke": "https://www.vg.no/nyheter/i/6Pk2dO/kaotisk-paa-gardermoen-folk-har-staatt-nesten-en-time-i-koe?utm_medium=rss",
+     "tid": "2026-12-30T07:26:34+00:00"
     },
     {
-     "tittel": "Everton rystet Manchester City: Kledde av Haaland",
-     "lenke": "https://www.vg.no/sport/i/aGWVX2/haaland-scoret-ikke-i-sin-kamp-nummer-150-i-premier-league?utm_medium=rss",
-     "tid": "2026-12-29T22:08:32+00:00"
+     "tittel": "Siste savnede funnet død etter bygningskollaps i Tyskland – totalt åtte døde",
+     "lenke": "https://www.vg.no/nyheter/i/vkOLyV/leverkusen-den-siste-savnede-er-hentet-ut-etter-boligblokk-kollaps?utm_medium=rss",
+     "tid": "2026-12-30T07:11:17+00:00"
     },
     {
-     "tittel": "Marmoush slo tilbake etter managerkritikk – uavgjort mot Brighton",
-     "lenke": "https://www.vg.no/sport/i/7P5rbW/marmoush-slo-tilbake-etter-managerkritikk-uavgjort-mot-brighton?utm_medium=rss",
-     "tid": "2026-12-29T21:21:31+00:00"
+     "tittel": "19-åring tiltalt etter telefonsvindel mot advokat Arvid Sjødin",
+     "lenke": "https://www.vg.no/nyheter/i/8PB271/19-aaring-tiltalt-etter-telefonsvindel-mot-advokat-arvid-sjoedin?utm_medium=rss",
+     "tid": "2026-12-30T06:30:04+00:00"
     },
     {
-     "tittel": "Den norske ambassadøren til Cuba: – Folk har mer enn nok med å få ting til å gå rundt",
-     "lenke": "https://www.vg.no/nyheter/i/R1yV1J/den-norske-ambassadoeren-til-cuba-folk-har-mer-enn-nok-med-aa-faa-ting-til-aa-gaa-rundt?utm_medium=rss",
-     "tid": "2026-12-29T21:16:50+00:00"
+     "tittel": "Nytt norsk tap i U20-VM i ishockey – nå venter skjebnekamp",
+     "lenke": "https://www.vg.no/sport/i/9BE2XE/u20-vm-ishockey-norge-tapte-1-7-for-canada?utm_medium=rss",
+     "tid": "2026-12-30T06:13:34+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Mann funnet etter omfattende leteaksjon",
+     "lenke": "https://www.an.no/har-startet-omfattende-leteaksjon-etter-mann-i-30-arene/s/80-4-96931",
+     "tid": "2026-12-30T03:27:15+00:00"
+    },
+    {
+     "tittel": "Brann i bygning i Bodø",
+     "lenke": "https://www.an.no/brann-i-bygning-i-bodo/s/80-4-96914",
+     "tid": "2026-12-30T00:33:45+00:00"
+    },
     {
      "tittel": "Rakel (42) hadde helt andre planer – så ble hun sjef i hjembyen",
      "lenke": "https://www.an.no/rakel-42-hadde-helt-andre-planer-sa-ble-hun-sjef-i-hjembyen/f/80-4-88022",
@@ -90,22 +100,32 @@
      "tittel": "Dette mener Studio Glimt er årets øyeblikk",
      "lenke": "https://www.an.no/dette-mener-studio-glimt-er-arets-oyeblikk/s/80-4-90283",
      "tid": "2026-12-29T20:58:17+00:00"
-    },
-    {
-     "tittel": "Mister tusenvis av unge i nord: – For få nye jobber",
-     "lenke": "https://www.an.no/mister-tusenvis-av-unge-i-nord-for-fa-nye-jobber/s/80-4-95534",
-     "tid": "2026-12-29T19:52:03+00:00"
-    },
-    {
-     "tittel": "Bookingsystemet til bodørestaurant hacket – flere hundre gjester kan være utsatt for svindelforsøk",
-     "lenke": "https://www.an.no/bookingsystemet-til-bodorestaurant-hacket-flere-hundre-gjester-kan-vare-utsatt-for-svindelforsok/s/80-4-96881",
-     "tid": "2026-12-29T18:35:12+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
+     "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
+     "tid": "2026-12-30T05:37:52+00:00"
+    },
+    {
+     "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+     "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+     "tid": "2026-12-30T04:50:27+00:00"
+    },
+    {
+     "tittel": "Storm (17) pendlar med heile familien til Tyskland: – Ein ofrar jo mykje",
+     "lenke": "https://www.nrk.no/artikkel/storm-17-pendlar-med-heile-familien-til-tyskland-ein-ofrar-jo-mykje-1534025",
+     "tid": "2026-12-30T04:17:23+00:00"
+    },
+    {
+     "tittel": "Angrep mot Ukraina kort tid før våpenhvile",
+     "lenke": "https://www.nrk.no/artikkel/angrep-mot-ukraina-kort-tid-for-vapenhvile-1537205",
+     "tid": "2026-12-30T00:31:00+00:00"
+    },
     {
      "tittel": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
      "lenke": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
@@ -115,32 +135,22 @@
      "tittel": "Frustrert Haaland fikk drakten revet i stykker: – Han er noe for seg selv",
      "lenke": "https://www.nrk.no/artikkel/frustrert-haaland-fikk-drakten-revet-i-stykker-han-er-noe-for-seg-selv-1537200",
      "tid": "2026-12-29T22:08:03+00:00"
-    },
-    {
-     "tittel": "Kan Trump velte det cubanske regimet?",
-     "lenke": "https://www.nrk.no/artikkel/kan-trump-velte-det-cubanske-regimet-1537190",
-     "tid": "2026-12-29T21:40:37+00:00"
-    },
-    {
-     "tittel": "Slik gjorde Magnus Carlsen sjakk til «big business»",
-     "lenke": "https://www.nrk.no/artikkel/slik-gjorde-magnus-carlsen-sjakk-til-big-business-1535902",
-     "tid": "2026-12-29T21:26:24+00:00"
-    },
-    {
-     "tittel": "Draumeferien kan fort by på overraskingar",
-     "lenke": "https://www.nrk.no/artikkel/draumeferien-kan-fort-by-pa-overraskingar-1536108",
-     "tid": "2026-12-29T19:36:48+00:00"
-    },
-    {
-     "tittel": "150 personar evakuerte frå hotell etter propanbrann",
-     "lenke": "https://www.nrk.no/artikkel/150-personar-evakuerte-fra-hotell-etter-propanbrann-1537199",
-     "tid": "2026-12-29T19:19:22+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Spår knusende varmerekorder: – Suverent",
+     "lenke": "https://www.tv2.no/nyheter/spar-knusende-varmerekorder-suverent/19570636/",
+     "tid": "2026-12-30T05:22:31+00:00"
+    },
+    {
+     "tittel": "Trump: – USAs tålmodighet med Cuba er ikke uendelig",
+     "lenke": "https://www.tv2.no/nyheter/trump-usas-talmodighet-med-cuba-er-ikke-uendelig/19572438/",
+     "tid": "2026-12-30T02:19:11+00:00"
+    },
     {
      "tittel": "– Har brukt militære fly for å bombe lekefly",
      "lenke": "https://www.tv2.no/nyheter/har-brukt-militaere-fly-for-a-bombe-lekefly/19571087/",
@@ -160,22 +170,17 @@
      "tittel": "– Helt hodeløst",
      "lenke": "https://www.tv2.no/nyheter/helt-hodelost/19570675/",
      "tid": "2026-12-29T19:51:49+00:00"
-    },
-    {
-     "tittel": "Våknet av gryteklut med butangass over munnen",
-     "lenke": "https://www.tv2.no/nyheter/vaknet-av-gryteklut-med-butangass-over-munnen/19568757/",
-     "tid": "2026-12-29T16:21:10+00:00"
-    },
-    {
-     "tittel": "«Rødt mareritt»: Verste siden 1948",
-     "lenke": "https://www.tv2.no/nyheter/rodt-mareritt-verste-siden-1948/19565450/",
-     "tid": "2026-12-29T15:41:43+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Marius om sjokkoppsigelsen: – Gir oss utfordringer",
+     "lenke": "https://www.fremover.no/marius-om-sjokkoppsigelsen-gir-oss-utfordringer/s/80-17-48353",
+     "tid": "2026-12-30T04:00:00+00:00"
+    },
     {
      "tittel": "Her røper han en hemmelighet fra scenen",
      "lenke": "https://www.fremover.no/her-roper-han-en-hemmelighet-fra-scenen/s/80-17-48461",
@@ -200,11 +205,6 @@
      "tittel": "Seks elgpåkjørsler på få timer – politiet ber bilister være ekstra oppmerksomme",
      "lenke": "https://www.fremover.no/seks-elgpakjorsler-pa-fa-timer-politiet-ber-bilister-vare-ekstra-oppmerksomme/s/80-17-48584",
      "tid": "2026-12-29T16:29:49+00:00"
-    },
-    {
-     "tittel": "Krever bråstopp for flyktningboliger i ABS: – Definitivt ikke det vi har sett for oss",
-     "lenke": "https://www.fremover.no/krever-brastopp-for-flyktningboliger-i-abs-definitivt-ikke-det-vi-har-sett-for-oss/s/80-17-48566",
-     "tid": "2026-12-29T14:35:18+00:00"
     }
    ]
   }
