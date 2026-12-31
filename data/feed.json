@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-31T02:33:22.744821+00:00",
+ "oppdatert": "2026-12-31T10:38:49.967015+00:00",
  "vaer": {
-  "temp": -1,
+  "temp": -2,
   "vind": 7,
-  "symbol": "clearsky",
-  "tekst": "Klarvær",
+  "symbol": "partlycloudy",
+  "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2027-01-01",
-    "temp": -2,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "temp": -1,
+    "symbol": "fair",
+    "tekst": "Lettskyet"
    },
    {
     "dato": "2027-01-02",
-    "temp": -3,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": -2,
+    "symbol": "fair",
+    "tekst": "Lettskyet"
    },
    {
     "dato": "2027-01-03",
@@ -26,9 +26,9 @@
    },
    {
     "dato": "2027-01-04",
-    "temp": -1,
-    "symbol": "snow",
-    "tekst": "Snø"
+    "temp": -3,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    }
   ]
  },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Scott Caan: – Skulle ønske pappa fikk se den",
-     "lenke": "https://www.vg.no/rampelys/i/nLAXVa/the-further-mis-adventures-of-cliff-booth-skulle-oenske-pappa-fikk-se-den?utm_medium=rss",
-     "tid": "2026-12-31T01:57:41+00:00"
+     "tittel": "– Hver konge er redd for at han ikke er like god som pappa",
+     "lenke": "https://www.vg.no/rampelys/i/r8WwJK/kong-haakon-viii-skal-holde-sin-foerste-nyttaarstale?utm_medium=rss",
+     "tid": "2026-12-31T09:47:15+00:00"
     },
     {
-     "tittel": "Trondheim: Flere biler brant ved bilforretning",
-     "lenke": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
-     "tid": "2026-12-31T00:04:35+00:00"
+     "tittel": "Værkaos i Tour de Ski – hasteinnkaller til møte",
+     "lenke": "https://www.vg.no/sport/i/8PBner/tour-de-ski-verre-enn-verre-for-johannes-hoesflot-klaebo-og-de-andre?utm_medium=rss",
+     "tid": "2026-12-31T09:14:25+00:00"
     },
     {
-     "tittel": "Norsk par strandet på Cuba: – Ingen hjelp å få",
-     "lenke": "https://www.vg.no/nyheter/i/Vx1Vkr/norskt-par-fast-paa-cuba-etter-amerikansk-angrep?utm_medium=rss",
-     "tid": "2026-12-30T23:51:00+00:00"
+     "tittel": "Beboer i 90-årene kritisk skadet etter voldshendelse på sykehjem i Bergen",
+     "lenke": "https://www.vg.no/nyheter/i/3B6vrX/beboer-i-90-aarene-kritisk-skadet-etter-voldshendelse-paa-sykehjem-i-bergen?utm_medium=rss",
+     "tid": "2026-12-31T08:42:50+00:00"
     },
     {
-     "tittel": "Eksplosjon hørt i Saudi-Arabias hovedstad",
-     "lenke": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
-     "tid": "2026-12-30T23:19:46+00:00"
+     "tittel": "Vinmonopolet ligger an til å selge tre millioner liter mindre i år",
+     "lenke": "https://www.vg.no/nyheter/i/0v451o/vinmonopolet-svekket-kjoepekraft-kan-ha-truffet-salget?utm_medium=rss",
+     "tid": "2026-12-31T08:17:14+00:00"
     },
     {
-     "tittel": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
-     "lenke": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
-     "tid": "2026-12-30T22:17:44+00:00"
+     "tittel": "Lastebil kjørte ut: – Fryktelig glatt",
+     "lenke": "https://www.vg.no/nyheter/i/dJmyAJ/lastebil-kjoerte-ut-fryktelig-glatt?utm_medium=rss",
+     "tid": "2026-12-31T07:48:27+00:00"
     },
     {
-     "tittel": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
-     "lenke": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
-     "tid": "2026-12-30T21:45:51+00:00"
+     "tittel": "Over 20 døde i bussulykke i Tyrkia",
+     "lenke": "https://www.vg.no/nyheter/i/bkzEPe/over-20-doede-i-bussulykke-i-tyrkia?utm_medium=rss",
+     "tid": "2026-12-31T07:04:46+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Celina (24) snudde en tøff barndom til sin styrke: – Jeg har vært borti verre",
-     "lenke": "https://www.an.no/celina-24-snudde-en-toff-barndom-til-sin-styrke-jeg-har-vart-borti-verre/f/80-4-65276",
-     "tid": "2026-12-30T23:05:00+00:00"
+     "tittel": "Nå øker parkeringsbøtene med over 20 prosent",
+     "lenke": "https://www.an.no/na-oker-parkeringsbotene-med-over-20-prosent/s/80-4-97357",
+     "tid": "2026-12-31T10:00:56+00:00"
     },
     {
-     "tittel": "Varmere somre, våtere vintre og mer ekstremvær – slik blir framtiden i Salten",
-     "lenke": "https://www.an.no/varmere-somre-vatere-vintre-og-mer-ekstremvar-slik-blir-framtiden-i-salten/s/80-4-82109",
-     "tid": "2026-12-30T23:01:00+00:00"
+     "tittel": "Vi har mye å se fram til",
+     "lenke": "https://www.an.no/vi-har-mye-a-se-fram-til/o/80-4-83441",
+     "tid": "2026-12-31T09:26:47+00:00"
     },
     {
-     "tittel": "Halvparten vil forby privat fyrverkeri – her er flere mot et forbud",
-     "lenke": "https://www.an.no/halvparten-vil-forby-privat-fyrverkeri-her-er-flere-mot-et-forbud/s/80-4-94277",
-     "tid": "2026-12-30T21:54:56+00:00"
+     "tittel": "Vestens manglende forståelse av religionens makt",
+     "lenke": "https://www.an.no/vestens-manglende-forstaelse-av-religionens-makt/o/80-4-97816",
+     "tid": "2026-12-31T09:22:14+00:00"
     },
     {
-     "tittel": "Fra nyttår blir dette helt vanlig",
-     "lenke": "https://www.an.no/fra-nyttar-blir-dette-helt-vanlig/s/80-4-97342",
-     "tid": "2026-12-30T20:58:12+00:00"
+     "tittel": "Kirken i dag",
+     "lenke": "https://www.an.no/kirken-i-dag/o/80-4-97813",
+     "tid": "2026-12-31T09:22:05+00:00"
     },
     {
-     "tittel": "Ung bodømann tiltalt for ran",
-     "lenke": "https://www.an.no/ung-bodomann-tiltalt-for-ran/s/80-4-97336",
-     "tid": "2026-12-30T19:56:44+00:00"
+     "tittel": "Julekonsert",
+     "lenke": "https://www.an.no/julekonsert/o/80-4-97789",
+     "tid": "2026-12-31T09:21:59+00:00"
     },
     {
-     "tittel": "Tvillingene Mats og Elias (21) satser sammen med ny bedrift: – Vi er absolutt ikke enige om alt",
-     "lenke": "https://www.an.no/tvillingene-mats-og-elias-21-satser-sammen-med-ny-bedrift-vi-er-absolutt-ikke-enige-om-alt/s/80-4-87170",
-     "tid": "2026-12-30T18:54:48+00:00"
+     "tittel": "Nyttårsforsett for Bodø og Salten",
+     "lenke": "https://www.an.no/nyttarsforsett-for-bodo-og-salten/o/80-4-97765",
+     "tid": "2026-12-31T09:21:50+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Biler brant ved bilforretning",
-     "lenke": "https://www.nrk.no/artikkel/biler-brant-ved-bilforretning-1537284",
-     "tid": "2026-12-31T00:16:30+00:00"
+     "tittel": "Jenny evakuerer hestane før rakettane smell",
+     "lenke": "https://www.nrk.no/artikkel/jenny-evakuerer-hestane-for-rakettane-smell-1537256",
+     "tid": "2026-12-31T10:24:46+00:00"
     },
     {
-     "tittel": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
-     "lenke": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
-     "tid": "2026-12-30T22:17:43+00:00"
+     "tittel": "Iran advarer USA: Mer klar for krig enn noensinne",
+     "lenke": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
+     "tid": "2026-12-31T09:11:45+00:00"
     },
     {
-     "tittel": "Dovrebana open att",
-     "lenke": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
-     "tid": "2026-12-30T21:18:33+00:00"
+     "tittel": "Alvorleg valdshending på sjukeheim i Bergen – kvinne kritisk skadd",
+     "lenke": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-kvinne-kritisk-skadd-1537301",
+     "tid": "2026-12-31T08:41:49+00:00"
     },
     {
-     "tittel": "Fikk oppdrettsanlegg til jul: – En stor sorg",
-     "lenke": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075",
-     "tid": "2026-12-30T21:20:58+00:00"
+     "tittel": "Er det slutt på «svenske tilstander»?",
+     "lenke": "https://www.nrk.no/artikkel/er-det-slutt-pa-svenske-tilstander-1537222",
+     "tid": "2026-12-31T08:35:52+00:00"
     },
     {
-     "tittel": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
-     "lenke": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
-     "tid": "2026-12-30T21:15:33+00:00"
+     "tittel": "Storbylegevaktene blir nedringt – KI får skylda",
+     "lenke": "https://www.nrk.no/artikkel/storbylegevaktene-blir-nedringt-ki-far-skylda-1536137",
+     "tid": "2026-12-31T07:19:05+00:00"
     },
     {
-     "tittel": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
-     "lenke": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265",
-     "tid": "2026-12-30T19:16:01+00:00"
+     "tittel": "Dette nyttårsforsettet kan gi deg bedre søvn: – Et fint triks",
+     "lenke": "https://www.nrk.no/artikkel/dette-nyttarsforsettet-kan-gi-deg-bedre-sovn-et-fint-triks-1535962",
+     "tid": "2026-12-31T07:18:49+00:00"
     }
    ]
   },
@@ -142,40 +142,60 @@
    "kilde": "TV 2",
    "saker": [
     {
+     "tittel": "Kvinne i 90-årene kritisk skadet etter voldshendelse på sykehjem i Bergen",
+     "lenke": "https://www.tv2.no/nyheter/kvinne-i-90-arene-kritisk-skadet-etter-voldshendelse-pa-sykehjem-i-bergen/19574482/",
+     "tid": "2026-12-31T08:44:50+00:00"
+    },
+    {
+     "tittel": "Én av seks husker ikke",
+     "lenke": "https://www.tv2.no/nyheter/en-av-seks-husker-ikke/19561594/",
+     "tid": "2026-12-31T08:17:46+00:00"
+    },
+    {
+     "tittel": "Svært glatte vegar – E39 har opna igjen etter trafikkuhell",
+     "lenke": "https://www.tv2.no/nyheter/svaert-glatte-vegar-e39-har-opna-igjen-etter-trafikkuhell/19574372/",
+     "tid": "2026-12-31T07:34:06+00:00"
+    },
+    {
+     "tittel": "Forskeren sperret opp øynene: – Gikk hjem og åpnet en flaske champagne",
+     "lenke": "https://www.tv2.no/nyheter/forskeren-sperret-opp-oynene-gikk-hjem-og-apnet-en-flaske-champagne/19573559/",
+     "tid": "2026-12-31T07:01:45+00:00"
+    },
+    {
+     "tittel": "Mange vil forby fyrverkeri: – Unngå å vere idiot",
+     "lenke": "https://www.tv2.no/nyheter/mange-vil-forby-fyrverkeri-unnga-a-vere-idiot/19545825/",
+     "tid": "2026-12-31T05:08:47+00:00"
+    },
+    {
      "tittel": "Castros datter: – De har øvd seg på dette i 60 år",
      "lenke": "https://www.tv2.no/nyheter/castros-datter-de-har-ovd-seg-pa-dette-i-60-ar/19572586/",
      "tid": "2026-12-30T23:20:55+00:00"
-    },
-    {
-     "tittel": "Metas KI-sjef legger seg flat – kalte mennesker tilbakestående",
-     "lenke": "https://www.tv2.no/nyheter/metas-ki-sjef-legger-seg-flat-kalte-mennesker-tilbakestaende/19573009/",
-     "tid": "2026-12-30T21:58:53+00:00"
-    },
-    {
-     "tittel": "– Det så jeg ikke komme",
-     "lenke": "https://www.tv2.no/nyheter/det-sa-jeg-ikke-komme-1/19555735/",
-     "tid": "2026-12-30T21:03:03+00:00"
-    },
-    {
-     "tittel": "Varsler ekstraordinære tiltak: – Situasjonen er alvorlig",
-     "lenke": "https://www.tv2.no/nyheter/varsler-ekstraordinaere-tiltak-situasjonen-er-alvorlig/19572603/",
-     "tid": "2026-12-30T19:31:39+00:00"
-    },
-    {
-     "tittel": "Ekspertene om Russland: – Råtner fra innsiden",
-     "lenke": "https://www.tv2.no/nyheter/ekspertene-om-russland-ratner-fra-innsiden/19572898/",
-     "tid": "2026-12-30T18:54:14+00:00"
-    },
-    {
-     "tittel": "Kim fordømmer USA – så svarer han om følelsene for Trump",
-     "lenke": "https://www.tv2.no/nyheter/kim-fordommer-usa-sa-svarer-han-om-folelsene-for-trump/19573389/",
-     "tid": "2026-12-30T18:32:31+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Full busskrangel i Bjerkvik: Anklager om\nrasisme og vold",
+     "lenke": "https://www.fremover.no/rystende-busskaos-i-bjerkvik-anklager-om-rasisme-og-vold/s/80-17-49268",
+     "tid": "2026-12-31T10:04:34+00:00"
+    },
+    {
+     "tittel": "ABS kan ikke settes på vent i tre år – eldreomsorgen trenger plassene nå!",
+     "lenke": "https://www.fremover.no/abs-kan-ikke-settes-pa-vent-i-tre-ar-eldreomsorgen-trenger-plassene-na/o/80-17-48902",
+     "tid": "2026-12-31T10:02:02+00:00"
+    },
+    {
+     "tittel": "Sjåføren mister besinnelsen",
+     "lenke": "https://www.fremover.no/sjaforen-mister-besinnelsen/v/80-17-49301",
+     "tid": "2026-12-31T09:48:31+00:00"
+    },
+    {
+     "tittel": "Ofoten blir værvinner på nyttårsaften: – Bare bli akkurat der dere er",
+     "lenke": "https://www.fremover.no/ofoten-blir-varvinner-pa-nyttarsaften-bare-bli-akkurat-der-dere-er/s/80-17-48623",
+     "tid": "2026-12-31T04:00:00+00:00"
+    },
     {
      "tittel": "Valgte Narvik foran Tromsø",
      "lenke": "https://www.fremover.no/valgte-narvik-foran-tromso/s/80-17-45064",
@@ -185,26 +205,6 @@
      "tittel": "– Folk tar ferie for å kunne bidra",
      "lenke": "https://www.fremover.no/folk-tar-ferie-for-a-kunne-bidra/s/80-17-49070",
      "tid": "2026-12-30T21:47:41+00:00"
-    },
-    {
-     "tittel": "Har startet spleis for Casper: – Vi kjente på et behov for å hjelpe til",
-     "lenke": "https://www.fremover.no/har-startet-spleis-for-casper-vi-kjente-pa-et-behov-for-a-hjelpe-til/s/80-17-49214",
-     "tid": "2026-12-30T20:59:20+00:00"
-    },
-    {
-     "tittel": "– Vi la ikke ned ABS for at det manglet eldre",
-     "lenke": "https://www.fremover.no/vi-la-ikke-ned-abs-for-at-det-manglet-eldre/s/80-17-48863",
-     "tid": "2026-12-30T18:09:36+00:00"
-    },
-    {
-     "tittel": "Stemningen nådde nye høyder: Disse var på Romjulsjazzen",
-     "lenke": "https://www.fremover.no/stemningen-nadde-nye-hoyder-disse-var-pa-romjulsjazzen/g/80-17-48908",
-     "tid": "2026-12-30T13:49:51+00:00"
-    },
-    {
-     "tittel": "Knuste dør på Nav: Påsatt håndjern og satt i arresten",
-     "lenke": "https://www.fremover.no/full-utrykning-til-nav-i-narvik-knuser-ting/s/80-17-48923",
-     "tid": "2026-12-30T12:47:42+00:00"
     }
    ]
   }
