@@ -1,10 +1,10 @@
 {
- "oppdatert": "2026-12-30T22:00:04.161178+00:00",
+ "oppdatert": "2026-12-31T02:33:22.744821+00:00",
  "vaer": {
-  "temp": 0,
-  "vind": 5,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "temp": -1,
+  "vind": 7,
+  "symbol": "clearsky",
+  "tekst": "Klarvær",
   "dager": [
    {
     "dato": "2027-01-01",
@@ -37,40 +37,50 @@
    "kilde": "VG",
    "saker": [
     {
+     "tittel": "Scott Caan: – Skulle ønske pappa fikk se den",
+     "lenke": "https://www.vg.no/rampelys/i/nLAXVa/the-further-mis-adventures-of-cliff-booth-skulle-oenske-pappa-fikk-se-den?utm_medium=rss",
+     "tid": "2026-12-31T01:57:41+00:00"
+    },
+    {
+     "tittel": "Trondheim: Flere biler brant ved bilforretning",
+     "lenke": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
+     "tid": "2026-12-31T00:04:35+00:00"
+    },
+    {
+     "tittel": "Norsk par strandet på Cuba: – Ingen hjelp å få",
+     "lenke": "https://www.vg.no/nyheter/i/Vx1Vkr/norskt-par-fast-paa-cuba-etter-amerikansk-angrep?utm_medium=rss",
+     "tid": "2026-12-30T23:51:00+00:00"
+    },
+    {
+     "tittel": "Eksplosjon hørt i Saudi-Arabias hovedstad",
+     "lenke": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
+     "tid": "2026-12-30T23:19:46+00:00"
+    },
+    {
+     "tittel": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
+     "lenke": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
+     "tid": "2026-12-30T22:17:44+00:00"
+    },
+    {
      "tittel": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
      "lenke": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
      "tid": "2026-12-30T21:45:51+00:00"
-    },
-    {
-     "tittel": "Nytt tap for U20-landslaget i VM – må spille nedrykkskamp",
-     "lenke": "https://www.vg.no/sport/i/GPQpjq/nytt-tap-for-u20-landslaget-i-vm-maa-spille-nedrykkskamp?utm_medium=rss",
-     "tid": "2026-12-30T21:38:25+00:00"
-    },
-    {
-     "tittel": "Arsenal vendte til seier mot Fulham – fikk større luke på tabelltopp",
-     "lenke": "https://www.vg.no/sport/i/53n1LW/arsenal-vendte-til-seier-mot-fulham-fikk-stoerre-luke-paa-tabelltopp?utm_medium=rss",
-     "tid": "2026-12-30T21:22:39+00:00"
-    },
-    {
-     "tittel": "Straffesituasjon skaper reaksjoner i ny United-seier: – Teatralsk",
-     "lenke": "https://www.vg.no/sport/i/R1ykG5/manchester-united-sunderland-2-0?utm_medium=rss",
-     "tid": "2026-12-30T21:22:23+00:00"
-    },
-    {
-     "tittel": "Russland sier at våpenhvilen er trådt i kraft",
-     "lenke": "https://www.vg.no/nyheter/i/z0raMw/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss",
-     "tid": "2026-12-30T21:11:04+00:00"
-    },
-    {
-     "tittel": "Dovrebanen stengt: 800 passasjerer rammet",
-     "lenke": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
-     "tid": "2026-12-30T20:51:57+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Celina (24) snudde en tøff barndom til sin styrke: – Jeg har vært borti verre",
+     "lenke": "https://www.an.no/celina-24-snudde-en-toff-barndom-til-sin-styrke-jeg-har-vart-borti-verre/f/80-4-65276",
+     "tid": "2026-12-30T23:05:00+00:00"
+    },
+    {
+     "tittel": "Varmere somre, våtere vintre og mer ekstremvær – slik blir framtiden i Salten",
+     "lenke": "https://www.an.no/varmere-somre-vatere-vintre-og-mer-ekstremvar-slik-blir-framtiden-i-salten/s/80-4-82109",
+     "tid": "2026-12-30T23:01:00+00:00"
+    },
     {
      "tittel": "Halvparten vil forby privat fyrverkeri – her er flere mot et forbud",
      "lenke": "https://www.an.no/halvparten-vil-forby-privat-fyrverkeri-her-er-flere-mot-et-forbud/s/80-4-94277",
@@ -90,16 +100,6 @@
      "tittel": "Tvillingene Mats og Elias (21) satser sammen med ny bedrift: – Vi er absolutt ikke enige om alt",
      "lenke": "https://www.an.no/tvillingene-mats-og-elias-21-satser-sammen-med-ny-bedrift-vi-er-absolutt-ikke-enige-om-alt/s/80-4-87170",
      "tid": "2026-12-30T18:54:48+00:00"
-    },
-    {
-     "tittel": "Flere hundre er uten mobil og internett",
-     "lenke": "https://www.an.no/flere-hundre-er-uten-mobil-og-internett/s/80-4-97759",
-     "tid": "2026-12-30T18:03:53+00:00"
-    },
-    {
-     "tittel": "Da Therese skulle stenge kjente hun plutselig røyklukt: – Har ingen forklaring på hva det kan være",
-     "lenke": "https://www.an.no/da-therese-skulle-stenge-kjente-hun-plutselig-royklukt-har-ingen-forklaring-pa-hva-det-kan-vare/f/80-4-86852",
-     "tid": "2026-12-30T16:32:14+00:00"
     }
    ]
   },
@@ -107,8 +107,18 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Dovrebana stengt mellom Lillehammer og Moelv",
-     "lenke": "https://www.nrk.no/artikkel/dovrebana-stengt-mellom-lillehammer-og-moelv-1537283",
+     "tittel": "Biler brant ved bilforretning",
+     "lenke": "https://www.nrk.no/artikkel/biler-brant-ved-bilforretning-1537284",
+     "tid": "2026-12-31T00:16:30+00:00"
+    },
+    {
+     "tittel": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+     "lenke": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
+     "tid": "2026-12-30T22:17:43+00:00"
+    },
+    {
+     "tittel": "Dovrebana open att",
+     "lenke": "https://www.nrk.no/artikkel/dovrebana-open-att-1537283",
      "tid": "2026-12-30T21:18:33+00:00"
     },
     {
@@ -125,22 +135,27 @@
      "tittel": "Ukrainske Anastasiia rapporterer fra telt i egen stue: – Det er bisart",
      "lenke": "https://www.nrk.no/artikkel/ukrainske-anastasiia-rapporterer-fra-telt-i-egen-stue-det-er-bisart-1537265",
      "tid": "2026-12-30T19:16:01+00:00"
-    },
-    {
-     "tittel": "Bråk i VM-finalen: – Det er en kjempeskandale",
-     "lenke": "https://www.nrk.no/artikkel/brak-i-vm-finalen-det-er-en-kjempeskandale-1537275",
-     "tid": "2026-12-30T18:58:42+00:00"
-    },
-    {
-     "tittel": "Stranda kval i Øygarden – har slite seg",
-     "lenke": "https://www.nrk.no/artikkel/stranda-kval-i-oygarden-har-slite-seg-1537269",
-     "tid": "2026-12-30T17:10:09+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Castros datter: – De har øvd seg på dette i 60 år",
+     "lenke": "https://www.tv2.no/nyheter/castros-datter-de-har-ovd-seg-pa-dette-i-60-ar/19572586/",
+     "tid": "2026-12-30T23:20:55+00:00"
+    },
+    {
+     "tittel": "Metas KI-sjef legger seg flat – kalte mennesker tilbakestående",
+     "lenke": "https://www.tv2.no/nyheter/metas-ki-sjef-legger-seg-flat-kalte-mennesker-tilbakestaende/19573009/",
+     "tid": "2026-12-30T21:58:53+00:00"
+    },
+    {
+     "tittel": "– Det så jeg ikke komme",
+     "lenke": "https://www.tv2.no/nyheter/det-sa-jeg-ikke-komme-1/19555735/",
+     "tid": "2026-12-30T21:03:03+00:00"
+    },
     {
      "tittel": "Varsler ekstraordinære tiltak: – Situasjonen er alvorlig",
      "lenke": "https://www.tv2.no/nyheter/varsler-ekstraordinaere-tiltak-situasjonen-er-alvorlig/19572603/",
@@ -155,27 +170,17 @@
      "tittel": "Kim fordømmer USA – så svarer han om følelsene for Trump",
      "lenke": "https://www.tv2.no/nyheter/kim-fordommer-usa-sa-svarer-han-om-folelsene-for-trump/19573389/",
      "tid": "2026-12-30T18:32:31+00:00"
-    },
-    {
-     "tittel": "– Det er noen skremmende trekk nå",
-     "lenke": "https://www.tv2.no/nyheter/det-er-noen-skremmende-trekk-na/19573771/",
-     "tid": "2026-12-30T17:03:48+00:00"
-    },
-    {
-     "tittel": "Jan (74) har sett utviklingen i over 30 år: – Aldri vært verre",
-     "lenke": "https://www.tv2.no/nyheter/jan-74-har-sett-utviklingen-i-over-30-ar-aldri-vaert-verre/19571255/",
-     "tid": "2026-12-30T15:56:41+00:00"
-    },
-    {
-     "tittel": "Gutt (16) død etter skiulykke",
-     "lenke": "https://www.tv2.no/nyheter/gutt-16-dod-etter-skiulykke/19573284/",
-     "tid": "2026-12-30T14:36:55+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Valgte Narvik foran Tromsø",
+     "lenke": "https://www.fremover.no/valgte-narvik-foran-tromso/s/80-17-45064",
+     "tid": "2026-12-30T23:01:00+00:00"
+    },
     {
      "tittel": "– Folk tar ferie for å kunne bidra",
      "lenke": "https://www.fremover.no/folk-tar-ferie-for-a-kunne-bidra/s/80-17-49070",
@@ -200,11 +205,6 @@
      "tittel": "Knuste dør på Nav: Påsatt håndjern og satt i arresten",
      "lenke": "https://www.fremover.no/full-utrykning-til-nav-i-narvik-knuser-ting/s/80-17-48923",
      "tid": "2026-12-30T12:47:42+00:00"
-    },
-    {
-     "tittel": "Hjæm te nord- del 2",
-     "lenke": "https://www.fremover.no/hjam-te-nord-del-2/o/80-17-48581",
-     "tid": "2026-12-30T12:06:03+00:00"
     }
    ]
   }
