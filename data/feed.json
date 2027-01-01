@@ -1,22 +1,22 @@
 {
- "oppdatert": "2026-12-31T18:38:42.221775+00:00",
+ "oppdatert": "2027-01-01T00:22:30.771864+00:00",
  "vaer": {
   "temp": 0,
-  "vind": 9,
+  "vind": 8,
   "symbol": "partlycloudy",
   "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2027-01-02",
-    "temp": -2,
+    "temp": -3,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-03",
-    "temp": -3,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": -4,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-04",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Kong Haakon taler til folket",
-     "lenke": "https://www.vg.no/rampelys/i/kM32Bv/kong-haakon-viii-holder-sin-foerste-nyttaarstale-som-norges-konge?utm_medium=rss",
-     "tid": "2026-12-31T18:29:08+00:00"
+     "tittel": "Her hyller Tromsø kong Harald",
+     "lenke": "https://www.vg.no/rampelys/i/R1yvL8/fjellsiden-i-tromsoe-er-brennende-h8-i-stedet-for-brennende-h5?utm_medium=rss",
+     "tid": "2026-12-31T22:43:51+00:00"
     },
     {
-     "tittel": "Marius Lindvik imponerte i Garmisch – samtlige norske klare for nyttårshopprennet",
-     "lenke": "https://www.vg.no/sport/i/KLpdKe/marius-lindvik-imponerte-i-garmisch-samtlige-norske-klare-for-nyttaarshopprennet?utm_medium=rss",
-     "tid": "2026-12-31T16:58:39+00:00"
+     "tittel": "Gutt alvorlig skadd i beltevogn-påkjørsel",
+     "lenke": "https://www.vg.no/nyheter/i/kM32kA/gutt-paakjoert-av-beltevogn-i-buskrud?utm_medium=rss",
+     "tid": "2026-12-31T22:21:03+00:00"
     },
     {
-     "tittel": "Dommerpanel: Manchester United skulle aldri hatt straffe mot Arsenal",
-     "lenke": "https://www.vg.no/sport/i/kM32Pa/dommerpanel-manchester-united-skulle-aldri-hatt-straffe-mot-arsenal?utm_medium=rss",
-     "tid": "2026-12-31T16:56:07+00:00"
+     "tittel": "Klæbo og Iversen på tour: Stiller med egen privatsjåfør",
+     "lenke": "https://www.vg.no/sport/i/Oy3wXw/groetting-om-klaebo-og-iversen-primadonnaer-begge-to?utm_medium=rss",
+     "tid": "2026-12-31T21:26:32+00:00"
     },
     {
-     "tittel": "Trondheim sentrum: – Skyter fyrverkeri i flere retninger",
-     "lenke": "https://www.vg.no/nyheter/i/dJm6QO/trondheim-sentrum-skyter-fyrverkeri-i-flere-retninger?utm_medium=rss",
-     "tid": "2026-12-31T16:52:57+00:00"
+     "tittel": "Fyll og fyrverkeri: – Ungdom skyter mot biler, bygg og hverandre",
+     "lenke": "https://www.vg.no/nyheter/i/dJm6Wj/fyrverkeritroebbel-flere-steder-i-landet?utm_medium=rss",
+     "tid": "2026-12-31T20:37:29+00:00"
     },
     {
-     "tittel": "Gutten som overlevde",
-     "lenke": "https://www.vg.no/nyheter/i/Oy3qvb/krigen-i-gaza-gutten-som-overlevde?utm_medium=rss",
-     "tid": "2026-12-31T16:52:12+00:00"
+     "tittel": "Kjendisene tar farvel med 2026: Isabelle Eriksen håper på en bedre start enn slutt på året",
+     "lenke": "https://www.vg.no/rampelys/i/M51zmr/kjendisene-tar-farvel-med-2026-isabelle-eriksen-haaper-paa-en-bedre-start-enn-slutt-paa-aaret?utm_medium=rss",
+     "tid": "2026-12-31T20:16:47+00:00"
     },
     {
-     "tittel": "Meta-topp beklager etter lekket lydopptak",
-     "lenke": "https://www.vg.no/nyheter/i/aGWgeA/meta-topp-beklager-etter-lekket-lydopptak?utm_medium=rss",
-     "tid": "2026-12-31T16:49:21+00:00"
+     "tittel": "Slik unngår du å starte 2027 med bakrussmell",
+     "lenke": "https://www.vg.no/forbruker/i/KLpd74/slik-kan-du-faa-en-mildere-nyttaarsdag?utm_medium=rss",
+     "tid": "2026-12-31T20:04:53+00:00"
     }
    ]
   },
@@ -72,40 +72,55 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Varsler søksmål mot både kommunen og fylkeskommunen",
-     "lenke": "https://www.an.no/varsler-soksmal-mot-bade-kommunen-og-fylkeskommunen/s/80-4-97363",
-     "tid": "2026-12-31T18:01:32+00:00"
+     "tittel": "Rykket til melding om brann på Mørkved",
+     "lenke": "https://www.an.no/rykker-til-melding-om-brann-pa-morkved/s/80-4-98266",
+     "tid": "2026-12-31T23:30:47+00:00"
     },
     {
-     "tittel": "Krever at ny rektor har sikkerhetsklarering på nivå «hemmelig»: – Skeptisk",
-     "lenke": "https://www.an.no/krever-at-ny-rektor-har-sikkerhetsklarering-pa-niva-hemmelig-skeptisk/s/80-4-97726",
-     "tid": "2026-12-31T17:17:23+00:00"
+     "tittel": "Lyng og gressbrann ved Bratten",
+     "lenke": "https://www.an.no/lyng-og-gressbrann-ved-bratten/s/80-4-98263",
+     "tid": "2026-12-31T23:24:01+00:00"
     },
     {
-     "tittel": "Rykket ut til brann i bolig",
-     "lenke": "https://www.an.no/rykker-ut-til-brann-i-bolig/s/80-4-98002",
-     "tid": "2026-12-31T16:08:18+00:00"
+     "tittel": "Kristin (60) sa opp sjefsjobb – nå tar hun sats med eget selskap",
+     "lenke": "https://www.an.no/kristin-60-sa-opp-sjefsjobb-na-tar-hun-sats-med-eget-selskap/s/80-4-92569",
+     "tid": "2026-12-31T23:05:00+00:00"
     },
     {
-     "tittel": "Årets tre beste album fra Nordlands-artister",
-     "lenke": "https://www.an.no/arets-tre-beste-album-fra-nordlands-artister/s/80-4-91300",
-     "tid": "2026-12-31T16:02:34+00:00"
+     "tittel": "Bjørn Tore (22) kjøper blomster til kompisene sine: – Den genuine samtalen mellom menn er det altfor lite av",
+     "lenke": "https://www.an.no/bjorn-tore-22-kjoper-blomster-til-kompisene-sine-den-genuine-samtalen-mellom-menn-er-det-altfor-lite-av/s/80-4-90613",
+     "tid": "2026-12-31T23:01:00+00:00"
     },
     {
-     "tittel": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig",
-     "lenke": "https://www.an.no/lege-advarer-mot-medisin-alle-bruker-veldig-uheldig/f/80-4-93533",
-     "tid": "2026-12-31T14:52:06+00:00"
+     "tittel": "Morten (34) ville hjem – nå oppfyller han drømmen",
+     "lenke": "https://www.an.no/morten-34-ville-hjem-na-oppfyller-han-drommen/f/80-4-93500",
+     "tid": "2026-12-31T22:00:01+00:00"
     },
     {
-     "tittel": "Siste dag med norgespris: Her smeller strømprisen",
-     "lenke": "https://www.an.no/siste-dag-med-norgespris-her-smeller-stromprisen/s/80-4-97702",
-     "tid": "2026-12-31T12:35:59+00:00"
+     "tittel": "Forskere med klar tale: Her bør du legge innsatsen",
+     "lenke": "https://www.an.no/forskere-med-klar-tale-her-bor-du-legge-innsatsen/s/80-4-97777",
+     "tid": "2026-12-31T21:06:16+00:00"
     }
    ]
   },
   {
    "kilde": "NRK",
    "saker": [
+    {
+     "tittel": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
+     "lenke": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
+     "tid": "2026-12-31T22:27:33+00:00"
+    },
+    {
+     "tittel": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
+     "lenke": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341",
+     "tid": "2026-12-31T19:37:07+00:00"
+    },
+    {
+     "tittel": "Kontroll på kraftig bilbrann i Drammen",
+     "lenke": "https://www.nrk.no/nyheter/kontroll-pa-kraftig-bilbrann-i-drammen-1.18099155",
+     "tid": "2026-12-31T18:55:48+00:00"
+    },
     {
      "tittel": "Nyttårstale om takksemd",
      "lenke": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336",
@@ -120,21 +135,6 @@
      "tittel": "– Det pregar et heilt lokalsamfunn",
      "lenke": "https://www.nrk.no/artikkel/det-pregar-et-heilt-lokalsamfunn-1537310",
      "tid": "2026-12-31T10:24:01+00:00"
-    },
-    {
-     "tittel": "Hurra for 2026. Ja, faktisk",
-     "lenke": "https://www.nrk.no/artikkel/hurra-for-2026-ja-faktisk-1537263",
-     "tid": "2026-12-31T16:08:41+00:00"
-    },
-    {
-     "tittel": "Hjerneforskar avlivar myte om dårleg hukommelse",
-     "lenke": "https://www.nrk.no/artikkel/hjerneforskar-avlivar-myte-om-darleg-hukommelse-1537328",
-     "tid": "2026-12-31T16:06:41+00:00"
-    },
-    {
-     "tittel": "Årets idrettsøyeblikk – hva husker du best?",
-     "lenke": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
-     "tid": "2026-12-31T16:08:07+00:00"
     }
    ]
   },
@@ -142,8 +142,18 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Flere hendelser – politiet med klar melding",
-     "lenke": "https://www.tv2.no/nyheter/flere-hendelser-politiet-med-klar-melding/19575511/",
+     "tittel": "Kysset jenta han likte – så startet infernoet",
+     "lenke": "https://www.tv2.no/nyheter/kysset-jenta-han-likte-sa-startet-infernoet/19574432/",
+     "tid": "2026-12-31T21:26:16+00:00"
+    },
+    {
+     "tittel": "– Folk har et ekstremt ansvar",
+     "lenke": "https://www.tv2.no/nyheter/folk-har-et-ekstremt-ansvar/19575171/",
+     "tid": "2026-12-31T20:18:19+00:00"
+    },
+    {
+     "tittel": "– Det skytes visst over en lav sko",
+     "lenke": "https://www.tv2.no/nyheter/det-skytes-visst-over-en-lav-sko/19575511/",
      "tid": "2026-12-31T18:02:06+00:00"
     },
     {
@@ -160,16 +170,6 @@
      "tittel": "Norge får nøkkelrolle",
      "lenke": "https://www.tv2.no/nyheter/norge-far-nokkelrolle/19544521/",
      "tid": "2026-12-31T16:05:25+00:00"
-    },
-    {
-     "tittel": "Amerikansk sikkerhetsorgan med ny advarsel: «De mest sårbare»",
-     "lenke": "https://www.tv2.no/nyheter/amerikansk-sikkerhetsorgan-med-ny-advarsel-de-mest-sarbare/19574918/",
-     "tid": "2026-12-31T14:48:31+00:00"
-    },
-    {
-     "tittel": "Mener Trump sender nye «urovekkende» signaler",
-     "lenke": "https://www.tv2.no/nyheter/mener-trump-sender-nye-urovekkende-signaler/19568452/",
-     "tid": "2026-12-31T14:26:32+00:00"
     }
    ]
   },
@@ -177,34 +177,34 @@
    "kilde": "Fremover",
    "saker": [
     {
+     "tittel": "I år blir det gratis – selv om elbilene dominerer",
+     "lenke": "https://www.fremover.no/i-ar-blir-det-gratis-selv-om-elbilene-dominerer/s/80-17-49154",
+     "tid": "2026-12-31T23:01:00+00:00"
+    },
+    {
+     "tittel": "Jåsspeisen som ble stille",
+     "lenke": "https://www.fremover.no/jasspeisen-som-ble-stille/f/80-17-47873",
+     "tid": "2026-12-31T23:01:00+00:00"
+    },
+    {
+     "tittel": "Kongen hyllet Magne i nyttårstalen",
+     "lenke": "https://www.fremover.no/kongen-hyllet-magne-i-nyttarstalen/v/80-17-49493",
+     "tid": "2026-12-31T20:37:29+00:00"
+    },
+    {
+     "tittel": "Kongen hedret Magne (91) fra Bjerkvik i nyttårstalen",
+     "lenke": "https://www.fremover.no/kongen-hedret-magne-91-fra-bjerkvik-i-nyttarstalen/s/80-17-49481",
+     "tid": "2026-12-31T20:11:48+00:00"
+    },
+    {
+     "tittel": "Brann i badstue",
+     "lenke": "https://www.fremover.no/brann-i-badstue/s/80-17-49478",
+     "tid": "2026-12-31T20:06:25+00:00"
+    },
+    {
      "tittel": "Fra ildsjel til sjef: John Tarek (48) tar over roret",
      "lenke": "https://www.fremover.no/fra-ildsjel-til-sjef-john-tarek-48-tar-over-roret/s/80-17-49463",
      "tid": "2026-12-31T18:08:32+00:00"
-    },
-    {
-     "tittel": "Inga advarer mot Bjerkvik-fabrikken",
-     "lenke": "https://www.fremover.no/inga-advarer-mot-bjerkvik-fabrikken/s/80-17-49445",
-     "tid": "2026-12-31T16:02:32+00:00"
-    },
-    {
-     "tittel": "Alpin-VM i Narvik blir forskningsarena",
-     "lenke": "https://www.fremover.no/alpin-vm-i-narvik-blir-forskningsarena/s/80-17-49451",
-     "tid": "2026-12-31T15:41:01+00:00"
-    },
-    {
-     "tittel": "Slik var desember i 2015",
-     "lenke": "https://www.fremover.no/slik-var-desember-i-2015/g/80-17-47879",
-     "tid": "2026-12-31T14:16:56+00:00"
-    },
-    {
-     "tittel": "Heier på Casper: – Overveldet av responsen",
-     "lenke": "https://www.fremover.no/heier-pa-casper-overveldet-av-responsen/s/80-17-49394",
-     "tid": "2026-12-31T13:38:58+00:00"
-    },
-    {
-     "tittel": "Ove skjønte ikke at den fremmede mannen i gangen var hans egen sønn",
-     "lenke": "https://www.fremover.no/ove-skjonte-ikke-at-den-fremmede-mannen-i-gangen-var-hans-egen-sonn/f/80-17-49388",
-     "tid": "2026-12-31T12:32:13+00:00"
     }
    ]
   }
