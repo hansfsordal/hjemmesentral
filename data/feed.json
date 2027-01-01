@@ -1,22 +1,22 @@
 {
- "oppdatert": "2027-01-01T00:22:30.771864+00:00",
+ "oppdatert": "2027-01-01T08:07:06.979418+00:00",
  "vaer": {
   "temp": 0,
-  "vind": 8,
+  "vind": 9,
   "symbol": "partlycloudy",
   "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2027-01-02",
-    "temp": -3,
+    "temp": -2,
     "symbol": "partlycloudy",
     "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-03",
-    "temp": -4,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "temp": -2,
+    "symbol": "",
+    "tekst": ""
    },
    {
     "dato": "2027-01-04",
@@ -37,40 +37,60 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Her hyller Tromsø kong Harald",
-     "lenke": "https://www.vg.no/rampelys/i/R1yvL8/fjellsiden-i-tromsoe-er-brennende-h8-i-stedet-for-brennende-h5?utm_medium=rss",
-     "tid": "2026-12-31T22:43:51+00:00"
+     "tittel": "Norske håp sjanseløse i vindfull Tour de Ski-prolog – italiensk sjokk",
+     "lenke": "https://www.vg.no/sport/i/6PkmXQ/norske-haap-sjanseloese-i-vindfull-tour-de-ski-prolog-italiensk-sjokk?utm_medium=rss",
+     "tid": "2027-01-01T07:54:40+00:00"
     },
     {
-     "tittel": "Gutt alvorlig skadd i beltevogn-påkjørsel",
-     "lenke": "https://www.vg.no/nyheter/i/kM32kA/gutt-paakjoert-av-beltevogn-i-buskrud?utm_medium=rss",
-     "tid": "2026-12-31T22:21:03+00:00"
+     "tittel": "Norges ukjente krigshelt",
+     "lenke": "https://www.vg.no/nyheter/i/0v44zE/norges-ukjente-krigshelt?utm_medium=rss",
+     "tid": "2027-01-01T07:32:04+00:00"
     },
     {
-     "tittel": "Klæbo og Iversen på tour: Stiller med egen privatsjåfør",
-     "lenke": "https://www.vg.no/sport/i/Oy3wXw/groetting-om-klaebo-og-iversen-primadonnaer-begge-to?utm_medium=rss",
-     "tid": "2026-12-31T21:26:32+00:00"
+     "tittel": "Se bildene: Slik feiret verden nyttår",
+     "lenke": "https://www.vg.no/nyheter/i/ezPbzO/se-bildene-slik-feiret-verden-nyttaar?utm_medium=rss",
+     "tid": "2027-01-01T06:37:14+00:00"
     },
     {
-     "tittel": "Fyll og fyrverkeri: – Ungdom skyter mot biler, bygg og hverandre",
-     "lenke": "https://www.vg.no/nyheter/i/dJm6Wj/fyrverkeritroebbel-flere-steder-i-landet?utm_medium=rss",
-     "tid": "2026-12-31T20:37:29+00:00"
+     "tittel": "Oskar Opstad Vike står over Tour de Ski",
+     "lenke": "https://www.vg.no/sport/i/Oy3GyO/oskar-opstad-vike-staar-over-tour-de-ski?utm_medium=rss",
+     "tid": "2027-01-01T06:26:36+00:00"
     },
     {
-     "tittel": "Kjendisene tar farvel med 2026: Isabelle Eriksen håper på en bedre start enn slutt på året",
-     "lenke": "https://www.vg.no/rampelys/i/M51zmr/kjendisene-tar-farvel-med-2026-isabelle-eriksen-haaper-paa-en-bedre-start-enn-slutt-paa-aaret?utm_medium=rss",
-     "tid": "2026-12-31T20:16:47+00:00"
+     "tittel": "Flest omkomne fotgjengere siden 2016",
+     "lenke": "https://www.vg.no/nyheter/i/pMpoMX/flest-omkomne-fotgjengere-siden-2016?utm_medium=rss",
+     "tid": "2027-01-01T06:20:23+00:00"
     },
     {
-     "tittel": "Slik unngår du å starte 2027 med bakrussmell",
-     "lenke": "https://www.vg.no/forbruker/i/KLpd74/slik-kan-du-faa-en-mildere-nyttaarsdag?utm_medium=rss",
-     "tid": "2026-12-31T20:04:53+00:00"
+     "tittel": "Langrennsstjerner raser mot nytt system: – Det er jo skremmende",
+     "lenke": "https://www.vg.no/sport/i/M51VoR/nytt-meldesystem-for-antidoping-faar-musgrave-til-aa-ville-legge-opp-flere-norske-stjerner-reagerer-kraftig?utm_medium=rss",
+     "tid": "2027-01-01T03:56:32+00:00"
     }
    ]
   },
   {
    "kilde": "Avisa Nordland",
    "saker": [
+    {
+     "tittel": "Tom startet i Bodø. Han har sett livets mørkeste sider fra cockpiten",
+     "lenke": "https://www.an.no/tom-startet-i-bodo-han-har-sett-livets-morkeste-sider-fra-cockpiten/f/80-4-97309",
+     "tid": "2027-01-01T07:33:51+00:00"
+    },
+    {
+     "tittel": "Brann, slagsmål, trusler og utagering: – Det har vært en travel natt",
+     "lenke": "https://www.an.no/brann-slagsmal-trusler-og-utagering-det-har-vart-en-travel-natt/s/80-4-98326",
+     "tid": "2027-01-01T07:32:46+00:00"
+    },
+    {
+     "tittel": "Sesongvarsel: Slik blir vinteren",
+     "lenke": "https://www.an.no/sesongvarsel-slik-blir-vinteren/s/80-4-96530",
+     "tid": "2027-01-01T07:04:35+00:00"
+    },
+    {
+     "tittel": "Avfyrte fyrverkeri ved bensinpumpe: – Begge anmeldes",
+     "lenke": "https://www.an.no/avfyrte-fyrverkeri-ved-bensinpumpe-begge-anmeldes/s/80-4-98305",
+     "tid": "2027-01-01T00:38:20+00:00"
+    },
     {
      "tittel": "Rykket til melding om brann på Mørkved",
      "lenke": "https://www.an.no/rykker-til-melding-om-brann-pa-morkved/s/80-4-98266",
@@ -80,26 +100,6 @@
      "tittel": "Lyng og gressbrann ved Bratten",
      "lenke": "https://www.an.no/lyng-og-gressbrann-ved-bratten/s/80-4-98263",
      "tid": "2026-12-31T23:24:01+00:00"
-    },
-    {
-     "tittel": "Kristin (60) sa opp sjefsjobb – nå tar hun sats med eget selskap",
-     "lenke": "https://www.an.no/kristin-60-sa-opp-sjefsjobb-na-tar-hun-sats-med-eget-selskap/s/80-4-92569",
-     "tid": "2026-12-31T23:05:00+00:00"
-    },
-    {
-     "tittel": "Bjørn Tore (22) kjøper blomster til kompisene sine: – Den genuine samtalen mellom menn er det altfor lite av",
-     "lenke": "https://www.an.no/bjorn-tore-22-kjoper-blomster-til-kompisene-sine-den-genuine-samtalen-mellom-menn-er-det-altfor-lite-av/s/80-4-90613",
-     "tid": "2026-12-31T23:01:00+00:00"
-    },
-    {
-     "tittel": "Morten (34) ville hjem – nå oppfyller han drømmen",
-     "lenke": "https://www.an.no/morten-34-ville-hjem-na-oppfyller-han-drommen/f/80-4-93500",
-     "tid": "2026-12-31T22:00:01+00:00"
-    },
-    {
-     "tittel": "Forskere med klar tale: Her bør du legge innsatsen",
-     "lenke": "https://www.an.no/forskere-med-klar-tale-her-bor-du-legge-innsatsen/s/80-4-97777",
-     "tid": "2026-12-31T21:06:16+00:00"
     }
    ]
   },
@@ -107,34 +107,34 @@
    "kilde": "NRK",
    "saker": [
     {
+     "tittel": "Johaug møtte på løpetur i bakrus: «Farsken, det lukter fyll her»",
+     "lenke": "https://www.nrk.no/artikkel/johaug-motte-pa-lopetur-i-bakrus-farsken-det-lukter-fyll-her-1535423",
+     "tid": "2027-01-01T07:56:26+00:00"
+    },
+    {
+     "tittel": "Syk forhåndsfavoritt reiser hjem fra Tour de Ski: – Dramatisk",
+     "lenke": "https://www.nrk.no/artikkel/syk-forhandsfavoritt-reiser-hjem-fra-tour-de-ski-dramatisk-1537356",
+     "tid": "2027-01-01T07:21:05+00:00"
+    },
+    {
+     "tittel": "No kan du stemme på årets idrettsnamn i Noreg",
+     "lenke": "https://www.nrk.no/artikkel/no-kan-du-stemme-pa-arets-idrettsnamn-i-noreg-1536207",
+     "tid": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "tittel": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+     "lenke": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+     "tid": "2027-01-01T04:36:25+00:00"
+    },
+    {
+     "tittel": "Politiet: Person skal ha blitt knivstukket i Vadsø",
+     "lenke": "https://www.nrk.no/nyheter/politiet_-person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
+     "tid": "2027-01-01T01:44:36+00:00"
+    },
+    {
      "tittel": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
      "lenke": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
      "tid": "2026-12-31T22:27:33+00:00"
-    },
-    {
-     "tittel": "Her «regner» fellesfyrverkeriet i Bodø over publikum: – Kom i sinnssyk fart",
-     "lenke": "https://www.nrk.no/artikkel/her-regner-fellesfyrverkeriet-i-bodo-over-publikum-kom-i-sinnssyk-fart-1537341",
-     "tid": "2026-12-31T19:37:07+00:00"
-    },
-    {
-     "tittel": "Kontroll på kraftig bilbrann i Drammen",
-     "lenke": "https://www.nrk.no/nyheter/kontroll-pa-kraftig-bilbrann-i-drammen-1.18099155",
-     "tid": "2026-12-31T18:55:48+00:00"
-    },
-    {
-     "tittel": "Nyttårstale om takksemd",
-     "lenke": "https://www.nrk.no/artikkel/nyttarstale-om-takksemd-1537336",
-     "tid": "2026-12-31T18:31:52+00:00"
-    },
-    {
-     "tittel": "Alt for kongen",
-     "lenke": "https://www.nrk.no/artikkel/alt-for-kongen-1537178",
-     "tid": "2026-12-31T17:36:23+00:00"
-    },
-    {
-     "tittel": "– Det pregar et heilt lokalsamfunn",
-     "lenke": "https://www.nrk.no/artikkel/det-pregar-et-heilt-lokalsamfunn-1537310",
-     "tid": "2026-12-31T10:24:01+00:00"
     }
    ]
   },
@@ -142,34 +142,34 @@
    "kilde": "TV 2",
    "saker": [
     {
-     "tittel": "Kysset jenta han likte – så startet infernoet",
-     "lenke": "https://www.tv2.no/nyheter/kysset-jenta-han-likte-sa-startet-infernoet/19574432/",
-     "tid": "2026-12-31T21:26:16+00:00"
+     "tittel": "– Har lagt en plan om å holde ut til jula er over",
+     "lenke": "https://www.tv2.no/nyheter/har-lagt-en-plan-om-a-holde-ut-til-jula-er-over/19555766/",
+     "tid": "2027-01-01T07:55:30+00:00"
     },
     {
-     "tittel": "– Folk har et ekstremt ansvar",
-     "lenke": "https://www.tv2.no/nyheter/folk-har-et-ekstremt-ansvar/19575171/",
-     "tid": "2026-12-31T20:18:19+00:00"
+     "tittel": "Årets nyttårsbarn født i Trøndelag: – Helt vill timing",
+     "lenke": "https://www.tv2.no/nyheter/arets-nyttarsbarn-fodt-i-trondelag-helt-vill-timing/19575807/",
+     "tid": "2027-01-01T07:17:58+00:00"
     },
     {
-     "tittel": "– Det skytes visst over en lav sko",
-     "lenke": "https://www.tv2.no/nyheter/det-skytes-visst-over-en-lav-sko/19575511/",
-     "tid": "2026-12-31T18:02:06+00:00"
+     "tittel": "Mener Trumps nye Iran-planer kan slå tilbake på ham",
+     "lenke": "https://www.tv2.no/nyheter/mener-trumps-nye-iran-planer-kan-sla-tilbake-pa-ham/19573347/",
+     "tid": "2027-01-01T05:08:56+00:00"
     },
     {
-     "tittel": "Vil bytte ut Sølvguttene på julaften",
-     "lenke": "https://www.tv2.no/nyheter/vil-bytte-ut-solvguttene-pa-julaften/19574312/",
-     "tid": "2026-12-31T16:27:01+00:00"
+     "tittel": "Europaeventyret som koster flesk",
+     "lenke": "https://www.tv2.no/nyheter/europaeventyret-som-koster-flesk/19510043/",
+     "tid": "2027-01-01T05:08:41+00:00"
     },
     {
-     "tittel": "Evakuert: Får ikke flytte hjem før neste år",
-     "lenke": "https://www.tv2.no/nyheter/evakuert-far-ikke-flytte-hjem-for-neste-ar/19575339/",
-     "tid": "2026-12-31T16:23:36+00:00"
+     "tittel": "Travelt år hittil for politi og brannvesen",
+     "lenke": "https://www.tv2.no/nyheter/travelt-ar-hittil-for-politi-og-brannvesen/19575668/",
+     "tid": "2027-01-01T04:54:51+00:00"
     },
     {
-     "tittel": "Norge får nøkkelrolle",
-     "lenke": "https://www.tv2.no/nyheter/norge-far-nokkelrolle/19544521/",
-     "tid": "2026-12-31T16:05:25+00:00"
+     "tittel": "Zelenskyj: – Ukraina er en såret løvinne",
+     "lenke": "https://www.tv2.no/nyheter/zelenskyj-ukraina-er-en-saret-lovinne/19575641/",
+     "tid": "2027-01-01T01:00:32+00:00"
     }
    ]
   },
