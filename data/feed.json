@@ -1,10 +1,10 @@
 {
- "oppdatert": "2027-01-01T16:40:23.688606+00:00",
+ "oppdatert": "2027-01-01T22:40:47.640229+00:00",
  "vaer": {
-  "temp": -1,
-  "vind": 8,
-  "symbol": "partlycloudy",
-  "tekst": "Delvis skyet",
+  "temp": -2,
+  "vind": 7,
+  "symbol": "fair",
+  "tekst": "Lettskyet",
   "dager": [
    {
     "dato": "2027-01-03",
@@ -14,9 +14,9 @@
    },
    {
     "dato": "2027-01-04",
-    "temp": -3,
-    "symbol": "partlycloudy",
-    "tekst": "Delvis skyet"
+    "temp": 0,
+    "symbol": "cloudy",
+    "tekst": "Skyet"
    },
    {
     "dato": "2027-01-05",
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Fotballspilleren Arthur Sales (24) død etter ulykke på trening",
-     "lenke": "https://www.vg.no/sport/i/0v4MRM/arthur-sales-doed-mamelodi-sundowns-bekrefter-doedsfallet?utm_medium=rss",
-     "tid": "2027-01-01T16:29:22+00:00"
+     "tittel": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale",
+     "lenke": "https://www.vg.no/sport/i/kM34E9/dartfenomenet-luke-littler-suser-videre-i-jakten-paa-ny-vm-tittel-klar-for-semifinale?utm_medium=rss",
+     "tid": "2027-01-01T22:26:12+00:00"
     },
     {
-     "tittel": "Vinddrama for landslagstreneren: – Jeg trodde jeg skulle dø",
-     "lenke": "https://www.vg.no/sport/i/oM6jrm/finaleomgangen-i-nyttaarshopprennet-avlyst-etter-vindkaos-marius-lindvik-ble-nummer-tre?utm_medium=rss",
-     "tid": "2027-01-01T16:11:54+00:00"
+     "tittel": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget",
+     "lenke": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie?utm_medium=rss",
+     "tid": "2027-01-01T21:57:58+00:00"
     },
     {
-     "tittel": "Prins William håver inn",
-     "lenke": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
-     "tid": "2027-01-01T15:20:28+00:00"
+     "tittel": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse",
+     "lenke": "https://www.vg.no/sport/i/aGWX74/leeds-stjerne-scoret-mot-gamleklubben-everton-refses-av-ekspertene?utm_medium=rss",
+     "tid": "2027-01-01T21:55:58+00:00"
     },
     {
-     "tittel": "Rapport: «Hysj»-praksis beskyttet Epsteins hemmeligheter",
-     "lenke": "https://www.vg.no/nyheter/i/dJmBgB/jeffrey-epstein-dette-skjedde-paa-zorro-ranch?utm_medium=rss",
-     "tid": "2027-01-01T14:53:17+00:00"
+     "tittel": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
+     "lenke": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
+     "tid": "2027-01-01T21:29:53+00:00"
     },
     {
-     "tittel": "Lana Del Rey slipper to album samme dag",
-     "lenke": "https://www.vg.no/rampelys/i/53nPq1/lana-del-rey-utgir-to-nye-album-i-april?utm_medium=rss",
-     "tid": "2027-01-01T14:35:50+00:00"
+     "tittel": "Nigel Farage giftet seg i hemmelighet på nyttårsaften",
+     "lenke": "https://www.vg.no/rampelys/i/pMpJ6E/nigel-farage-giftet-seg-med-laure-ferrari?utm_medium=rss",
+     "tid": "2027-01-01T21:07:04+00:00"
     },
     {
-     "tittel": "Nå har britenes livslange tobakks­salgsforbud startet",
-     "lenke": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
-     "tid": "2027-01-01T12:45:02+00:00"
+     "tittel": "Åpenhjertig Freyr: – Vært en vanskelig jul",
+     "lenke": "https://www.vg.no/sport/i/lMz71L/freyr-alexandersson-julen-har-vaert-vanskelig?utm_medium=rss",
+     "tid": "2027-01-01T20:51:18+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
-     "tittel": "Endrer ventesystemet for fastlege",
-     "lenke": "https://www.an.no/endrer-ventesystemet-for-fastlege/s/80-4-97981",
-     "tid": "2027-01-01T15:05:33+00:00"
+     "tittel": "Artist fra Nordland gjør sitt inntog på «Hver gang vi møtes»",
+     "lenke": "https://www.an.no/artist-fra-nordland-gjor-sitt-inntog-pa-hver-gang-vi-motes/s/80-4-98518",
+     "tid": "2027-01-01T22:00:41+00:00"
     },
     {
-     "tittel": "Skulle rekke toget, men bussen dukket ikke opp: – Ingen tar ansvar",
-     "lenke": "https://www.an.no/skulle-rekke-toget-men-bussen-dukket-ikke-opp-ingen-tar-ansvar/s/80-4-96110",
-     "tid": "2027-01-01T15:02:57+00:00"
+     "tittel": "Dyrere pass og påbud med hjelm – dette er noen av de nye lovene for 2027",
+     "lenke": "https://www.an.no/fredag-kl-22-dyrere-pass-og-pabud-med-hjelm-dette-er-noen-av-de-nye-lovene-for-2027/s/80-4-98548",
+     "tid": "2027-01-01T21:24:21+00:00"
     },
     {
-     "tittel": "Nå kan disse kommunene kreve overnattingsavgift",
-     "lenke": "https://www.an.no/na-kan-disse-kommunene-kreve-overnattingsavgift/s/80-4-98335",
-     "tid": "2027-01-01T14:00:28+00:00"
+     "tittel": "Nykommerne på plass på årets første økt: – En dag som har stått i kalenderen",
+     "lenke": "https://www.an.no/nykommerne-pa-plass-pa-arets-forste-okt-en-dag-som-har-statt-i-kalenderen/s/80-4-98707",
+     "tid": "2027-01-01T20:56:48+00:00"
     },
     {
-     "tittel": "Nå blir dieselen billigere: Så mye sparer du egentlig på pumpa",
-     "lenke": "https://www.an.no/na-blir-dieselen-billigere-sa-mye-sparer-du-egentlig-pa-pumpa/s/80-4-98401",
-     "tid": "2027-01-01T13:03:28+00:00"
+     "tittel": "Se bildeserie: Her er Glimt-gutta på plass i Spania",
+     "lenke": "https://www.an.no/se-bildeserie-her-er-glimt-gutta-pa-plass-i-spania/g/80-4-98584",
+     "tid": "2027-01-01T20:54:43+00:00"
     },
     {
-     "tittel": "Fortidens skygger over framtidas håp",
-     "lenke": "https://www.an.no/fortidens-skygger-over-framtidas-hap/o/80-4-94400",
-     "tid": "2027-01-01T12:03:55+00:00"
+     "tittel": "Jacob og Arnulf hyllet i Støres tale: – Veldig hyggelig",
+     "lenke": "https://www.an.no/jacob-og-arnulf-hyllet-i-stores-tale-veldig-hyggelig/s/80-4-98551",
+     "tid": "2027-01-01T19:51:00+00:00"
     },
     {
-     "tittel": "Fyrverkeri «regnet» over publikum: – Det har nok vært en produksjonsfeil",
-     "lenke": "https://www.an.no/fyrverkeri-regnet-over-publikum-det-har-nok-vart-en-produksjonsfeil/s/80-4-98377",
-     "tid": "2027-01-01T11:06:28+00:00"
+     "tittel": "AN erfarer: Forlater Glimt – klar for tsjekkisk storklubb",
+     "lenke": "https://www.an.no/an-erfarer-forlater-glimt-klar-for-tsjekkisk-storklubb/s/80-4-98530",
+     "tid": "2027-01-01T17:33:55+00:00"
     }
    ]
   },
@@ -107,40 +107,55 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "Kjempesmell for Lindvik-rival: Leder hoppuka stort etter vindkaos",
-     "lenke": "https://www.nrk.no/artikkel/kjempesmell-for-lindvik-rival-leder-hoppuka-stort-etter-vindkaos-1537381",
-     "tid": "2027-01-01T16:11:11+00:00"
+     "tittel": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
+     "lenke": "https://www.nrk.no/artikkel/frankrike-kopiar-av-70000-id-kort-kan-vera-pa-avvegar-1534899",
+     "tid": "2027-01-01T21:36:03+00:00"
     },
     {
-     "tittel": "Mann i 70-årene varetektsfengslet – siktet for drapsforsøk på kvinne i 90-årene",
-     "lenke": "https://www.nrk.no/artikkel/mann-i-70-arene-varetektsfengslet-siktet-for-drapsforsok-pa-kvinne-i-90-arene-1537384",
-     "tid": "2027-01-01T16:07:05+00:00"
+     "tittel": "Gucci-eier kasserte 157.000 vesker og andre lærprodukter i 2025",
+     "lenke": "https://www.nrk.no/artikkel/gucci-eier-kasserte-157000-vesker-og-andre-larprodukter-i-2025-1537354",
+     "tid": "2027-01-01T21:37:16+00:00"
     },
     {
-     "tittel": "Må dele garderobe med kvinnene: – Arrangørfeil",
-     "lenke": "https://www.nrk.no/artikkel/ma-dele-garderobe-med-kvinnene-arrangorfeil-1537314",
-     "tid": "2027-01-01T13:11:57+00:00"
+     "tittel": "Støre skroter «eldrebølgen»: – Jeg vil heller kalle det «eldrekraften»",
+     "lenke": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385",
+     "tid": "2027-01-01T18:21:18+00:00"
     },
     {
-     "tittel": "Ti år gamle Farez rydder opp etter nyttårsaften",
-     "lenke": "https://www.nrk.no/artikkel/ti-ar-gamle-farez-rydder-opp-etter-nyttarsaften-1537372",
-     "tid": "2027-01-01T12:43:25+00:00"
+     "tittel": "Redningsaksjon på Voss: Far og sønn reddet ned fra fjellet",
+     "lenke": "https://www.nrk.no/artikkel/redningsaksjon-pa-voss-far-og-sonn-reddet-ned-fra-fjellet-1537391",
+     "tid": "2027-01-01T18:04:25+00:00"
     },
     {
-     "tittel": "Så mye romsøppel svevet over Norge på nyttårsaften",
-     "lenke": "https://www.nrk.no/artikkel/sa-mye-romsoppel-svevet-over-norge-pa-nyttarsaften-1535630",
-     "tid": "2027-01-01T12:17:50+00:00"
+     "tittel": "Sametings­‡presidenten i nyttårstalen: – 50.000 flere samisktalende",
+     "lenke": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080",
+     "tid": "2027-01-01T17:50:06+00:00"
     },
     {
-     "tittel": "To drept av fyrverkeri i Tyskland",
-     "lenke": "https://www.nrk.no/artikkel/to-drept-av-fyrverkeri-i-tyskland-1537378",
-     "tid": "2027-01-01T11:41:56+00:00"
+     "tittel": "Mehl om framtida: – Absolutt klar for store oppgåver",
+     "lenke": "https://www.nrk.no/artikkel/mehl-om-framtida-absolutt-klar-for-store-oppgaver-1537386",
+     "tid": "2027-01-01T17:36:42+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Da rakettene smalt – forsvant Messi",
+     "lenke": "https://www.tv2.no/nyheter/da-rakettene-smalt-forsvant-messi/19576829/",
+     "tid": "2027-01-01T20:32:05+00:00"
+    },
+    {
+     "tittel": "Støres ord overrasker",
+     "lenke": "https://www.tv2.no/nyheter/stores-ord-overrasker/19576545/",
+     "tid": "2027-01-01T18:32:31+00:00"
+    },
+    {
+     "tittel": "Barista pågrepet: Skulle forgifte soldater",
+     "lenke": "https://www.tv2.no/nyheter/barista-pagrepet-skulle-forgifte-soldater/19576677/",
+     "tid": "2027-01-01T17:43:31+00:00"
+    },
     {
      "tittel": "Ny Epstein-rapport: Hadde store mengder ulovlige våpen",
      "lenke": "https://www.tv2.no/nyheter/ny-epstein-rapport-hadde-store-mengder-ulovlige-vapen/19576046/",
@@ -155,27 +170,27 @@
      "tittel": "Kraftig prishopp: Nå er dette blitt dyrere",
      "lenke": "https://www.tv2.no/nyheter/kraftig-prishopp-na-er-dette-blitt-dyrere/19556933/",
      "tid": "2027-01-01T12:29:44+00:00"
-    },
-    {
-     "tittel": "Bergen: Siktede varetektsfengslet i fire uker",
-     "lenke": "https://www.tv2.no/nyheter/bergen-siktede-varetektsfengslet-i-fire-uker/19576291/",
-     "tid": "2027-01-01T12:08:05+00:00"
-    },
-    {
-     "tittel": "Ti personer fikk øyeskader av fyrverkeri i år – fire med alvorlige skader",
-     "lenke": "https://www.tv2.no/nyheter/ti-personer-fikk-oyeskader-av-fyrverkeri-i-ar-fire-med-alvorlige-skader/19576076/",
-     "tid": "2027-01-01T11:58:05+00:00"
-    },
-    {
-     "tittel": "Har du bursdag på årets mest populære dag?",
-     "lenke": "https://www.tv2.no/nyheter/har-du-bursdag-pa-arets-mest-populaere-dag/19529228/",
-     "tid": "2027-01-01T11:26:13+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Bare å bli svimmel av å se på: Syklet 10 mil inne på UiT",
+     "lenke": "https://www.fremover.no/bare-a-bli-svimmel-av-a-se-pa-syklet-10-mil-inne-pa-uit/v/80-17-48887",
+     "tid": "2027-01-01T20:28:20+00:00"
+    },
+    {
+     "tittel": "Solgte leiligheter for 97 millioner kroner",
+     "lenke": "https://www.fremover.no/solgte-leiligheter-for-97-millioner-kroner/s/80-17-49085",
+     "tid": "2027-01-01T20:06:32+00:00"
+    },
+    {
+     "tittel": "– De klarer å trylle fram gode forhold",
+     "lenke": "https://www.fremover.no/de-klarer-a-trylle-fram-gode-forhold/s/80-17-49700",
+     "tid": "2027-01-01T18:08:19+00:00"
+    },
     {
      "tittel": "Elbil-innspurt i Narvik: – Lange dager",
      "lenke": "https://www.fremover.no/elbil-innspurt-i-narvik-lange-dager/s/80-17-48620",
@@ -190,21 +205,6 @@
      "tittel": "Hvorfor stammet ordføreren og hva husker du fra 2026?",
      "lenke": "https://www.fremover.no/hvorfor-stammet-ordforeren-og-hva-husker-du-fra-2026/s/80-17-49670",
      "tid": "2027-01-01T13:22:38+00:00"
-    },
-    {
-     "tittel": "Bussturen fra helvete med lesertall til himmels",
-     "lenke": "https://www.fremover.no/bussturen-fra-helvete-med-lesertall-til-himmels/s/80-17-49505",
-     "tid": "2027-01-01T13:22:03+00:00"
-    },
-    {
-     "tittel": "Fløy drone ved Evenes flyplass: Politiet stoppet reisefølge fra Kina",
-     "lenke": "https://www.fremover.no/floy-drone-ved-evenes-flyplass-politiet-stoppet-reisefolge-fra-kina/s/80-17-49685",
-     "tid": "2027-01-01T13:12:57+00:00"
-    },
-    {
-     "tittel": "Testet flypersonell for rus på Evenes",
-     "lenke": "https://www.fremover.no/testet-flypersonell-for-rus-pa-evenes/s/80-17-49559",
-     "tid": "2027-01-01T10:59:08+00:00"
     }
    ]
   }
