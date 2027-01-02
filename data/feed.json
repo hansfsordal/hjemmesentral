@@ -1,26 +1,26 @@
 {
- "oppdatert": "2027-01-02T03:23:01.680521+00:00",
+ "oppdatert": "2027-01-02T11:21:52.737683+00:00",
  "vaer": {
-  "temp": -3,
-  "vind": 6,
+  "temp": -2,
+  "vind": 4,
   "symbol": "partlycloudy",
   "tekst": "Delvis skyet",
   "dager": [
    {
     "dato": "2027-01-03",
-    "temp": -3,
-    "symbol": "clearsky",
-    "tekst": "Klarvær"
+    "temp": -2,
+    "symbol": "partlycloudy",
+    "tekst": "Delvis skyet"
    },
    {
     "dato": "2027-01-04",
-    "temp": 0,
-    "symbol": "cloudy",
-    "tekst": "Skyet"
+    "temp": 1,
+    "symbol": "snow",
+    "tekst": "Snø"
    },
    {
     "dato": "2027-01-05",
-    "temp": -2,
+    "temp": -1,
     "symbol": "cloudy",
     "tekst": "Skyet"
    },
@@ -37,34 +37,34 @@
    "kilde": "VG",
    "saker": [
     {
-     "tittel": "Brann i tankskip utenfor Hirtshals",
-     "lenke": "https://www.vg.no/nyheter/i/Vx1yoW/brann-i-tankskip-utenfor-hirtshals?utm_medium=rss",
-     "tid": "2027-01-02T02:44:01+00:00"
+     "tittel": "Rafael Benítez ansatt som Ipswich-manager",
+     "lenke": "https://www.vg.no/sport/i/Ebw0oP/rafael-benitez-ansatt-som-ipswich-manager?utm_medium=rss",
+     "tid": "2027-01-02T11:13:53+00:00"
     },
     {
-     "tittel": "Iransk TV: Drept i angrepet",
-     "lenke": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
-     "tid": "2027-01-02T02:09:04+00:00"
+     "tittel": "Weng-tabbe kostet pallplass: – Rett og slett dum",
+     "lenke": "https://www.vg.no/sport/i/QrxnLq/tour-de-ski?utm_medium=rss",
+     "tid": "2027-01-02T10:23:19+00:00"
     },
     {
-     "tittel": "Fly skled av rullebanen i Florida – Fem til sykehus",
-     "lenke": "https://www.vg.no/nyheter/i/0v4eWM/fly-skled-av-rullebanen-i-florida-fem-til-sykehus?utm_medium=rss",
-     "tid": "2027-01-02T01:41:41+00:00"
+     "tittel": "Trump la ut skryteliste etter angrepet",
+     "lenke": "https://www.vg.no/nyheter/i/r8W0w0/trump-publiserer-kart-over-angrepet-i-iran?utm_medium=rss",
+     "tid": "2027-01-02T09:58:33+00:00"
     },
     {
-     "tittel": "USA slapp megabombe over Iran",
-     "lenke": "https://www.vg.no/nyheter/i/8PB3Od/cnn-usa-slapp-alle-bombers-mor-over-iran?utm_medium=rss",
-     "tid": "2027-01-02T01:40:14+00:00"
+     "tittel": "Haaland avslører treningsgrep: – Har ikke tatt benkpress på ti år",
+     "lenke": "https://www.vg.no/sport/i/AR3425/erling-braut-haalands-trening-dette-er-oevelser-de-fleste-ikke-vil-gjoere?utm_medium=rss",
+     "tid": "2027-01-02T08:56:43+00:00"
     },
     {
-     "tittel": "Elina skulle se på rakettene – ble truffet",
-     "lenke": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
-     "tid": "2027-01-02T01:09:33+00:00"
+     "tittel": "USAs angrep på Iran",
+     "lenke": "https://www.vg.no/i/vg_621?utm_medium=rss",
+     "tid": "2027-01-02T08:40:23+00:00"
     },
     {
-     "tittel": "Vitne til VG: – Hører flyalarmen og smell",
-     "lenke": "https://www.vg.no/nyheter/i/JnEKB4/eisenkot-usa-saa-ikke-flere-diplomatiske-muligheter?utm_medium=rss",
-     "tid": "2027-01-02T00:39:12+00:00"
+     "tittel": "Slik vil Demokratene stoppe Trump: – Ute av kontroll",
+     "lenke": "https://www.vg.no/nyheter/i/6Pkpge/trump-angrep-iran-i-nytt-militaerslag-demokratene-svarer?utm_medium=rss",
+     "tid": "2027-01-02T08:33:17+00:00"
     }
    ]
   },
@@ -72,34 +72,34 @@
    "kilde": "Avisa Nordland",
    "saker": [
     {
+     "tittel": "Ønsker å selge den gamle skolen: – Vi tenker det kan ha en verdi",
+     "lenke": "https://www.an.no/onsker-a-selge-den-gamle-skolen-vi-tenker-det-kan-ha-en-verdi/s/80-4-94406",
+     "tid": "2027-01-02T11:01:38+00:00"
+    },
+    {
+     "tittel": "Brannalarm utløst på City Nord",
+     "lenke": "https://www.an.no/brannalarm-utlost-pa-city-nord/s/80-4-98803",
+     "tid": "2027-01-02T10:40:56+00:00"
+    },
+    {
+     "tittel": "Fortsett med forsett",
+     "lenke": "https://www.an.no/fortsett-med-forsett/o/80-4-92668",
+     "tid": "2027-01-02T10:16:20+00:00"
+    },
+    {
+     "tittel": "Søt & Syrlig tester vegetar: Grønne Bodø",
+     "lenke": "https://www.an.no/sot-syrlig-tester-vegetar-gronne-bodo/s/80-4-91804",
+     "tid": "2027-01-02T09:09:32+00:00"
+    },
+    {
+     "tittel": "Tippekupong for 2027",
+     "lenke": "https://www.an.no/tippekupong-for-2027/o/80-4-97912",
+     "tid": "2027-01-02T08:17:31+00:00"
+    },
+    {
      "tittel": "Firebarnsmoren la seg i sin egen seng etter festen. Da hun våknet begynte marerittet",
      "lenke": "https://www.an.no/firebarnsmoren-la-seg-i-sin-egen-seng-etter-festen-da-hun-vaknet-begynte-marerittet/f/80-4-82019",
      "tid": "2027-01-01T23:05:00+00:00"
-    },
-    {
-     "tittel": "Vet ikke hvor han skal spille fotball det neste året: – Det er en del av fotballen",
-     "lenke": "https://www.an.no/vet-ikke-hvor-han-skal-spille-fotball-det-neste-aret-det-er-en-del-av-fotballen/s/80-4-98560",
-     "tid": "2027-01-01T23:01:00+00:00"
-    },
-    {
-     "tittel": "Artist fra Nordland gjør sitt inntog på «Hver gang vi møtes»",
-     "lenke": "https://www.an.no/artist-fra-nordland-gjor-sitt-inntog-pa-hver-gang-vi-motes/s/80-4-98518",
-     "tid": "2027-01-01T22:00:41+00:00"
-    },
-    {
-     "tittel": "Dyrere pass og påbud med hjelm – dette er noen av de nye lovene for 2027",
-     "lenke": "https://www.an.no/fredag-kl-22-dyrere-pass-og-pabud-med-hjelm-dette-er-noen-av-de-nye-lovene-for-2027/s/80-4-98548",
-     "tid": "2027-01-01T21:24:21+00:00"
-    },
-    {
-     "tittel": "Nykommerne på plass på årets første økt: – En dag som har stått i kalenderen",
-     "lenke": "https://www.an.no/nykommerne-pa-plass-pa-arets-forste-okt-en-dag-som-har-statt-i-kalenderen/s/80-4-98707",
-     "tid": "2027-01-01T20:56:48+00:00"
-    },
-    {
-     "tittel": "Se bildeserie: Her er Glimt-gutta på plass i Spania",
-     "lenke": "https://www.an.no/se-bildeserie-her-er-glimt-gutta-pa-plass-i-spania/g/80-4-98584",
-     "tid": "2027-01-01T20:54:43+00:00"
     }
    ]
   },
@@ -107,40 +107,50 @@
    "kilde": "NRK",
    "saker": [
     {
-     "tittel": "USA brukte «alle bombers mor» i angrep på Iran",
-     "lenke": "https://www.nrk.no/artikkel/usa-brukte-alle-bombers-mor-i-angrep-pa-iran-1537396",
-     "tid": "2027-01-02T02:35:53+00:00"
+     "tittel": "USA og Israel angriper Iran: Dette har skjedd",
+     "lenke": "https://www.nrk.no/artikkel/usa-og-israel-angriper-iran-dette-har-skjedd-1537397",
+     "tid": "2027-01-02T10:41:30+00:00"
     },
     {
-     "tittel": "Israel: Iran har skutt missiler mot Israel",
-     "lenke": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
-     "tid": "2027-01-01T23:57:03+00:00"
+     "tittel": "Minst 850 nordmenn oppholder seg i Midtøsten – UD advarer om at situasjonen kan endre seg",
+     "lenke": "https://www.nrk.no/nyheter/minst-850-nordmenn-oppholder-seg-i-midtosten-_-ud-advarer-om-at-situasjonen-kan-endre-seg-1.18099269",
+     "tid": "2027-01-02T10:32:39+00:00"
     },
     {
-     "tittel": "USA og Israel har angrepet Iran",
-     "lenke": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
-     "tid": "2027-01-01T22:51:36+00:00"
+     "tittel": "Barth Eide: Svært bekymret for utviklingen",
+     "lenke": "https://www.nrk.no/nyheter/barth-eide_-svaert-bekymret-for-utviklingen-1.18099268",
+     "tid": "2027-01-02T10:07:25+00:00"
     },
     {
-     "tittel": "AFP: Eksplosjoner i Teheran",
-     "lenke": "https://www.nrk.no/nyheter/afp_-eksplosjoner-i-teheran-1.18099211",
-     "tid": "2027-01-01T22:45:51+00:00"
+     "tittel": "Norsk løpar i tårer etter fiasko: Sverige knuste alle igjen",
+     "lenke": "https://www.nrk.no/artikkel/norsk-lopar-i-tarer-etter-fiasko-sverige-knuste-alle-igjen-1537403",
+     "tid": "2027-01-02T10:02:10+00:00"
     },
     {
-     "tittel": "Frankrike: Kopiar av 70.000 ID-kort kan vera på avvegar",
-     "lenke": "https://www.nrk.no/artikkel/frankrike-kopiar-av-70000-id-kort-kan-vera-pa-avvegar-1534899",
-     "tid": "2027-01-01T21:36:03+00:00"
+     "tittel": "USAs ambassade i Saudi-Arabia i brann etter angrep",
+     "lenke": "https://www.nrk.no/nyheter/usas-ambassade-i-saudi-arabia-i-brann-etter-angrep-1.18099262",
+     "tid": "2027-01-02T07:58:44+00:00"
     },
     {
-     "tittel": "Gucci-eier kasserte 157.000 vesker og andre lærprodukter i 2025",
-     "lenke": "https://www.nrk.no/artikkel/gucci-eier-kasserte-157000-vesker-og-andre-larprodukter-i-2025-1537354",
-     "tid": "2027-01-01T21:37:16+00:00"
+     "tittel": "Kvinne angripen med kniv på Jessheim",
+     "lenke": "https://www.nrk.no/artikkel/kvinne-angripen-med-kniv-pa-jessheim-1537400",
+     "tid": "2027-01-02T08:03:49+00:00"
     }
    ]
   },
   {
    "kilde": "TV 2",
    "saker": [
+    {
+     "tittel": "Iran svarer: Ni land rammet av motangrep",
+     "lenke": "https://www.tv2.no/nyheter/iran-svarer-ni-land-rammet-av-motangrep/19577619/",
+     "tid": "2027-01-02T08:31:09+00:00"
+    },
+    {
+     "tittel": "Israel tror Irans øverste leder er drept",
+     "lenke": "https://www.tv2.no/nyheter/israel-tror-irans-overste-leder-er-drept/19577509/",
+     "tid": "2027-01-02T04:34:44+00:00"
+    },
     {
      "tittel": "– Trump er ute av kontroll",
      "lenke": "https://www.tv2.no/nyheter/trump-er-ute-av-kontroll/19577450/",
@@ -160,22 +170,22 @@
      "tittel": "Da rakettene smalt – forsvant Messi",
      "lenke": "https://www.tv2.no/nyheter/da-rakettene-smalt-forsvant-messi/19576829/",
      "tid": "2027-01-01T20:32:05+00:00"
-    },
-    {
-     "tittel": "Støres ord overrasker",
-     "lenke": "https://www.tv2.no/nyheter/stores-ord-overrasker/19576545/",
-     "tid": "2027-01-01T18:32:31+00:00"
-    },
-    {
-     "tittel": "Barista pågrepet: Skulle forgifte soldater",
-     "lenke": "https://www.tv2.no/nyheter/barista-pagrepet-skulle-forgifte-soldater/19576677/",
-     "tid": "2027-01-01T17:43:31+00:00"
     }
    ]
   },
   {
    "kilde": "Fremover",
    "saker": [
+    {
+     "tittel": "Mathias (28) lar fingrene fortelle",
+     "lenke": "https://www.fremover.no/mathias-28-lar-fingrene-fortelle/f/80-17-44059",
+     "tid": "2027-01-02T08:59:08+00:00"
+    },
+    {
+     "tittel": "Syklet ti mil i Glassgata: – Man blir helt gal i hodet",
+     "lenke": "https://www.fremover.no/syklet-ti-mil-i-glassgata-man-blir-helt-gal-i-hodet/s/80-17-48866",
+     "tid": "2027-01-02T04:00:00+00:00"
+    },
     {
      "tittel": "Funnet blodig og forkommet – nå lever Sjurven luksuslivet i Narvik",
      "lenke": "https://www.fremover.no/funnet-blodig-og-forkommet-na-lever-sjurven-luksuslivet-i-narvik/s/80-17-43306",
@@ -195,16 +205,6 @@
      "tittel": "– De klarer å trylle fram gode forhold",
      "lenke": "https://www.fremover.no/de-klarer-a-trylle-fram-gode-forhold/s/80-17-49700",
      "tid": "2027-01-01T18:08:19+00:00"
-    },
-    {
-     "tittel": "Elbil-innspurt i Narvik: – Lange dager",
-     "lenke": "https://www.fremover.no/elbil-innspurt-i-narvik-lange-dager/s/80-17-48620",
-     "tid": "2027-01-01T16:10:42+00:00"
-    },
-    {
-     "tittel": "I år blir du ranet for fridager",
-     "lenke": "https://www.fremover.no/i-ar-blir-du-ranet-for-fridager/s/80-17-49523",
-     "tid": "2027-01-01T14:48:35+00:00"
     }
    ]
   }
